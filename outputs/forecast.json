@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T11:49:09+00:00",
+ "generated": "2026-11-29T11:50:46+00:00",
  "data_through": "2026-11-27",
  "demo": false,
  "holdout_from": 2023,
@@ -121,7 +121,7 @@
      "end": "2019-01",
      "picks": -0.0425,
      "average_stock": -0.0354,
-     "sp500": -0.0305,
+     "sp500": -0.0306,
      "pick_wins": 35,
      "pick_count": 82
     },
@@ -1355,7 +1355,7 @@
      "traits": [],
      "volatility": 0.173,
      "range_low": -0.117,
-     "range_high": 0.209,
+     "range_high": 0.208,
      "chance_of_loss": 0.395,
      "hist_chance_of_loss": 0.213
     },
@@ -4390,7 +4390,7 @@
     {
      "start": "2016-10",
      "end": "2018-10",
-     "picks": 0.4973,
+     "picks": 0.4974,
      "average_stock": 0.2859,
      "sp500": 0.3227,
      "pick_wins": 38,
@@ -10013,7 +10013,7 @@
      "percentile": 0.871,
      "volatility": 0.173,
      "range_low": -0.117,
-     "range_high": 0.209,
+     "range_high": 0.208,
      "chance_of_loss": 0.395,
      "hist_chance_of_loss": 0.213
     },
@@ -13485,7 +13485,7 @@
      "percentile": 0.743,
      "volatility": 0.255,
      "range_low": -0.244,
-     "range_high": 0.454,
+     "range_high": 0.455,
      "chance_of_loss": 0.426,
      "hist_chance_of_loss": 0.377
     },
