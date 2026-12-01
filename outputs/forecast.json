@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T22:39:37+00:00",
+ "generated": "2026-12-01T13:12:55+00:00",
  "data_through": "2026-11-30",
  "demo": false,
  "holdout_from": 2023,
@@ -137,7 +137,7 @@
     {
      "start": "2019-01",
      "end": "2019-07",
-     "picks": 0.0971,
+     "picks": 0.0972,
      "average_stock": 0.1031,
      "sp500": 0.1121,
      "pick_wins": 33,
@@ -773,9 +773,9 @@
      "ticker": "GD",
      "name": "General Dynamics Corp",
      "weight": 0.004,
-     "score_rank": 87,
+     "score_rank": 86,
      "probability": 0.601,
-     "percentile": 0.827,
+     "percentile": 0.829,
      "price": 363.08,
      "traits": [],
      "volatility": 0.157,
@@ -1874,9 +1874,9 @@
      "ticker": "FDS",
      "name": "Factset Research Systems Inc",
      "weight": 0.0005,
-     "score_rank": 86,
+     "score_rank": 87,
      "probability": 0.601,
-     "percentile": 0.829,
+     "percentile": 0.827,
      "price": 321.34,
      "traits": [
       "Strong return on assets"
@@ -2933,9 +2933,9 @@
      "ticker": "GD",
      "name": "General Dynamics Corp",
      "weight": 0.004,
-     "score_rank": 87,
+     "score_rank": 86,
      "probability": 0.601,
-     "percentile": 0.827,
+     "percentile": 0.829,
      "price": 363.08,
      "traits": [],
      "volatility": 0.157,
@@ -4034,9 +4034,9 @@
      "ticker": "FDS",
      "name": "Factset Research Systems Inc",
      "weight": 0.0005,
-     "score_rank": 86,
+     "score_rank": 87,
      "probability": 0.601,
-     "percentile": 0.829,
+     "percentile": 0.827,
      "price": 321.34,
      "traits": [
       "Strong return on assets"
@@ -4044,7 +4044,7 @@
      "volatility": 0.315,
      "range_low": -0.311,
      "range_high": 0.543,
-     "chance_of_loss": 0.462,
+     "chance_of_loss": 0.461,
      "hist_chance_of_loss": 0.215
     },
     {
@@ -4394,7 +4394,7 @@
     {
      "start": "2016-10",
      "end": "2018-10",
-     "picks": 0.4973,
+     "picks": 0.4974,
      "average_stock": 0.2859,
      "sp500": 0.3227,
      "pick_wins": 38,
@@ -4457,7 +4457,7 @@
     {
      "start": "2018-07",
      "end": "2020-07",
-     "picks": 0.1165,
+     "picks": 0.1166,
      "average_stock": 0.0817,
      "sp500": 0.2072,
      "pick_wins": 28,
@@ -5057,9 +5057,9 @@
      "ticker": "GD",
      "name": "General Dynamics Corp",
      "weight": 0.004,
-     "score_rank": 87,
+     "score_rank": 86,
      "probability": 0.601,
-     "percentile": 0.827,
+     "percentile": 0.829,
      "price": 363.08,
      "traits": [],
      "volatility": 0.157,
@@ -6158,16 +6158,16 @@
      "ticker": "FDS",
      "name": "Factset Research Systems Inc",
      "weight": 0.0005,
-     "score_rank": 86,
+     "score_rank": 87,
      "probability": 0.601,
-     "percentile": 0.829,
+     "percentile": 0.827,
      "price": 321.34,
      "traits": [
       "Strong return on assets"
      ],
      "volatility": 0.315,
      "range_low": -0.399,
-     "range_high": 0.881,
+     "range_high": 0.88,
      "chance_of_loss": 0.446,
      "hist_chance_of_loss": 0.156
     },
@@ -10816,7 +10816,7 @@
    "name": "Allstate Corp",
    "industry": "Finance",
    "price": 265.95,
-   "ret_1y": 0.2729,
+   "ret_1y": 0.2779,
    "measures": {
     "earnings_yield": 0.987,
     "book_to_market": 0.744,
@@ -11136,60 +11136,6 @@
    "weight": 0.0005
   },
   {
-   "ticker": "FDS",
-   "name": "Factset Research Systems Inc",
-   "industry": "Software & business services",
-   "price": 321.34,
-   "ret_1y": 0.175,
-   "measures": {
-    "earnings_yield": 0.683,
-    "book_to_market": 0.326,
-    "gross_prof": 0.617,
-    "roa": 0.886,
-    "rev_growth": 0.396,
-    "leverage": 0.698
-   },
-   "traits": [
-    "Strong return on assets"
-   ],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 86,
-     "score": 0.601,
-     "percentile": 0.829,
-     "volatility": 0.315,
-     "range_low": -0.237,
-     "range_high": 0.351,
-     "chance_of_loss": 0.473,
-     "hist_chance_of_loss": 0.31
-    },
-    {
-     "months": 12,
-     "rank": 86,
-     "score": 0.601,
-     "percentile": 0.829,
-     "volatility": 0.315,
-     "range_low": -0.311,
-     "range_high": 0.543,
-     "chance_of_loss": 0.462,
-     "hist_chance_of_loss": 0.215
-    },
-    {
-     "months": 24,
-     "rank": 86,
-     "score": 0.601,
-     "percentile": 0.829,
-     "volatility": 0.315,
-     "range_low": -0.399,
-     "range_high": 0.881,
-     "chance_of_loss": 0.446,
-     "hist_chance_of_loss": 0.156
-    }
-   ],
-   "weight": 0.0005
-  },
-  {
    "ticker": "GD",
    "name": "General Dynamics Corp",
    "industry": "Manufacturing",
@@ -11207,9 +11153,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 87,
+     "rank": 86,
      "score": 0.601,
-     "percentile": 0.827,
+     "percentile": 0.829,
      "volatility": 0.157,
      "range_low": -0.103,
      "range_high": 0.193,
@@ -11218,9 +11164,9 @@
     },
     {
      "months": 12,
-     "rank": 87,
+     "rank": 86,
      "score": 0.601,
-     "percentile": 0.827,
+     "percentile": 0.829,
      "volatility": 0.157,
      "range_low": -0.125,
      "range_high": 0.309,
@@ -11229,9 +11175,9 @@
     },
     {
      "months": 24,
-     "rank": 87,
+     "rank": 86,
      "score": 0.601,
-     "percentile": 0.827,
+     "percentile": 0.829,
      "volatility": 0.157,
      "range_low": -0.139,
      "range_high": 0.522,
@@ -11240,6 +11186,60 @@
     }
    ],
    "weight": 0.004
+  },
+  {
+   "ticker": "FDS",
+   "name": "Factset Research Systems Inc",
+   "industry": "Software & business services",
+   "price": 321.34,
+   "ret_1y": 0.1793,
+   "measures": {
+    "earnings_yield": 0.683,
+    "book_to_market": 0.323,
+    "gross_prof": 0.617,
+    "roa": 0.886,
+    "rev_growth": 0.396,
+    "leverage": 0.698
+   },
+   "traits": [
+    "Strong return on assets"
+   ],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 87,
+     "score": 0.601,
+     "percentile": 0.827,
+     "volatility": 0.315,
+     "range_low": -0.237,
+     "range_high": 0.351,
+     "chance_of_loss": 0.473,
+     "hist_chance_of_loss": 0.31
+    },
+    {
+     "months": 12,
+     "rank": 87,
+     "score": 0.601,
+     "percentile": 0.827,
+     "volatility": 0.315,
+     "range_low": -0.311,
+     "range_high": 0.543,
+     "chance_of_loss": 0.461,
+     "hist_chance_of_loss": 0.215
+    },
+    {
+     "months": 24,
+     "rank": 87,
+     "score": 0.601,
+     "percentile": 0.827,
+     "volatility": 0.315,
+     "range_low": -0.399,
+     "range_high": 0.88,
+     "chance_of_loss": 0.446,
+     "hist_chance_of_loss": 0.156
+    }
+   ],
+   "weight": 0.0005
   },
   {
    "ticker": "DLTR",
@@ -11902,7 +11902,7 @@
    "ticker": "IDXX",
    "name": "Idexx Laboratories Inc /De",
    "industry": "Chemicals & pharma",
-   "price": 709.23,
+   "price": 709.24,
    "ret_1y": -0.058,
    "measures": {
     "earnings_yield": 0.167,
@@ -13949,7 +13949,7 @@
    "name": "Dover Corp",
    "industry": "Tech hardware & electronics",
    "price": 205.09,
-   "ret_1y": 0.1151,
+   "ret_1y": 0.118,
    "measures": {
     "earnings_yield": 0.551,
     "book_to_market": 0.488,
@@ -17840,7 +17840,7 @@
    "name": "Cboe Global Markets, Inc.",
    "industry": "Finance",
    "price": 358.65,
-   "ret_1y": 0.3994,
+   "ret_1y": 0.4029,
    "measures": {
     "earnings_yield": 0.338,
     "book_to_market": 0.286,
@@ -17881,7 +17881,7 @@
      "volatility": 0.316,
      "range_low": -0.401,
      "range_high": 0.883,
-     "chance_of_loss": 0.446,
+     "chance_of_loss": 0.447,
      "hist_chance_of_loss": 0.08
     }
    ],
@@ -18272,7 +18272,7 @@
    "name": "Realty Income Corp",
    "industry": "Finance",
    "price": 59.62,
-   "ret_1y": 0.0869,
+   "ret_1y": 0.0918,
    "measures": {
     "earnings_yield": 0.154,
     "book_to_market": 0.872,
@@ -18303,9 +18303,9 @@
      "score": 0.517,
      "percentile": 0.564,
      "volatility": 0.18,
-     "range_low": -0.153,
-     "range_high": 0.342,
-     "chance_of_loss": 0.361,
+     "range_low": -0.154,
+     "range_high": 0.343,
+     "chance_of_loss": 0.362,
      "hist_chance_of_loss": 0.272
     },
     {
@@ -18315,7 +18315,7 @@
      "percentile": 0.564,
      "volatility": 0.18,
      "range_low": -0.18,
-     "range_high": 0.574,
+     "range_high": 0.575,
      "chance_of_loss": 0.308,
      "hist_chance_of_loss": 0.184
     }
@@ -18651,7 +18651,7 @@
    "price": 462.05,
    "ret_1y": -0.0121,
    "measures": {
-    "earnings_yield": 0.356,
+    "earnings_yield": 0.358,
     "book_to_market": 0.426,
     "gross_prof": 0.275,
     "roa": 0.617,
@@ -18663,7 +18663,7 @@
     {
      "months": 6,
      "rank": 225,
-     "score": 0.513,
+     "score": 0.514,
      "percentile": 0.55,
      "volatility": 0.218,
      "range_low": -0.156,
@@ -18674,7 +18674,7 @@
     {
      "months": 12,
      "rank": 225,
-     "score": 0.513,
+     "score": 0.514,
      "percentile": 0.55,
      "volatility": 0.218,
      "range_low": -0.2,
@@ -18685,7 +18685,7 @@
     {
      "months": 24,
      "rank": 225,
-     "score": 0.513,
+     "score": 0.514,
      "percentile": 0.55,
      "volatility": 0.218,
      "range_low": -0.246,
@@ -18910,6 +18910,61 @@
    "weight": null
   },
   {
+   "ticker": "DASH",
+   "name": "Doordash, Inc.",
+   "industry": "Software & business services",
+   "price": 168.12,
+   "ret_1y": -0.1525,
+   "measures": {
+    "earnings_yield": 0.124,
+    "book_to_market": 0.326,
+    "gross_prof": null,
+    "roa": 0.441,
+    "rev_growth": 0.934,
+    "leverage": 0.739
+   },
+   "traits": [
+    "Expensive vs. earnings",
+    "Fast revenue growth"
+   ],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 230,
+     "score": 0.51,
+     "percentile": 0.54,
+     "volatility": 0.401,
+     "range_low": -0.305,
+     "range_high": 0.438,
+     "chance_of_loss": 0.5,
+     "hist_chance_of_loss": 0.379
+    },
+    {
+     "months": 12,
+     "rank": 230,
+     "score": 0.51,
+     "percentile": 0.54,
+     "volatility": 0.401,
+     "range_low": -0.402,
+     "range_high": 0.671,
+     "chance_of_loss": 0.5,
+     "hist_chance_of_loss": 0.45
+    },
+    {
+     "months": 24,
+     "rank": 230,
+     "score": 0.51,
+     "percentile": 0.54,
+     "volatility": 0.401,
+     "range_low": -0.517,
+     "range_high": 1.067,
+     "chance_of_loss": 0.501,
+     "hist_chance_of_loss": 0.312
+    }
+   ],
+   "weight": null
+  },
+  {
    "ticker": "DUK",
    "name": "Duke Energy Corp",
    "industry": "Utilities",
@@ -18927,9 +18982,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 230,
+     "rank": 231,
      "score": 0.51,
-     "percentile": 0.54,
+     "percentile": 0.538,
      "volatility": 0.15,
      "range_low": -0.097,
      "range_high": 0.186,
@@ -18938,9 +18993,9 @@
     },
     {
      "months": 12,
-     "rank": 230,
+     "rank": 231,
      "score": 0.51,
-     "percentile": 0.54,
+     "percentile": 0.538,
      "volatility": 0.15,
      "range_low": -0.116,
      "range_high": 0.298,
@@ -18949,9 +19004,9 @@
     },
     {
      "months": 24,
-     "rank": 230,
+     "rank": 231,
      "score": 0.51,
-     "percentile": 0.54,
+     "percentile": 0.538,
      "volatility": 0.15,
      "range_low": -0.126,
      "range_high": 0.506,
@@ -18982,9 +19037,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 231,
+     "rank": 232,
      "score": 0.51,
-     "percentile": 0.538,
+     "percentile": 0.536,
      "volatility": 0.202,
      "range_low": -0.142,
      "range_high": 0.237,
@@ -18993,9 +19048,9 @@
     },
     {
      "months": 12,
-     "rank": 231,
+     "rank": 232,
      "score": 0.51,
-     "percentile": 0.538,
+     "percentile": 0.536,
      "volatility": 0.202,
      "range_low": -0.18,
      "range_high": 0.375,
@@ -19004,9 +19059,9 @@
     },
     {
      "months": 24,
-     "rank": 231,
+     "rank": 232,
      "score": 0.51,
-     "percentile": 0.538,
+     "percentile": 0.536,
      "volatility": 0.202,
      "range_low": -0.218,
      "range_high": 0.624,
@@ -19017,69 +19072,14 @@
    "weight": null
   },
   {
-   "ticker": "DASH",
-   "name": "Doordash, Inc.",
-   "industry": "Software & business services",
-   "price": 168.12,
-   "ret_1y": -0.1525,
-   "measures": {
-    "earnings_yield": 0.124,
-    "book_to_market": 0.323,
-    "gross_prof": null,
-    "roa": 0.441,
-    "rev_growth": 0.934,
-    "leverage": 0.739
-   },
-   "traits": [
-    "Expensive vs. earnings",
-    "Fast revenue growth"
-   ],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 232,
-     "score": 0.51,
-     "percentile": 0.536,
-     "volatility": 0.401,
-     "range_low": -0.305,
-     "range_high": 0.438,
-     "chance_of_loss": 0.5,
-     "hist_chance_of_loss": 0.379
-    },
-    {
-     "months": 12,
-     "rank": 232,
-     "score": 0.51,
-     "percentile": 0.536,
-     "volatility": 0.401,
-     "range_low": -0.402,
-     "range_high": 0.671,
-     "chance_of_loss": 0.5,
-     "hist_chance_of_loss": 0.45
-    },
-    {
-     "months": 24,
-     "rank": 232,
-     "score": 0.51,
-     "percentile": 0.536,
-     "volatility": 0.401,
-     "range_low": -0.517,
-     "range_high": 1.067,
-     "chance_of_loss": 0.501,
-     "hist_chance_of_loss": 0.312
-    }
-   ],
-   "weight": null
-  },
-  {
    "ticker": "NOC",
    "name": "Northrop Grumman Corp /De/",
    "industry": "Manufacturing",
    "price": 558.59,
-   "ret_1y": -0.008,
+   "ret_1y": -0.0036,
    "measures": {
-    "earnings_yield": 0.722,
-    "book_to_market": 0.444,
+    "earnings_yield": 0.72,
+    "book_to_market": 0.442,
     "gross_prof": null,
     "roa": 0.682,
     "rev_growth": 0.231,
@@ -19090,18 +19090,18 @@
     {
      "months": 6,
      "rank": 233,
-     "score": 0.51,
+     "score": 0.509,
      "percentile": 0.534,
      "volatility": 0.263,
      "range_low": -0.194,
      "range_high": 0.298,
      "chance_of_loss": 0.451,
-     "hist_chance_of_loss": 0.279
+     "hist_chance_of_loss": 0.274
     },
     {
      "months": 12,
      "rank": 233,
-     "score": 0.51,
+     "score": 0.509,
      "percentile": 0.534,
      "volatility": 0.263,
      "range_low": -0.253,
@@ -19112,7 +19112,7 @@
     {
      "months": 24,
      "rank": 233,
-     "score": 0.51,
+     "score": 0.509,
      "percentile": 0.534,
      "volatility": 0.263,
      "range_low": -0.32,
@@ -19950,7 +19950,7 @@
    "price": 169.2,
    "ret_1y": 0.54,
    "measures": {
-    "earnings_yield": 0.72,
+    "earnings_yield": 0.722,
     "book_to_market": 0.086,
     "gross_prof": 0.831,
     "roa": 0.818,
@@ -20223,7 +20223,7 @@
    "name": "Qnity Electronics, Inc.",
    "industry": "Tech hardware & electronics",
    "price": 114.61,
-   "ret_1y": 0.4159,
+   "ret_1y": 0.4169,
    "measures": {
     "earnings_yield": 0.375,
     "book_to_market": 0.537,
@@ -20263,7 +20263,7 @@
      "percentile": 0.492,
      "volatility": 0.521,
      "range_low": -0.652,
-     "range_high": 1.301,
+     "range_high": 1.3,
      "chance_of_loss": 0.56,
      "hist_chance_of_loss": null
     }
@@ -20443,7 +20443,7 @@
    "ret_1y": 0.9525,
    "measures": {
     "earnings_yield": 0.659,
-    "book_to_market": 0.442,
+    "book_to_market": 0.444,
     "gross_prof": 0.854,
     "roa": 0.53,
     "rev_growth": 0.107,
@@ -20457,7 +20457,7 @@
     {
      "months": 6,
      "rank": 258,
-     "score": 0.497,
+     "score": 0.498,
      "percentile": 0.484,
      "volatility": 0.251,
      "range_low": -0.184,
@@ -20468,7 +20468,7 @@
     {
      "months": 12,
      "rank": 258,
-     "score": 0.497,
+     "score": 0.498,
      "percentile": 0.484,
      "volatility": 0.251,
      "range_low": -0.239,
@@ -20479,7 +20479,7 @@
     {
      "months": 24,
      "rank": 258,
-     "score": 0.497,
+     "score": 0.498,
      "percentile": 0.484,
      "volatility": 0.251,
      "range_low": -0.301,
@@ -20498,7 +20498,7 @@
    "ret_1y": -0.0306,
    "measures": {
     "earnings_yield": 0.894,
-    "book_to_market": 0.867,
+    "book_to_market": 0.87,
     "gross_prof": null,
     "roa": 0.112,
     "rev_growth": null,
@@ -20600,6 +20600,61 @@
    "weight": null
   },
   {
+   "ticker": "CTVA",
+   "name": "Corteva, Inc.",
+   "industry": "Agriculture",
+   "price": 8.12,
+   "ret_1y": -0.1903,
+   "measures": {
+    "earnings_yield": 0.351,
+    "book_to_market": 0.877,
+    "gross_prof": 0.346,
+    "roa": 0.261,
+    "rev_growth": 0.268,
+    "leverage": 0.873
+   },
+   "traits": [
+    "Cheap vs. book value",
+    "Low debt"
+   ],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 261,
+     "score": 0.496,
+     "percentile": 0.478,
+     "volatility": 0.304,
+     "range_low": -0.228,
+     "range_high": 0.34,
+     "chance_of_loss": 0.469,
+     "hist_chance_of_loss": 0.318
+    },
+    {
+     "months": 12,
+     "rank": 261,
+     "score": 0.496,
+     "percentile": 0.478,
+     "volatility": 0.304,
+     "range_low": -0.299,
+     "range_high": 0.527,
+     "chance_of_loss": 0.456,
+     "hist_chance_of_loss": 0.203
+    },
+    {
+     "months": 24,
+     "rank": 261,
+     "score": 0.496,
+     "percentile": 0.478,
+     "volatility": 0.304,
+     "range_low": -0.383,
+     "range_high": 0.856,
+     "chance_of_loss": 0.438,
+     "hist_chance_of_loss": 0.134
+    }
+   ],
+   "weight": null
+  },
+  {
    "ticker": "BMY",
    "name": "Bristol Myers Squibb Co",
    "industry": "Chemicals & pharma",
@@ -20619,9 +20674,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 261,
+     "rank": 262,
      "score": 0.496,
-     "percentile": 0.478,
+     "percentile": 0.476,
      "volatility": 0.259,
      "range_low": -0.191,
      "range_high": 0.294,
@@ -20630,9 +20685,9 @@
     },
     {
      "months": 12,
-     "rank": 261,
+     "rank": 262,
      "score": 0.496,
-     "percentile": 0.478,
+     "percentile": 0.476,
      "volatility": 0.259,
      "range_low": -0.248,
      "range_high": 0.46,
@@ -20641,69 +20696,14 @@
     },
     {
      "months": 24,
-     "rank": 261,
+     "rank": 262,
      "score": 0.496,
-     "percentile": 0.478,
+     "percentile": 0.476,
      "volatility": 0.259,
      "range_low": -0.314,
      "range_high": 0.755,
      "chance_of_loss": 0.4,
      "hist_chance_of_loss": 0.313
-    }
-   ],
-   "weight": null
-  },
-  {
-   "ticker": "CTVA",
-   "name": "Corteva, Inc.",
-   "industry": "Agriculture",
-   "price": 8.12,
-   "ret_1y": -0.1903,
-   "measures": {
-    "earnings_yield": 0.351,
-    "book_to_market": 0.874,
-    "gross_prof": 0.346,
-    "roa": 0.261,
-    "rev_growth": 0.268,
-    "leverage": 0.873
-   },
-   "traits": [
-    "Cheap vs. book value",
-    "Low debt"
-   ],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 262,
-     "score": 0.496,
-     "percentile": 0.476,
-     "volatility": 0.304,
-     "range_low": -0.228,
-     "range_high": 0.34,
-     "chance_of_loss": 0.469,
-     "hist_chance_of_loss": 0.318
-    },
-    {
-     "months": 12,
-     "rank": 262,
-     "score": 0.496,
-     "percentile": 0.476,
-     "volatility": 0.304,
-     "range_low": -0.299,
-     "range_high": 0.527,
-     "chance_of_loss": 0.456,
-     "hist_chance_of_loss": 0.203
-    },
-    {
-     "months": 24,
-     "rank": 262,
-     "score": 0.496,
-     "percentile": 0.476,
-     "volatility": 0.304,
-     "range_low": -0.383,
-     "range_high": 0.856,
-     "chance_of_loss": 0.438,
-     "hist_chance_of_loss": 0.134
     }
    ],
    "weight": null
@@ -24849,7 +24849,7 @@
    "ret_1y": 0.299,
    "measures": {
     "earnings_yield": 0.28,
-    "book_to_market": 0.251,
+    "book_to_market": 0.253,
     "gross_prof": 0.593,
     "roa": 0.659,
     "rev_growth": 0.388,
@@ -24860,7 +24860,7 @@
     {
      "months": 6,
      "rank": 340,
-     "score": 0.452,
+     "score": 0.453,
      "percentile": 0.319,
      "volatility": 0.248,
      "range_low": -0.182,
@@ -24871,7 +24871,7 @@
     {
      "months": 12,
      "rank": 340,
-     "score": 0.452,
+     "score": 0.453,
      "percentile": 0.319,
      "volatility": 0.248,
      "range_low": -0.236,
@@ -24882,7 +24882,7 @@
     {
      "months": 24,
      "rank": 340,
-     "score": 0.452,
+     "score": 0.453,
      "percentile": 0.319,
      "volatility": 0.248,
      "range_low": -0.297,
@@ -28682,60 +28682,6 @@
    "weight": null
   },
   {
-   "ticker": "CSX",
-   "name": "Csx Corp",
-   "industry": "Transport",
-   "price": 51.26,
-   "ret_1y": 0.4629,
-   "measures": {
-    "earnings_yield": 0.358,
-    "book_to_market": null,
-    "gross_prof": null,
-    "roa": 0.572,
-    "rev_growth": 0.069,
-    "leverage": 0.416
-   },
-   "traits": [
-    "Shrinking or slow revenue"
-   ],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 411,
-     "score": 0.402,
-     "percentile": 0.177,
-     "volatility": 0.226,
-     "range_low": -0.163,
-     "range_high": 0.261,
-     "chance_of_loss": 0.433,
-     "hist_chance_of_loss": 0.31
-    },
-    {
-     "months": 12,
-     "rank": 411,
-     "score": 0.402,
-     "percentile": 0.177,
-     "volatility": 0.226,
-     "range_low": -0.21,
-     "range_high": 0.411,
-     "chance_of_loss": 0.405,
-     "hist_chance_of_loss": 0.283
-    },
-    {
-     "months": 24,
-     "rank": 411,
-     "score": 0.402,
-     "percentile": 0.177,
-     "volatility": 0.226,
-     "range_low": -0.26,
-     "range_high": 0.68,
-     "chance_of_loss": 0.367,
-     "hist_chance_of_loss": 0.145
-    }
-   ],
-   "weight": null
-  },
-  {
    "ticker": "AXP",
    "name": "American Express Co",
    "industry": "Finance",
@@ -28755,9 +28701,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 412,
+     "rank": 411,
      "score": 0.402,
-     "percentile": 0.175,
+     "percentile": 0.177,
      "volatility": 0.219,
      "range_low": -0.157,
      "range_high": 0.254,
@@ -28766,9 +28712,9 @@
     },
     {
      "months": 12,
-     "rank": 412,
+     "rank": 411,
      "score": 0.402,
-     "percentile": 0.175,
+     "percentile": 0.177,
      "volatility": 0.219,
      "range_low": -0.201,
      "range_high": 0.401,
@@ -28777,14 +28723,68 @@
     },
     {
      "months": 24,
-     "rank": 412,
+     "rank": 411,
      "score": 0.402,
-     "percentile": 0.175,
+     "percentile": 0.177,
      "volatility": 0.219,
      "range_low": -0.248,
      "range_high": 0.664,
      "chance_of_loss": 0.359,
      "hist_chance_of_loss": 0.151
+    }
+   ],
+   "weight": null
+  },
+  {
+   "ticker": "CSX",
+   "name": "Csx Corp",
+   "industry": "Transport",
+   "price": 51.26,
+   "ret_1y": 0.4669,
+   "measures": {
+    "earnings_yield": 0.356,
+    "book_to_market": null,
+    "gross_prof": null,
+    "roa": 0.572,
+    "rev_growth": 0.069,
+    "leverage": 0.416
+   },
+   "traits": [
+    "Shrinking or slow revenue"
+   ],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 412,
+     "score": 0.402,
+     "percentile": 0.175,
+     "volatility": 0.226,
+     "range_low": -0.163,
+     "range_high": 0.261,
+     "chance_of_loss": 0.432,
+     "hist_chance_of_loss": 0.31
+    },
+    {
+     "months": 12,
+     "rank": 412,
+     "score": 0.402,
+     "percentile": 0.175,
+     "volatility": 0.226,
+     "range_low": -0.21,
+     "range_high": 0.411,
+     "chance_of_loss": 0.405,
+     "hist_chance_of_loss": 0.283
+    },
+    {
+     "months": 24,
+     "rank": 412,
+     "score": 0.402,
+     "percentile": 0.175,
+     "volatility": 0.226,
+     "range_low": -0.26,
+     "range_high": 0.68,
+     "chance_of_loss": 0.367,
+     "hist_chance_of_loss": 0.145
     }
    ],
    "weight": null
@@ -29672,7 +29672,7 @@
    "name": "C. H. Robinson Worldwide, Inc.",
    "industry": "Transport",
    "price": 143.68,
-   "ret_1y": -0.0819,
+   "ret_1y": -0.0818,
    "measures": {
     "earnings_yield": 0.471,
     "book_to_market": 0.17,
@@ -29989,62 +29989,6 @@
    "weight": null
   },
   {
-   "ticker": "DOW",
-   "name": "Dow Inc.",
-   "industry": "Chemicals & pharma",
-   "price": 29.91,
-   "ret_1y": 0.2967,
-   "measures": {
-    "earnings_yield": null,
-    "book_to_market": 0.877,
-    "gross_prof": 0.034,
-    "roa": null,
-    "rev_growth": 0.034,
-    "leverage": 0.327
-   },
-   "traits": [
-    "Cheap vs. book value",
-    "Low gross profitability",
-    "Shrinking or slow revenue"
-   ],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 435,
-     "score": 0.379,
-     "percentile": 0.129,
-     "volatility": 0.39,
-     "range_low": -0.296,
-     "range_high": 0.427,
-     "chance_of_loss": 0.497,
-     "hist_chance_of_loss": 0.552
-    },
-    {
-     "months": 12,
-     "rank": 435,
-     "score": 0.379,
-     "percentile": 0.129,
-     "volatility": 0.39,
-     "range_low": -0.391,
-     "range_high": 0.655,
-     "chance_of_loss": 0.496,
-     "hist_chance_of_loss": 0.407
-    },
-    {
-     "months": 24,
-     "rank": 435,
-     "score": 0.379,
-     "percentile": 0.129,
-     "volatility": 0.39,
-     "range_low": -0.503,
-     "range_high": 1.043,
-     "chance_of_loss": 0.494,
-     "hist_chance_of_loss": 0.522
-    }
-   ],
-   "weight": null
-  },
-  {
    "ticker": "AMP",
    "name": "Ameriprise Financial Inc",
    "industry": "Finance",
@@ -30065,9 +30009,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 436,
+     "rank": 435,
      "score": 0.378,
-     "percentile": 0.127,
+     "percentile": 0.129,
      "volatility": 0.237,
      "range_low": -0.172,
      "range_high": 0.272,
@@ -30076,9 +30020,9 @@
     },
     {
      "months": 12,
-     "rank": 436,
+     "rank": 435,
      "score": 0.378,
-     "percentile": 0.127,
+     "percentile": 0.129,
      "volatility": 0.237,
      "range_low": -0.223,
      "range_high": 0.427,
@@ -30087,9 +30031,9 @@
     },
     {
      "months": 24,
-     "rank": 436,
+     "rank": 435,
      "score": 0.378,
-     "percentile": 0.127,
+     "percentile": 0.129,
      "volatility": 0.237,
      "range_low": -0.278,
      "range_high": 0.705,
@@ -30104,7 +30048,7 @@
    "name": "Dupont De Nemours, Inc.",
    "industry": "Chemicals & pharma",
    "price": 154.58,
-   "ret_1y": 0.3117,
+   "ret_1y": 0.3167,
    "measures": {
     "earnings_yield": 0.08,
     "book_to_market": 0.853,
@@ -30123,10 +30067,10 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 437,
+     "rank": 436,
      "score": 0.378,
-     "percentile": 0.124,
-     "volatility": 0.277,
+     "percentile": 0.127,
+     "volatility": 0.278,
      "range_low": -0.206,
      "range_high": 0.313,
      "chance_of_loss": 0.458,
@@ -30134,25 +30078,81 @@
     },
     {
      "months": 12,
+     "rank": 436,
+     "score": 0.378,
+     "percentile": 0.127,
+     "volatility": 0.278,
+     "range_low": -0.27,
+     "range_high": 0.488,
+     "chance_of_loss": 0.441,
+     "hist_chance_of_loss": 0.351
+    },
+    {
+     "months": 24,
+     "rank": 436,
+     "score": 0.378,
+     "percentile": 0.127,
+     "volatility": 0.278,
+     "range_low": -0.343,
+     "range_high": 0.798,
+     "chance_of_loss": 0.417,
+     "hist_chance_of_loss": 0.263
+    }
+   ],
+   "weight": null
+  },
+  {
+   "ticker": "DOW",
+   "name": "Dow Inc.",
+   "industry": "Chemicals & pharma",
+   "price": 29.91,
+   "ret_1y": 0.3119,
+   "measures": {
+    "earnings_yield": null,
+    "book_to_market": 0.874,
+    "gross_prof": 0.034,
+    "roa": null,
+    "rev_growth": 0.034,
+    "leverage": 0.327
+   },
+   "traits": [
+    "Cheap vs. book value",
+    "Low gross profitability",
+    "Shrinking or slow revenue"
+   ],
+   "horizons": [
+    {
+     "months": 6,
      "rank": 437,
      "score": 0.378,
      "percentile": 0.124,
-     "volatility": 0.277,
-     "range_low": -0.269,
-     "range_high": 0.487,
-     "chance_of_loss": 0.441,
-     "hist_chance_of_loss": 0.351
+     "volatility": 0.389,
+     "range_low": -0.295,
+     "range_high": 0.425,
+     "chance_of_loss": 0.497,
+     "hist_chance_of_loss": 0.552
+    },
+    {
+     "months": 12,
+     "rank": 437,
+     "score": 0.378,
+     "percentile": 0.124,
+     "volatility": 0.389,
+     "range_low": -0.39,
+     "range_high": 0.653,
+     "chance_of_loss": 0.495,
+     "hist_chance_of_loss": 0.407
     },
     {
      "months": 24,
      "rank": 437,
      "score": 0.378,
      "percentile": 0.124,
-     "volatility": 0.277,
-     "range_low": -0.343,
-     "range_high": 0.797,
-     "chance_of_loss": 0.416,
-     "hist_chance_of_loss": 0.263
+     "volatility": 0.389,
+     "range_low": -0.501,
+     "range_high": 1.041,
+     "chance_of_loss": 0.494,
+     "hist_chance_of_loss": 0.522
     }
    ],
    "weight": null
@@ -33088,10 +33088,10 @@
    "name": "Estee Lauder Companies Inc",
    "industry": "Chemicals & pharma",
    "price": 114.94,
-   "ret_1y": 0.2346,
+   "ret_1y": 0.2385,
    "measures": {
     "earnings_yield": 0.022,
-    "book_to_market": 0.253,
+    "book_to_market": 0.251,
     "gross_prof": 0.905,
     "roa": 0.017,
     "rev_growth": 0.028,
@@ -33122,7 +33122,7 @@
      "percentile": 0.016,
      "volatility": 0.466,
      "range_low": -0.465,
-     "range_high": 0.765,
+     "range_high": 0.766,
      "chance_of_loss": 0.524,
      "hist_chance_of_loss": 0.272
     },
@@ -33201,10 +33201,10 @@
    "name": "Lyondellbasell Industries N.V.",
    "industry": "Chemicals & pharma",
    "price": 57.38,
-   "ret_1y": 0.2451,
+   "ret_1y": 0.2601,
    "measures": {
     "earnings_yield": 0.02,
-    "book_to_market": 0.87,
+    "book_to_market": 0.867,
     "gross_prof": 0.051,
     "roa": 0.03,
     "rev_growth": 0.019,
@@ -33223,9 +33223,9 @@
      "rank": 493,
      "score": 0.233,
      "percentile": 0.012,
-     "volatility": 0.41,
-     "range_low": -0.312,
-     "range_high": 0.447,
+     "volatility": 0.409,
+     "range_low": -0.311,
+     "range_high": 0.446,
      "chance_of_loss": 0.503,
      "hist_chance_of_loss": 0.402
     },
@@ -33234,9 +33234,9 @@
      "rank": 493,
      "score": 0.233,
      "percentile": 0.012,
-     "volatility": 0.41,
-     "range_low": -0.411,
-     "range_high": 0.685,
+     "volatility": 0.409,
+     "range_low": -0.41,
+     "range_high": 0.683,
      "chance_of_loss": 0.504,
      "hist_chance_of_loss": 0.319
     },
@@ -33245,10 +33245,10 @@
      "rank": 493,
      "score": 0.233,
      "percentile": 0.012,
-     "volatility": 0.41,
-     "range_low": -0.529,
-     "range_high": 1.086,
-     "chance_of_loss": 0.506,
+     "volatility": 0.409,
+     "range_low": -0.527,
+     "range_high": 1.083,
+     "chance_of_loss": 0.505,
      "hist_chance_of_loss": 0.301
     }
    ],
@@ -34610,7 +34610,7 @@
      {
       "ticker": "IDXX",
       "price": 671.64,
-      "now": 709.23,
+      "now": 709.24,
       "ret": 0.056,
       "sp_ret": -0.0255
      },
