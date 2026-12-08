@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:32:38+00:00",
+ "generated": "2026-12-08T07:16:36+00:00",
  "data_through": "2026-12-07",
  "demo": false,
  "holdout_from": 2023,
@@ -358,7 +358,7 @@
      "rank": 4,
      "ticker": "GOOGL",
      "name": "Alphabet Inc.",
-     "weight": 0.0696,
+     "weight": 0.0697,
      "score_rank": 25,
      "probability": 0.698,
      "percentile": 0.952,
@@ -494,10 +494,10 @@
      "rank": 11,
      "ticker": "UNH",
      "name": "Unitedhealth Group Inc",
-     "weight": 0.015,
-     "score_rank": 94,
-     "probability": 0.596,
-     "percentile": 0.812,
+     "weight": 0.0151,
+     "score_rank": 95,
+     "probability": 0.595,
+     "percentile": 0.81,
      "price": 358.6,
      "traits": [
       "Highly profitable business"
@@ -1179,9 +1179,9 @@
      "ticker": "ODFL",
      "name": "Old Dominion Freight Line, Inc.",
      "weight": 0.0015,
-     "score_rank": 95,
+     "score_rank": 94,
      "probability": 0.596,
-     "percentile": 0.81,
+     "percentile": 0.812,
      "price": 176.31,
      "traits": [
       "Strong return on assets",
@@ -1494,7 +1494,7 @@
      "rank": 65,
      "ticker": "PTC",
      "name": "Ptc Inc.",
-     "weight": 0.0011,
+     "weight": 0.001,
      "score_rank": 44,
      "probability": 0.644,
      "percentile": 0.913,
@@ -2520,7 +2520,7 @@
      "rank": 4,
      "ticker": "GOOGL",
      "name": "Alphabet Inc.",
-     "weight": 0.0696,
+     "weight": 0.0697,
      "score_rank": 25,
      "probability": 0.698,
      "percentile": 0.952,
@@ -2656,17 +2656,17 @@
      "rank": 11,
      "ticker": "UNH",
      "name": "Unitedhealth Group Inc",
-     "weight": 0.015,
-     "score_rank": 94,
-     "probability": 0.596,
-     "percentile": 0.812,
+     "weight": 0.0151,
+     "score_rank": 95,
+     "probability": 0.595,
+     "percentile": 0.81,
      "price": 358.6,
      "traits": [
       "Highly profitable business"
      ],
      "volatility": 0.425,
      "range_low": -0.426,
-     "range_high": 0.706,
+     "range_high": 0.707,
      "chance_of_loss": 0.51,
      "hist_chance_of_loss": 0.156
     },
@@ -3341,9 +3341,9 @@
      "ticker": "ODFL",
      "name": "Old Dominion Freight Line, Inc.",
      "weight": 0.0015,
-     "score_rank": 95,
+     "score_rank": 94,
      "probability": 0.596,
-     "percentile": 0.81,
+     "percentile": 0.812,
      "price": 176.31,
      "traits": [
       "Strong return on assets",
@@ -3656,7 +3656,7 @@
      "rank": 65,
      "ticker": "PTC",
      "name": "Ptc Inc.",
-     "weight": 0.0011,
+     "weight": 0.001,
      "score_rank": 44,
      "probability": 0.644,
      "percentile": 0.913,
@@ -4646,7 +4646,7 @@
      "rank": 4,
      "ticker": "GOOGL",
      "name": "Alphabet Inc.",
-     "weight": 0.0696,
+     "weight": 0.0697,
      "score_rank": 25,
      "probability": 0.698,
      "percentile": 0.952,
@@ -4782,17 +4782,17 @@
      "rank": 11,
      "ticker": "UNH",
      "name": "Unitedhealth Group Inc",
-     "weight": 0.015,
-     "score_rank": 94,
-     "probability": 0.596,
-     "percentile": 0.812,
+     "weight": 0.0151,
+     "score_rank": 95,
+     "probability": 0.595,
+     "percentile": 0.81,
      "price": 358.6,
      "traits": [
       "Highly profitable business"
      ],
      "volatility": 0.425,
      "range_low": -0.547,
-     "range_high": 1.116,
+     "range_high": 1.117,
      "chance_of_loss": 0.514,
      "hist_chance_of_loss": 0.133
     },
@@ -5467,9 +5467,9 @@
      "ticker": "ODFL",
      "name": "Old Dominion Freight Line, Inc.",
      "weight": 0.0015,
-     "score_rank": 95,
+     "score_rank": 94,
      "probability": 0.596,
-     "percentile": 0.81,
+     "percentile": 0.812,
      "price": 176.31,
      "traits": [
       "Strong return on assets",
@@ -5782,7 +5782,7 @@
      "rank": 65,
      "ticker": "PTC",
      "name": "Ptc Inc.",
-     "weight": 0.0011,
+     "weight": 0.001,
      "score_rank": 44,
      "probability": 0.644,
      "percentile": 0.913,
@@ -7652,7 +7652,7 @@
    "name": "Alphabet Inc.",
    "industry": "Software & business services",
    "price": 283.98,
-   "ret_1y": -0.1106,
+   "ret_1y": -0.1099,
    "measures": {
     "earnings_yield": 0.627,
     "book_to_market": 0.423,
@@ -7818,10 +7818,10 @@
    "name": "Alphabet Inc.",
    "industry": "Software & business services",
    "price": 287.75,
-   "ret_1y": -0.0989,
+   "ret_1y": -0.0983,
    "measures": {
     "earnings_yield": 0.612,
-    "book_to_market": 0.411,
+    "book_to_market": 0.409,
     "gross_prof": 0.547,
     "roa": 0.88,
     "rev_growth": 0.804,
@@ -7866,7 +7866,7 @@
      "hist_chance_of_loss": 0.05
     }
    ],
-   "weight": 0.0696
+   "weight": 0.0697
   },
   {
    "ticker": "FANG",
@@ -8912,7 +8912,7 @@
      "hist_chance_of_loss": 0.178
     }
    ],
-   "weight": 0.0011
+   "weight": 0.001
   },
   {
    "ticker": "FOX",
@@ -10236,7 +10236,7 @@
    "ret_1y": -0.5243,
    "measures": {
     "earnings_yield": 0.952,
-    "book_to_market": 0.629,
+    "book_to_market": 0.631,
     "gross_prof": null,
     "roa": 0.511,
     "rev_growth": 0.842,
@@ -11578,60 +11578,6 @@
    "weight": 0.0006
   },
   {
-   "ticker": "UNH",
-   "name": "Unitedhealth Group Inc",
-   "industry": "Finance",
-   "price": 358.6,
-   "ret_1y": 0.1164,
-   "measures": {
-    "earnings_yield": 0.508,
-    "book_to_market": null,
-    "gross_prof": 0.997,
-    "roa": 0.375,
-    "rev_growth": 0.734,
-    "leverage": 0.461
-   },
-   "traits": [
-    "Highly profitable business"
-   ],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 94,
-     "score": 0.596,
-     "percentile": 0.812,
-     "volatility": 0.425,
-     "range_low": -0.323,
-     "range_high": 0.462,
-     "chance_of_loss": 0.507,
-     "hist_chance_of_loss": 0.242
-    },
-    {
-     "months": 12,
-     "rank": 94,
-     "score": 0.596,
-     "percentile": 0.812,
-     "volatility": 0.425,
-     "range_low": -0.426,
-     "range_high": 0.706,
-     "chance_of_loss": 0.51,
-     "hist_chance_of_loss": 0.156
-    },
-    {
-     "months": 24,
-     "rank": 94,
-     "score": 0.596,
-     "percentile": 0.812,
-     "volatility": 0.425,
-     "range_low": -0.547,
-     "range_high": 1.116,
-     "chance_of_loss": 0.514,
-     "hist_chance_of_loss": 0.133
-    }
-   ],
-   "weight": 0.015
-  },
-  {
    "ticker": "ODFL",
    "name": "Old Dominion Freight Line, Inc.",
    "industry": "Transport",
@@ -11652,9 +11598,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 95,
+     "rank": 94,
      "score": 0.596,
-     "percentile": 0.81,
+     "percentile": 0.812,
      "volatility": 0.312,
      "range_low": -0.234,
      "range_high": 0.348,
@@ -11663,9 +11609,9 @@
     },
     {
      "months": 12,
-     "rank": 95,
+     "rank": 94,
      "score": 0.596,
-     "percentile": 0.81,
+     "percentile": 0.812,
      "volatility": 0.312,
      "range_low": -0.308,
      "range_high": 0.539,
@@ -11674,9 +11620,9 @@
     },
     {
      "months": 24,
-     "rank": 95,
+     "rank": 94,
      "score": 0.596,
-     "percentile": 0.81,
+     "percentile": 0.812,
      "volatility": 0.312,
      "range_low": -0.395,
      "range_high": 0.874,
@@ -11685,6 +11631,60 @@
     }
    ],
    "weight": 0.0015
+  },
+  {
+   "ticker": "UNH",
+   "name": "Unitedhealth Group Inc",
+   "industry": "Finance",
+   "price": 358.6,
+   "ret_1y": 0.1236,
+   "measures": {
+    "earnings_yield": 0.505,
+    "book_to_market": null,
+    "gross_prof": 0.997,
+    "roa": 0.375,
+    "rev_growth": 0.734,
+    "leverage": 0.461
+   },
+   "traits": [
+    "Highly profitable business"
+   ],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 95,
+     "score": 0.595,
+     "percentile": 0.81,
+     "volatility": 0.425,
+     "range_low": -0.323,
+     "range_high": 0.462,
+     "chance_of_loss": 0.507,
+     "hist_chance_of_loss": 0.242
+    },
+    {
+     "months": 12,
+     "rank": 95,
+     "score": 0.595,
+     "percentile": 0.81,
+     "volatility": 0.425,
+     "range_low": -0.426,
+     "range_high": 0.707,
+     "chance_of_loss": 0.51,
+     "hist_chance_of_loss": 0.156
+    },
+    {
+     "months": 24,
+     "rank": 95,
+     "score": 0.595,
+     "percentile": 0.81,
+     "volatility": 0.425,
+     "range_low": -0.547,
+     "range_high": 1.117,
+     "chance_of_loss": 0.514,
+     "hist_chance_of_loss": 0.133
+    }
+   ],
+   "weight": 0.0151
   },
   {
    "ticker": "DPZ",
@@ -12450,7 +12450,7 @@
    "name": "Brown Forman Corp",
    "industry": "Manufacturing",
    "price": 29.73,
-   "ret_1y": 0.0615,
+   "ret_1y": 0.0698,
    "measures": {
     "earnings_yield": 0.769,
     "book_to_market": 0.542,
@@ -12468,10 +12468,10 @@
      "rank": 110,
      "score": 0.586,
      "percentile": 0.78,
-     "volatility": 0.252,
+     "volatility": 0.253,
      "range_low": -0.185,
-     "range_high": 0.287,
-     "chance_of_loss": 0.446,
+     "range_high": 0.288,
+     "chance_of_loss": 0.447,
      "hist_chance_of_loss": 0.429
     },
     {
@@ -12479,10 +12479,10 @@
      "rank": 110,
      "score": 0.586,
      "percentile": 0.78,
-     "volatility": 0.252,
-     "range_low": -0.24,
-     "range_high": 0.45,
-     "chance_of_loss": 0.424,
+     "volatility": 0.253,
+     "range_low": -0.241,
+     "range_high": 0.451,
+     "chance_of_loss": 0.425,
      "hist_chance_of_loss": 0.354
     },
     {
@@ -12490,10 +12490,10 @@
      "rank": 110,
      "score": 0.586,
      "percentile": 0.78,
-     "volatility": 0.252,
-     "range_low": -0.303,
-     "range_high": 0.739,
-     "chance_of_loss": 0.393,
+     "volatility": 0.253,
+     "range_low": -0.304,
+     "range_high": 0.741,
+     "chance_of_loss": 0.394,
      "hist_chance_of_loss": 0.294
     }
    ],
@@ -13797,7 +13797,7 @@
    "price": 146.71,
    "ret_1y": 0.6438,
    "measures": {
-    "earnings_yield": 0.209,
+    "earnings_yield": 0.211,
     "book_to_market": 0.32,
     "gross_prof": 0.217,
     "roa": 0.754,
@@ -13812,7 +13812,7 @@
     {
      "months": 6,
      "rank": 135,
-     "score": 0.562,
+     "score": 0.563,
      "percentile": 0.73,
      "volatility": 0.733,
      "range_low": -0.532,
@@ -13823,7 +13823,7 @@
     {
      "months": 12,
      "rank": 135,
-     "score": 0.562,
+     "score": 0.563,
      "percentile": 0.73,
      "volatility": 0.733,
      "range_low": -0.676,
@@ -13834,7 +13834,7 @@
     {
      "months": 24,
      "rank": 135,
-     "score": 0.562,
+     "score": 0.563,
      "percentile": 0.73,
      "volatility": 0.733,
      "range_low": -0.819,
@@ -16982,7 +16982,7 @@
    "ret_1y": 0.3394,
    "measures": {
     "earnings_yield": 0.468,
-    "book_to_market": 0.409,
+    "book_to_market": 0.411,
     "gross_prof": null,
     "roa": 0.633,
     "rev_growth": null,
@@ -16993,7 +16993,7 @@
     {
      "months": 6,
      "rank": 194,
-     "score": 0.528,
+     "score": 0.529,
      "percentile": 0.611,
      "volatility": 0.312,
      "range_low": -0.234,
@@ -17004,7 +17004,7 @@
     {
      "months": 12,
      "rank": 194,
-     "score": 0.528,
+     "score": 0.529,
      "percentile": 0.611,
      "volatility": 0.312,
      "range_low": -0.308,
@@ -17015,7 +17015,7 @@
     {
      "months": 24,
      "rank": 194,
-     "score": 0.528,
+     "score": 0.529,
      "percentile": 0.611,
      "volatility": 0.312,
      "range_low": -0.395,
@@ -18817,7 +18817,7 @@
    "ret_1y": -0.3267,
    "measures": {
     "earnings_yield": 0.414,
-    "book_to_market": 0.631,
+    "book_to_market": 0.633,
     "gross_prof": 0.603,
     "roa": 0.458,
     "rev_growth": 0.088,
@@ -18831,7 +18831,7 @@
     {
      "months": 6,
      "rank": 228,
-     "score": 0.51,
+     "score": 0.511,
      "percentile": 0.542,
      "volatility": 0.311,
      "range_low": -0.234,
@@ -18842,7 +18842,7 @@
     {
      "months": 12,
      "rank": 228,
-     "score": 0.51,
+     "score": 0.511,
      "percentile": 0.542,
      "volatility": 0.311,
      "range_low": -0.307,
@@ -18853,7 +18853,7 @@
     {
      "months": 24,
      "rank": 228,
-     "score": 0.51,
+     "score": 0.511,
      "percentile": 0.542,
      "volatility": 0.311,
      "range_low": -0.394,
@@ -20659,7 +20659,7 @@
    "name": "Analog Devices Inc",
    "industry": "Tech hardware & electronics",
    "price": 339.26,
-   "ret_1y": 0.2946,
+   "ret_1y": 0.2987,
    "measures": {
     "earnings_yield": 0.124,
     "book_to_market": 0.46,
@@ -20702,7 +20702,7 @@
      "percentile": 0.474,
      "volatility": 0.306,
      "range_low": -0.387,
-     "range_high": 0.862,
+     "range_high": 0.861,
      "chance_of_loss": 0.439,
      "hist_chance_of_loss": 0.006
     }
@@ -21882,58 +21882,6 @@
    "weight": null
   },
   {
-   "ticker": "AIZ",
-   "name": "Assurant, Inc.",
-   "industry": "Finance",
-   "price": 314.34,
-   "ret_1y": 0.3977,
-   "measures": {
-    "earnings_yield": 0.771,
-    "book_to_market": 0.633,
-    "gross_prof": null,
-    "roa": 0.235,
-    "rev_growth": 0.559,
-    "leverage": 0.212
-   },
-   "traits": [],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 285,
-     "score": 0.485,
-     "percentile": 0.427,
-     "volatility": 0.23,
-     "range_low": -0.166,
-     "range_high": 0.266,
-     "chance_of_loss": 0.435,
-     "hist_chance_of_loss": 0.288
-    },
-    {
-     "months": 12,
-     "rank": 285,
-     "score": 0.485,
-     "percentile": 0.427,
-     "volatility": 0.23,
-     "range_low": -0.215,
-     "range_high": 0.417,
-     "chance_of_loss": 0.408,
-     "hist_chance_of_loss": 0.203
-    },
-    {
-     "months": 24,
-     "rank": 285,
-     "score": 0.485,
-     "percentile": 0.427,
-     "volatility": 0.23,
-     "range_low": -0.267,
-     "range_high": 0.69,
-     "chance_of_loss": 0.371,
-     "hist_chance_of_loss": 0.083
-    }
-   ],
-   "weight": null
-  },
-  {
    "ticker": "PKG",
    "name": "Packaging Corp Of America",
    "industry": "Manufacturing",
@@ -21951,9 +21899,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 286,
+     "rank": 285,
      "score": 0.485,
-     "percentile": 0.425,
+     "percentile": 0.427,
      "volatility": 0.213,
      "range_low": -0.152,
      "range_high": 0.248,
@@ -21962,9 +21910,9 @@
     },
     {
      "months": 12,
-     "rank": 286,
+     "rank": 285,
      "score": 0.485,
-     "percentile": 0.425,
+     "percentile": 0.427,
      "volatility": 0.213,
      "range_low": -0.194,
      "range_high": 0.392,
@@ -21973,14 +21921,66 @@
     },
     {
      "months": 24,
-     "rank": 286,
+     "rank": 285,
      "score": 0.485,
-     "percentile": 0.425,
+     "percentile": 0.427,
      "volatility": 0.213,
      "range_low": -0.238,
      "range_high": 0.65,
      "chance_of_loss": 0.352,
      "hist_chance_of_loss": 0.128
+    }
+   ],
+   "weight": null
+  },
+  {
+   "ticker": "AIZ",
+   "name": "Assurant, Inc.",
+   "industry": "Finance",
+   "price": 314.34,
+   "ret_1y": 0.402,
+   "measures": {
+    "earnings_yield": 0.771,
+    "book_to_market": 0.629,
+    "gross_prof": null,
+    "roa": 0.235,
+    "rev_growth": 0.559,
+    "leverage": 0.212
+   },
+   "traits": [],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 286,
+     "score": 0.484,
+     "percentile": 0.425,
+     "volatility": 0.23,
+     "range_low": -0.166,
+     "range_high": 0.265,
+     "chance_of_loss": 0.435,
+     "hist_chance_of_loss": 0.288
+    },
+    {
+     "months": 12,
+     "rank": 286,
+     "score": 0.484,
+     "percentile": 0.425,
+     "volatility": 0.23,
+     "range_low": -0.215,
+     "range_high": 0.417,
+     "chance_of_loss": 0.408,
+     "hist_chance_of_loss": 0.203
+    },
+    {
+     "months": 24,
+     "rank": 286,
+     "score": 0.484,
+     "percentile": 0.425,
+     "volatility": 0.23,
+     "range_low": -0.267,
+     "range_high": 0.689,
+     "chance_of_loss": 0.371,
+     "hist_chance_of_loss": 0.083
     }
    ],
    "weight": null
@@ -22968,6 +22968,60 @@
    "weight": null
   },
   {
+   "ticker": "HOOD",
+   "name": "Robinhood Markets, Inc.",
+   "industry": "Finance",
+   "price": 69.09,
+   "ret_1y": -0.4623,
+   "measures": {
+    "earnings_yield": 0.508,
+    "book_to_market": 0.341,
+    "gross_prof": null,
+    "roa": 0.314,
+    "rev_growth": 0.976,
+    "leverage": 0.208
+   },
+   "traits": [
+    "Fast revenue growth"
+   ],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 305,
+     "score": 0.474,
+     "percentile": 0.387,
+     "volatility": 0.765,
+     "range_low": -0.551,
+     "range_high": 0.799,
+     "chance_of_loss": 0.578,
+     "hist_chance_of_loss": 0.417
+    },
+    {
+     "months": 12,
+     "rank": 305,
+     "score": 0.474,
+     "percentile": 0.387,
+     "volatility": 0.765,
+     "range_low": -0.697,
+     "range_high": 1.156,
+     "chance_of_loss": 0.61,
+     "hist_chance_of_loss": 0.352
+    },
+    {
+     "months": 24,
+     "rank": 305,
+     "score": 0.474,
+     "percentile": 0.387,
+     "volatility": 0.765,
+     "range_low": -0.837,
+     "range_high": 1.615,
+     "chance_of_loss": 0.653,
+     "hist_chance_of_loss": 0.167
+    }
+   ],
+   "weight": null
+  },
+  {
    "ticker": "PPL",
    "name": "Ppl Corp",
    "industry": "Utilities",
@@ -22985,9 +23039,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 305,
+     "rank": 306,
      "score": 0.474,
-     "percentile": 0.387,
+     "percentile": 0.385,
      "volatility": 0.149,
      "range_low": -0.096,
      "range_high": 0.185,
@@ -22996,9 +23050,9 @@
     },
     {
      "months": 12,
-     "rank": 305,
+     "rank": 306,
      "score": 0.474,
-     "percentile": 0.387,
+     "percentile": 0.385,
      "volatility": 0.149,
      "range_low": -0.115,
      "range_high": 0.297,
@@ -23007,9 +23061,9 @@
     },
     {
      "months": 24,
-     "rank": 305,
+     "rank": 306,
      "score": 0.474,
-     "percentile": 0.387,
+     "percentile": 0.385,
      "volatility": 0.149,
      "range_low": -0.124,
      "range_high": 0.504,
@@ -23040,9 +23094,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 306,
+     "rank": 307,
      "score": 0.474,
-     "percentile": 0.385,
+     "percentile": 0.383,
      "volatility": 0.229,
      "range_low": -0.165,
      "range_high": 0.264,
@@ -23051,9 +23105,9 @@
     },
     {
      "months": 12,
-     "rank": 306,
+     "rank": 307,
      "score": 0.474,
-     "percentile": 0.385,
+     "percentile": 0.383,
      "volatility": 0.229,
      "range_low": -0.213,
      "range_high": 0.415,
@@ -23062,68 +23116,14 @@
     },
     {
      "months": 24,
-     "rank": 306,
+     "rank": 307,
      "score": 0.474,
-     "percentile": 0.385,
+     "percentile": 0.383,
      "volatility": 0.229,
      "range_low": -0.264,
      "range_high": 0.686,
      "chance_of_loss": 0.37,
      "hist_chance_of_loss": 0.244
-    }
-   ],
-   "weight": null
-  },
-  {
-   "ticker": "HOOD",
-   "name": "Robinhood Markets, Inc.",
-   "industry": "Finance",
-   "price": 69.09,
-   "ret_1y": -0.4623,
-   "measures": {
-    "earnings_yield": 0.505,
-    "book_to_market": 0.341,
-    "gross_prof": null,
-    "roa": 0.314,
-    "rev_growth": 0.976,
-    "leverage": 0.208
-   },
-   "traits": [
-    "Fast revenue growth"
-   ],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 307,
-     "score": 0.474,
-     "percentile": 0.383,
-     "volatility": 0.765,
-     "range_low": -0.551,
-     "range_high": 0.799,
-     "chance_of_loss": 0.578,
-     "hist_chance_of_loss": 0.417
-    },
-    {
-     "months": 12,
-     "rank": 307,
-     "score": 0.474,
-     "percentile": 0.383,
-     "volatility": 0.765,
-     "range_low": -0.697,
-     "range_high": 1.156,
-     "chance_of_loss": 0.61,
-     "hist_chance_of_loss": 0.352
-    },
-    {
-     "months": 24,
-     "rank": 307,
-     "score": 0.474,
-     "percentile": 0.383,
-     "volatility": 0.765,
-     "range_low": -0.837,
-     "range_high": 1.615,
-     "chance_of_loss": 0.653,
-     "hist_chance_of_loss": 0.167
     }
    ],
    "weight": null
@@ -24210,9 +24210,9 @@
    "name": "Arthur J. Gallagher & Co.",
    "industry": "Finance",
    "price": 291.02,
-   "ret_1y": 0.1891,
+   "ret_1y": 0.192,
    "measures": {
-    "earnings_yield": 0.211,
+    "earnings_yield": 0.209,
     "book_to_market": 0.607,
     "gross_prof": null,
     "roa": 0.176,
@@ -24226,7 +24226,7 @@
     {
      "months": 6,
      "rank": 328,
-     "score": 0.462,
+     "score": 0.461,
      "percentile": 0.341,
      "volatility": 0.287,
      "range_low": -0.214,
@@ -24237,7 +24237,7 @@
     {
      "months": 12,
      "rank": 328,
-     "score": 0.462,
+     "score": 0.461,
      "percentile": 0.341,
      "volatility": 0.287,
      "range_low": -0.281,
@@ -24248,7 +24248,7 @@
     {
      "months": 24,
      "rank": 328,
-     "score": 0.462,
+     "score": 0.461,
      "percentile": 0.341,
      "volatility": 0.287,
      "range_low": -0.358,
@@ -29355,7 +29355,7 @@
    "ticker": "HON",
    "name": "Honeywell International Inc",
    "industry": "Manufacturing",
-   "price": 230.24,
+   "price": 230.25,
    "ret_1y": 0.1614,
    "measures": {
     "earnings_yield": 0.425,
@@ -33465,7 +33465,7 @@
   {
    "industry": "Retail",
    "portfolio": 0.1164,
-   "sp500": 0.0864,
+   "sp500": 0.0863,
    "holdings": [
     "AMZN",
     "FAST",
@@ -33477,8 +33477,8 @@
   },
   {
    "industry": "Finance",
-   "portfolio": 0.0892,
-   "sp500": 0.1305,
+   "portfolio": 0.0893,
+   "sp500": 0.1306,
    "holdings": [
     "BRK-B",
     "UNH",
