@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T22:20:49+00:00",
+ "generated": "2026-12-09T06:03:12+00:00",
  "data_through": "2026-12-08",
  "demo": false,
  "holdout_from": 2023,
@@ -534,7 +534,7 @@
      "score_rank": 29,
      "probability": 0.682,
      "percentile": 0.944,
-     "price": 188.96,
+     "price": 188.97,
      "traits": [
       "Expensive vs. book value",
       "Highly profitable business",
@@ -1497,14 +1497,14 @@
      "score_rank": 16,
      "probability": 0.714,
      "percentile": 0.97,
-     "price": 101.32,
+     "price": 101.33,
      "traits": [
       "Cheap vs. earnings",
       "Strong return on assets",
       "Low debt"
      ],
      "volatility": 0.22,
-     "range_low": -0.158,
+     "range_low": -0.157,
      "range_high": 0.255,
      "chance_of_loss": 0.429,
      "hist_chance_of_loss": 0.328
@@ -2694,7 +2694,7 @@
      "score_rank": 29,
      "probability": 0.682,
      "percentile": 0.944,
-     "price": 188.96,
+     "price": 188.97,
      "traits": [
       "Expensive vs. book value",
       "Highly profitable business",
@@ -3657,7 +3657,7 @@
      "score_rank": 16,
      "probability": 0.714,
      "percentile": 0.97,
-     "price": 101.32,
+     "price": 101.33,
      "traits": [
       "Cheap vs. earnings",
       "Strong return on assets",
@@ -4818,7 +4818,7 @@
      "score_rank": 29,
      "probability": 0.682,
      "percentile": 0.944,
-     "price": 188.96,
+     "price": 188.97,
      "traits": [
       "Expensive vs. book value",
       "Highly profitable business",
@@ -5781,7 +5781,7 @@
      "score_rank": 16,
      "probability": 0.714,
      "percentile": 0.97,
-     "price": 101.32,
+     "price": 101.33,
      "traits": [
       "Cheap vs. earnings",
       "Strong return on assets",
@@ -7318,8 +7318,8 @@
    "ticker": "TROW",
    "name": "Price T Rowe Group Inc",
    "industry": "Finance",
-   "price": 101.32,
-   "ret_1y": 0.0417,
+   "price": 101.33,
+   "ret_1y": 0.0418,
    "measures": {
     "earnings_yield": 0.926,
     "book_to_market": 0.741,
@@ -7340,7 +7340,7 @@
      "score": 0.714,
      "percentile": 0.97,
      "volatility": 0.22,
-     "range_low": -0.158,
+     "range_low": -0.157,
      "range_high": 0.255,
      "chance_of_loss": 0.429,
      "hist_chance_of_loss": 0.328
@@ -8027,7 +8027,7 @@
    "ticker": "LRCX",
    "name": "Lam Research Corp",
    "industry": "Tech hardware & electronics",
-   "price": 188.96,
+   "price": 188.97,
    "ret_1y": 0.2189,
    "measures": {
     "earnings_yield": 0.46,
@@ -13088,7 +13088,7 @@
    "name": "Ross Stores, Inc.",
    "industry": "Retail",
    "price": 194.67,
-   "ret_1y": 0.113,
+   "ret_1y": 0.1155,
    "measures": {
     "earnings_yield": 0.481,
     "book_to_market": 0.192,
@@ -13106,9 +13106,9 @@
      "rank": 122,
      "score": 0.574,
      "percentile": 0.756,
-     "volatility": 0.243,
-     "range_low": -0.177,
-     "range_high": 0.278,
+     "volatility": 0.242,
+     "range_low": -0.176,
+     "range_high": 0.277,
      "chance_of_loss": 0.441,
      "hist_chance_of_loss": 0.273
     },
@@ -13117,7 +13117,7 @@
      "rank": 122,
      "score": 0.574,
      "percentile": 0.756,
-     "volatility": 0.243,
+     "volatility": 0.242,
      "range_low": -0.229,
      "range_high": 0.435,
      "chance_of_loss": 0.417,
@@ -13128,7 +13128,7 @@
      "rank": 122,
      "score": 0.574,
      "percentile": 0.756,
-     "volatility": 0.243,
+     "volatility": 0.242,
      "range_low": -0.287,
      "range_high": 0.717,
      "chance_of_loss": 0.384,
@@ -14063,7 +14063,7 @@
    "name": "Ameren Corp",
    "industry": "Utilities",
    "price": 111.82,
-   "ret_1y": 0.0813,
+   "ret_1y": 0.0885,
    "measures": {
     "earnings_yield": null,
     "book_to_market": 0.706,
@@ -14079,20 +14079,20 @@
      "rank": 140,
      "score": 0.56,
      "percentile": 0.72,
-     "volatility": 0.169,
+     "volatility": 0.168,
      "range_low": -0.113,
      "range_high": 0.204,
      "chance_of_loss": 0.391,
-     "hist_chance_of_loss": 0.232
+     "hist_chance_of_loss": 0.227
     },
     {
      "months": 12,
      "rank": 140,
      "score": 0.56,
      "percentile": 0.72,
-     "volatility": 0.169,
+     "volatility": 0.168,
      "range_low": -0.139,
-     "range_high": 0.326,
+     "range_high": 0.325,
      "chance_of_loss": 0.348,
      "hist_chance_of_loss": 0.141
     },
@@ -14101,9 +14101,9 @@
      "rank": 140,
      "score": 0.56,
      "percentile": 0.72,
-     "volatility": 0.169,
-     "range_low": -0.16,
-     "range_high": 0.548,
+     "volatility": 0.168,
+     "range_low": -0.159,
+     "range_high": 0.547,
      "chance_of_loss": 0.29,
      "hist_chance_of_loss": 0.067
     }
@@ -17289,60 +17289,6 @@
    "weight": null
   },
   {
-   "ticker": "BLK",
-   "name": "Blackrock, Inc.",
-   "industry": "Finance",
-   "price": 1135.08,
-   "ret_1y": 0.107,
-   "measures": {
-    "earnings_yield": 0.418,
-    "book_to_market": 0.565,
-    "gross_prof": null,
-    "roa": 0.297,
-    "rev_growth": 0.861,
-    "leverage": 0.508
-   },
-   "traits": [
-    "Fast revenue growth"
-   ],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 200,
-     "score": 0.525,
-     "percentile": 0.599,
-     "volatility": 0.212,
-     "range_low": -0.151,
-     "range_high": 0.248,
-     "chance_of_loss": 0.424,
-     "hist_chance_of_loss": 0.293
-    },
-    {
-     "months": 12,
-     "rank": 200,
-     "score": 0.525,
-     "percentile": 0.599,
-     "volatility": 0.212,
-     "range_low": -0.193,
-     "range_high": 0.39,
-     "chance_of_loss": 0.393,
-     "hist_chance_of_loss": 0.229
-    },
-    {
-     "months": 24,
-     "rank": 200,
-     "score": 0.525,
-     "percentile": 0.599,
-     "volatility": 0.212,
-     "range_low": -0.237,
-     "range_high": 0.648,
-     "chance_of_loss": 0.351,
-     "hist_chance_of_loss": 0.094
-    }
-   ],
-   "weight": null
-  },
-  {
    "ticker": "APO",
    "name": "Apollo Global Management, Inc.",
    "industry": "Finance",
@@ -17365,9 +17311,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 201,
+     "rank": 200,
      "score": 0.525,
-     "percentile": 0.597,
+     "percentile": 0.599,
      "volatility": 0.32,
      "range_low": -0.241,
      "range_high": 0.355,
@@ -17376,9 +17322,9 @@
     },
     {
      "months": 12,
-     "rank": 201,
+     "rank": 200,
      "score": 0.525,
-     "percentile": 0.597,
+     "percentile": 0.599,
      "volatility": 0.32,
      "range_low": -0.317,
      "range_high": 0.55,
@@ -17387,14 +17333,68 @@
     },
     {
      "months": 24,
-     "rank": 201,
+     "rank": 200,
      "score": 0.525,
-     "percentile": 0.597,
+     "percentile": 0.599,
      "volatility": 0.32,
      "range_low": -0.406,
      "range_high": 0.891,
      "chance_of_loss": 0.449,
      "hist_chance_of_loss": 0.139
+    }
+   ],
+   "weight": null
+  },
+  {
+   "ticker": "BLK",
+   "name": "Blackrock, Inc.",
+   "industry": "Finance",
+   "price": 1135.08,
+   "ret_1y": 0.1126,
+   "measures": {
+    "earnings_yield": 0.412,
+    "book_to_market": 0.565,
+    "gross_prof": null,
+    "roa": 0.297,
+    "rev_growth": 0.861,
+    "leverage": 0.508
+   },
+   "traits": [
+    "Fast revenue growth"
+   ],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 201,
+     "score": 0.524,
+     "percentile": 0.597,
+     "volatility": 0.212,
+     "range_low": -0.151,
+     "range_high": 0.247,
+     "chance_of_loss": 0.424,
+     "hist_chance_of_loss": 0.293
+    },
+    {
+     "months": 12,
+     "rank": 201,
+     "score": 0.524,
+     "percentile": 0.597,
+     "volatility": 0.212,
+     "range_low": -0.193,
+     "range_high": 0.39,
+     "chance_of_loss": 0.393,
+     "hist_chance_of_loss": 0.229
+    },
+    {
+     "months": 24,
+     "rank": 201,
+     "score": 0.524,
+     "percentile": 0.597,
+     "volatility": 0.212,
+     "range_low": -0.236,
+     "range_high": 0.648,
+     "chance_of_loss": 0.351,
+     "hist_chance_of_loss": 0.094
     }
    ],
    "weight": null
@@ -18495,7 +18495,7 @@
    "price": 109.83,
    "ret_1y": 0.3579,
    "measures": {
-    "earnings_yield": 0.414,
+    "earnings_yield": 0.416,
     "book_to_market": 0.551,
     "gross_prof": 0.22,
     "roa": 0.466,
@@ -18507,7 +18507,7 @@
     {
      "months": 6,
      "rank": 222,
-     "score": 0.512,
+     "score": 0.513,
      "percentile": 0.554,
      "volatility": 0.505,
      "range_low": -0.382,
@@ -18518,7 +18518,7 @@
     {
      "months": 12,
      "rank": 222,
-     "score": 0.512,
+     "score": 0.513,
      "percentile": 0.554,
      "volatility": 0.505,
      "range_low": -0.5,
@@ -18529,7 +18529,7 @@
     {
      "months": 24,
      "rank": 222,
-     "score": 0.512,
+     "score": 0.513,
      "percentile": 0.554,
      "volatility": 0.505,
      "range_low": -0.636,
@@ -20756,8 +20756,8 @@
    "ticker": "FTNT",
    "name": "Fortinet, Inc.",
    "industry": "Tech hardware & electronics",
-   "price": 184.55,
-   "ret_1y": 1.2748,
+   "price": 184.56,
+   "ret_1y": 1.2749,
    "measures": {
     "earnings_yield": 0.157,
     "book_to_market": 0.019,
@@ -22864,7 +22864,7 @@
    "price": 329.02,
    "ret_1y": -0.0379,
    "measures": {
-    "earnings_yield": 0.412,
+    "earnings_yield": 0.414,
     "book_to_market": 0.306,
     "gross_prof": 0.312,
     "roa": 0.621,
@@ -27290,7 +27290,7 @@
      "score": 0.423,
      "percentile": 0.226,
      "volatility": 0.293,
-     "range_low": -0.218,
+     "range_low": -0.219,
      "range_high": 0.328,
      "chance_of_loss": 0.464,
      "hist_chance_of_loss": 0.263
@@ -29404,7 +29404,7 @@
    "price": 231.7,
    "ret_1y": 0.1687,
    "measures": {
-    "earnings_yield": 0.416,
+    "earnings_yield": 0.418,
     "book_to_market": 0.234,
     "gross_prof": 0.298,
     "roa": 0.544,
@@ -33814,7 +33814,7 @@
      },
      {
       "date": "2026-11-03",
-      "ret": -0.0159,
+      "ret": -0.0158,
       "sp_ret": -0.0398,
       "beat": 9,
       "n": 15,
@@ -34179,7 +34179,7 @@
      },
      {
       "date": "2026-11-03",
-      "ret": -0.0159,
+      "ret": -0.0158,
       "sp_ret": -0.0398,
       "beat": 9,
       "n": 15,
@@ -34544,7 +34544,7 @@
      },
      {
       "date": "2026-11-03",
-      "ret": -0.0159,
+      "ret": -0.0158,
       "sp_ret": -0.0398,
       "beat": 9,
       "n": 15,
@@ -34628,7 +34628,7 @@
      {
       "ticker": "FTNT",
       "price": 126.21,
-      "now": 184.55,
+      "now": 184.56,
       "ret": 0.4623,
       "sp_ret": -0.0369
      },
@@ -34649,7 +34649,7 @@
      {
       "ticker": "LRCX",
       "price": 227.56,
-      "now": 188.96,
+      "now": 188.97,
       "ret": -0.1696,
       "sp_ret": -0.0369
      },
