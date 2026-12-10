@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09T06:03:12+00:00",
- "data_through": "2026-12-08",
+ "generated": "2026-12-10T01:26:14+00:00",
+ "data_through": "2026-12-09",
  "demo": false,
  "holdout_from": 2023,
  "top_fraction": 0.2,
@@ -56,7 +56,7 @@
     {
      "start": "2016-10",
      "end": "2017-04",
-     "picks": 0.1334,
+     "picks": 0.1335,
      "average_stock": 0.1295,
      "sp500": 0.1316,
      "pick_wins": 35,
@@ -1504,7 +1504,7 @@
       "Low debt"
      ],
      "volatility": 0.22,
-     "range_low": -0.157,
+     "range_low": -0.158,
      "range_high": 0.255,
      "chance_of_loss": 0.429,
      "hist_chance_of_loss": 0.328
@@ -7340,7 +7340,7 @@
      "score": 0.714,
      "percentile": 0.97,
      "volatility": 0.22,
-     "range_low": -0.157,
+     "range_low": -0.158,
      "range_high": 0.255,
      "chance_of_loss": 0.429,
      "hist_chance_of_loss": 0.328
@@ -24782,7 +24782,7 @@
      "volatility": 0.18,
      "range_low": -0.181,
      "range_high": 0.575,
-     "chance_of_loss": 0.308,
+     "chance_of_loss": 0.309,
      "hist_chance_of_loss": 0.256
     }
    ],
@@ -33578,15 +33578,24 @@
    {
     "months": 6,
     "label": "6 months",
-    "picks": 2505,
+    "picks": 2604,
     "closed": 0,
-    "open": 2505,
+    "open": 2604,
     "closed_wins": 0,
     "closed_losses": 0,
-    "open_beating": 1367,
-    "avg_ret": -0.0353,
-    "avg_sp_ret": -0.0143,
+    "open_beating": 1443,
+    "avg_ret": -0.0341,
+    "avg_sp_ret": -0.0138,
     "cohorts": [
+     {
+      "date": "2026-12-09",
+      "ret": -0.0,
+      "sp_ret": -0.0,
+      "beat": 76,
+      "n": 99,
+      "closed": false,
+      "tickers": "MSFT NVDA AMZN GOOGL AVGO"
+     },
      {
       "date": "2026-12-08",
       "ret": 0.0,
@@ -33938,20 +33947,29 @@
       "sp_ret": -0.0369
      }
     ],
-    "latest_date": "2026-12-08"
+    "latest_date": "2026-12-09"
    },
    {
     "months": 12,
     "label": "1 year",
-    "picks": 2505,
+    "picks": 2604,
     "closed": 0,
-    "open": 2505,
+    "open": 2604,
     "closed_wins": 0,
     "closed_losses": 0,
-    "open_beating": 1369,
-    "avg_ret": -0.0356,
-    "avg_sp_ret": -0.0143,
+    "open_beating": 1445,
+    "avg_ret": -0.0343,
+    "avg_sp_ret": -0.0138,
     "cohorts": [
+     {
+      "date": "2026-12-09",
+      "ret": -0.0,
+      "sp_ret": -0.0,
+      "beat": 76,
+      "n": 99,
+      "closed": false,
+      "tickers": "MSFT NVDA AMZN GOOGL AVGO"
+     },
      {
       "date": "2026-12-08",
       "ret": 0.0,
@@ -34303,20 +34321,29 @@
       "sp_ret": -0.0369
      }
     ],
-    "latest_date": "2026-12-08"
+    "latest_date": "2026-12-09"
    },
    {
     "months": 24,
     "label": "2 years",
-    "picks": 2505,
+    "picks": 2604,
     "closed": 0,
-    "open": 2505,
+    "open": 2604,
     "closed_wins": 0,
     "closed_losses": 0,
-    "open_beating": 1371,
-    "avg_ret": -0.0342,
-    "avg_sp_ret": -0.0143,
+    "open_beating": 1447,
+    "avg_ret": -0.033,
+    "avg_sp_ret": -0.0138,
     "cohorts": [
+     {
+      "date": "2026-12-09",
+      "ret": -0.0,
+      "sp_ret": -0.0,
+      "beat": 76,
+      "n": 99,
+      "closed": false,
+      "tickers": "MSFT NVDA AMZN GOOGL AVGO"
+     },
      {
       "date": "2026-12-08",
       "ret": 0.0,
@@ -34668,7 +34695,7 @@
       "sp_ret": -0.0369
      }
     ],
-    "latest_date": "2026-12-08"
+    "latest_date": "2026-12-09"
    }
   ]
  },
@@ -34679,10 +34706,10 @@
    {
     "version": "main",
     "description": "The official model: top 20% by score, sized by company value",
-    "days": 23,
-    "avg_ret": -0.0328,
-    "avg_sp_ret": -0.0105,
-    "days_ahead": 4,
+    "days": 24,
+    "avg_ret": -0.0314,
+    "avg_sp_ret": -0.0101,
+    "days_ahead": 5,
     "holdings": 98,
     "top": "MSFT",
     "top_weight": 0.1588
@@ -34690,10 +34717,10 @@
    {
     "version": "capped",
     "description": "Same stocks, but no single stock over 10%",
-    "days": 23,
-    "avg_ret": -0.0165,
-    "avg_sp_ret": -0.0105,
-    "days_ahead": 7,
+    "days": 24,
+    "avg_ret": -0.0159,
+    "avg_sp_ret": -0.0101,
+    "days_ahead": 8,
     "holdings": 98,
     "top": "MSFT",
     "top_weight": 0.1
@@ -34701,10 +34728,10 @@
    {
     "version": "equal",
     "description": "Same stocks, the same amount in each",
-    "days": 23,
-    "avg_ret": -0.0071,
-    "avg_sp_ret": -0.0105,
-    "days_ahead": 17,
+    "days": 24,
+    "avg_ret": -0.0068,
+    "avg_sp_ret": -0.0101,
+    "days_ahead": 18,
     "holdings": 99,
     "top": "MSFT",
     "top_weight": 0.0101
@@ -34712,10 +34739,10 @@
    {
     "version": "momentum",
     "description": "Six measures plus 12-month price momentum, sized by company value",
-    "days": 23,
-    "avg_ret": -0.0321,
-    "avg_sp_ret": -0.0105,
-    "days_ahead": 2,
+    "days": 24,
+    "avg_ret": -0.0308,
+    "avg_sp_ret": -0.0101,
+    "days_ahead": 3,
     "holdings": 99,
     "top": "NVDA",
     "top_weight": 0.17
