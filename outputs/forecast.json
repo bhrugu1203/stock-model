@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T04:05:29+00:00",
+ "generated": "2026-12-12T11:24:23+00:00",
  "data_through": "2026-12-11",
  "demo": false,
  "holdout_from": 2023,
@@ -11347,7 +11347,7 @@
    "name": "Western Digital Corp",
    "industry": "Tech hardware & electronics",
    "price": 303.89,
-   "ret_1y": 0.8651,
+   "ret_1y": 0.865,
    "measures": {
     "earnings_yield": 0.163,
     "book_to_market": 0.187,
