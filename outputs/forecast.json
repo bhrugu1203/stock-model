@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T05:01:33+00:00",
+ "generated": "2026-12-16T09:36:56+00:00",
  "data_through": "2026-12-15",
  "demo": false,
  "holdout_from": 2023,
@@ -56,7 +56,7 @@
     {
      "start": "2016-10",
      "end": "2017-04",
-     "picks": 0.1334,
+     "picks": 0.1335,
      "average_stock": 0.1295,
      "sp500": 0.1316,
      "pick_wins": 35,
@@ -121,7 +121,7 @@
      "end": "2019-01",
      "picks": -0.0418,
      "average_stock": -0.0361,
-     "sp500": -0.0306,
+     "sp500": -0.0305,
      "pick_wins": 35,
      "pick_count": 81
     },
@@ -378,9 +378,9 @@
      "ticker": "GOOGL",
      "name": "Alphabet Inc.",
      "weight": 0.0668,
-     "score_rank": 22,
+     "score_rank": 21,
      "probability": 0.705,
-     "percentile": 0.958,
+     "percentile": 0.96,
      "price": 266.59,
      "traits": [
       "Strong return on assets",
@@ -1675,9 +1675,9 @@
      "ticker": "RL",
      "name": "Ralph Lauren Corp",
      "weight": 0.0007,
-     "score_rank": 21,
+     "score_rank": 22,
      "probability": 0.705,
-     "percentile": 0.96,
+     "percentile": 0.958,
      "price": 385.06,
      "traits": [
       "Highly profitable business"
@@ -2530,9 +2530,9 @@
      "ticker": "GOOGL",
      "name": "Alphabet Inc.",
      "weight": 0.0668,
-     "score_rank": 22,
+     "score_rank": 21,
      "probability": 0.705,
-     "percentile": 0.958,
+     "percentile": 0.96,
      "price": 266.59,
      "traits": [
       "Strong return on assets",
@@ -3827,9 +3827,9 @@
      "ticker": "RL",
      "name": "Ralph Lauren Corp",
      "weight": 0.0007,
-     "score_rank": 21,
+     "score_rank": 22,
      "probability": 0.705,
-     "percentile": 0.96,
+     "percentile": 0.958,
      "price": 385.06,
      "traits": [
       "Highly profitable business"
@@ -4646,9 +4646,9 @@
      "ticker": "GOOGL",
      "name": "Alphabet Inc.",
      "weight": 0.0668,
-     "score_rank": 22,
+     "score_rank": 21,
      "probability": 0.705,
-     "percentile": 0.958,
+     "percentile": 0.96,
      "price": 266.59,
      "traits": [
       "Strong return on assets",
@@ -5943,9 +5943,9 @@
      "ticker": "RL",
      "name": "Ralph Lauren Corp",
      "weight": 0.0007,
-     "score_rank": 21,
+     "score_rank": 22,
      "probability": 0.705,
-     "percentile": 0.96,
+     "percentile": 0.958,
      "price": 385.06,
      "traits": [
       "Highly profitable business"
@@ -7563,60 +7563,6 @@
    "weight": 0.0027
   },
   {
-   "ticker": "RL",
-   "name": "Ralph Lauren Corp",
-   "industry": "Manufacturing",
-   "price": 385.06,
-   "ret_1y": 0.0594,
-   "measures": {
-    "earnings_yield": 0.793,
-    "book_to_market": 0.349,
-    "gross_prof": 0.969,
-    "roa": 0.838,
-    "rev_growth": 0.794,
-    "leverage": 0.49
-   },
-   "traits": [
-    "Highly profitable business"
-   ],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 21,
-     "score": 0.705,
-     "percentile": 0.96,
-     "volatility": 0.328,
-     "range_low": -0.247,
-     "range_high": 0.364,
-     "chance_of_loss": 0.477,
-     "hist_chance_of_loss": 0.389
-    },
-    {
-     "months": 12,
-     "rank": 21,
-     "score": 0.705,
-     "percentile": 0.96,
-     "volatility": 0.328,
-     "range_low": -0.326,
-     "range_high": 0.563,
-     "chance_of_loss": 0.468,
-     "hist_chance_of_loss": 0.375
-    },
-    {
-     "months": 24,
-     "rank": 21,
-     "score": 0.705,
-     "percentile": 0.96,
-     "volatility": 0.328,
-     "range_low": -0.418,
-     "range_high": 0.909,
-     "chance_of_loss": 0.455,
-     "hist_chance_of_loss": 0.294
-    }
-   ],
-   "weight": 0.0007
-  },
-  {
    "ticker": "GOOGL",
    "name": "Alphabet Inc.",
    "industry": "Software & business services",
@@ -7637,9 +7583,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 22,
+     "rank": 21,
      "score": 0.705,
-     "percentile": 0.958,
+     "percentile": 0.96,
      "volatility": 0.344,
      "range_low": -0.26,
      "range_high": 0.38,
@@ -7648,9 +7594,9 @@
     },
     {
      "months": 12,
-     "rank": 22,
+     "rank": 21,
      "score": 0.705,
-     "percentile": 0.958,
+     "percentile": 0.96,
      "volatility": 0.344,
      "range_low": -0.343,
      "range_high": 0.586,
@@ -7659,9 +7605,9 @@
     },
     {
      "months": 24,
-     "rank": 22,
+     "rank": 21,
      "score": 0.705,
-     "percentile": 0.958,
+     "percentile": 0.96,
      "volatility": 0.344,
      "range_low": -0.441,
      "range_high": 0.944,
@@ -7670,6 +7616,60 @@
     }
    ],
    "weight": 0.0668
+  },
+  {
+   "ticker": "RL",
+   "name": "Ralph Lauren Corp",
+   "industry": "Manufacturing",
+   "price": 385.06,
+   "ret_1y": 0.0594,
+   "measures": {
+    "earnings_yield": 0.793,
+    "book_to_market": 0.347,
+    "gross_prof": 0.969,
+    "roa": 0.838,
+    "rev_growth": 0.794,
+    "leverage": 0.49
+   },
+   "traits": [
+    "Highly profitable business"
+   ],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 22,
+     "score": 0.705,
+     "percentile": 0.958,
+     "volatility": 0.328,
+     "range_low": -0.247,
+     "range_high": 0.364,
+     "chance_of_loss": 0.477,
+     "hist_chance_of_loss": 0.389
+    },
+    {
+     "months": 12,
+     "rank": 22,
+     "score": 0.705,
+     "percentile": 0.958,
+     "volatility": 0.328,
+     "range_low": -0.326,
+     "range_high": 0.563,
+     "chance_of_loss": 0.468,
+     "hist_chance_of_loss": 0.375
+    },
+    {
+     "months": 24,
+     "rank": 22,
+     "score": 0.705,
+     "percentile": 0.958,
+     "volatility": 0.328,
+     "range_low": -0.418,
+     "range_high": 0.909,
+     "chance_of_loss": 0.455,
+     "hist_chance_of_loss": 0.294
+    }
+   ],
+   "weight": 0.0007
   },
   {
    "ticker": "UBER",
@@ -7790,7 +7790,7 @@
    "price": 239.58,
    "ret_1y": -0.0532,
    "measures": {
-    "earnings_yield": 0.552,
+    "earnings_yield": 0.55,
     "book_to_market": 0.375,
     "gross_prof": 0.692,
     "roa": 0.911,
@@ -12153,7 +12153,7 @@
    "ret_1y": 0.2173,
    "measures": {
     "earnings_yield": 0.135,
-    "book_to_market": 0.344,
+    "book_to_market": 0.342,
     "gross_prof": 0.699,
     "roa": 0.64,
     "rev_growth": 0.727,
@@ -12167,7 +12167,7 @@
     {
      "months": 6,
      "rank": 105,
-     "score": 0.586,
+     "score": 0.585,
      "percentile": 0.79,
      "volatility": 0.274,
      "range_low": -0.203,
@@ -12178,7 +12178,7 @@
     {
      "months": 12,
      "rank": 105,
-     "score": 0.586,
+     "score": 0.585,
      "percentile": 0.79,
      "volatility": 0.274,
      "range_low": -0.265,
@@ -12189,7 +12189,7 @@
     {
      "months": 24,
      "rank": 105,
-     "score": 0.586,
+     "score": 0.585,
      "percentile": 0.79,
      "volatility": 0.274,
      "range_low": -0.337,
@@ -14131,58 +14131,6 @@
    "weight": null
   },
   {
-   "ticker": "MRSH",
-   "name": "Marsh & Mclennan Companies, Inc.",
-   "industry": "Finance",
-   "price": 208.08,
-   "ret_1y": 0.1591,
-   "measures": {
-    "earnings_yield": 0.544,
-    "book_to_market": null,
-    "gross_prof": null,
-    "roa": 0.6,
-    "rev_growth": 0.695,
-    "leverage": null
-   },
-   "traits": [],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 142,
-     "score": 0.556,
-     "percentile": 0.716,
-     "volatility": 0.224,
-     "range_low": -0.161,
-     "range_high": 0.259,
-     "chance_of_loss": 0.431,
-     "hist_chance_of_loss": 0.182
-    },
-    {
-     "months": 12,
-     "rank": 142,
-     "score": 0.556,
-     "percentile": 0.716,
-     "volatility": 0.224,
-     "range_low": -0.207,
-     "range_high": 0.407,
-     "chance_of_loss": 0.403,
-     "hist_chance_of_loss": 0.12
-    },
-    {
-     "months": 24,
-     "rank": 142,
-     "score": 0.556,
-     "percentile": 0.716,
-     "volatility": 0.224,
-     "range_low": -0.256,
-     "range_high": 0.674,
-     "chance_of_loss": 0.364,
-     "hist_chance_of_loss": 0.067
-    }
-   ],
-   "weight": null
-  },
-  {
    "ticker": "XOM",
    "name": "Exxonmobil Holdings Corp",
    "industry": "Oil & gas",
@@ -14200,9 +14148,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 143,
+     "rank": 142,
      "score": 0.556,
-     "percentile": 0.714,
+     "percentile": 0.716,
      "volatility": 0.243,
      "range_low": -0.177,
      "range_high": 0.278,
@@ -14211,9 +14159,9 @@
     },
     {
      "months": 12,
-     "rank": 143,
+     "rank": 142,
      "score": 0.556,
-     "percentile": 0.714,
+     "percentile": 0.716,
      "volatility": 0.243,
      "range_low": -0.229,
      "range_high": 0.435,
@@ -14222,14 +14170,66 @@
     },
     {
      "months": 24,
-     "rank": 143,
+     "rank": 142,
      "score": 0.556,
-     "percentile": 0.714,
+     "percentile": 0.716,
      "volatility": 0.243,
      "range_low": -0.287,
      "range_high": 0.717,
      "chance_of_loss": 0.384,
      "hist_chance_of_loss": 0.322
+    }
+   ],
+   "weight": null
+  },
+  {
+   "ticker": "MRSH",
+   "name": "Marsh & Mclennan Companies, Inc.",
+   "industry": "Finance",
+   "price": 208.08,
+   "ret_1y": 0.1591,
+   "measures": {
+    "earnings_yield": 0.541,
+    "book_to_market": null,
+    "gross_prof": null,
+    "roa": 0.6,
+    "rev_growth": 0.695,
+    "leverage": null
+   },
+   "traits": [],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 143,
+     "score": 0.556,
+     "percentile": 0.714,
+     "volatility": 0.224,
+     "range_low": -0.161,
+     "range_high": 0.259,
+     "chance_of_loss": 0.431,
+     "hist_chance_of_loss": 0.182
+    },
+    {
+     "months": 12,
+     "rank": 143,
+     "score": 0.556,
+     "percentile": 0.714,
+     "volatility": 0.224,
+     "range_low": -0.207,
+     "range_high": 0.407,
+     "chance_of_loss": 0.403,
+     "hist_chance_of_loss": 0.12
+    },
+    {
+     "months": 24,
+     "rank": 143,
+     "score": 0.556,
+     "percentile": 0.714,
+     "volatility": 0.224,
+     "range_low": -0.256,
+     "range_high": 0.674,
+     "chance_of_loss": 0.364,
+     "hist_chance_of_loss": 0.067
     }
    ],
    "weight": null
@@ -14297,7 +14297,7 @@
    "price": 77.1,
    "ret_1y": 0.1934,
    "measures": {
-    "earnings_yield": 0.555,
+    "earnings_yield": 0.552,
     "book_to_market": 0.731,
     "gross_prof": 0.421,
     "roa": 0.564,
@@ -17868,7 +17868,7 @@
    "name": "Constellation Energy Corp",
    "industry": "Utilities",
    "price": 235.7,
-   "ret_1y": -0.3493,
+   "ret_1y": -0.3492,
    "measures": {
     "earnings_yield": 0.386,
     "book_to_market": 0.67,
@@ -17972,58 +17972,6 @@
    "weight": null
   },
   {
-   "ticker": "AWK",
-   "name": "American Water Works Company, Inc.",
-   "industry": "Utilities",
-   "price": 158.21,
-   "ret_1y": 0.249,
-   "measures": {
-    "earnings_yield": 0.546,
-    "book_to_market": 0.66,
-    "gross_prof": null,
-    "roa": 0.283,
-    "rev_growth": 0.677,
-    "leverage": 0.43
-   },
-   "traits": [],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 213,
-     "score": 0.516,
-     "percentile": 0.573,
-     "volatility": 0.18,
-     "range_low": -0.123,
-     "range_high": 0.216,
-     "chance_of_loss": 0.401,
-     "hist_chance_of_loss": 0.247
-    },
-    {
-     "months": 12,
-     "rank": 213,
-     "score": 0.516,
-     "percentile": 0.573,
-     "volatility": 0.18,
-     "range_low": -0.154,
-     "range_high": 0.343,
-     "chance_of_loss": 0.362,
-     "hist_chance_of_loss": 0.203
-    },
-    {
-     "months": 24,
-     "rank": 213,
-     "score": 0.516,
-     "percentile": 0.573,
-     "volatility": 0.18,
-     "range_low": -0.181,
-     "range_high": 0.575,
-     "chance_of_loss": 0.309,
-     "hist_chance_of_loss": 0.144
-    }
-   ],
-   "weight": null
-  },
-  {
    "ticker": "BG",
    "name": "Bunge Global Sa",
    "industry": "Manufacturing",
@@ -18044,9 +17992,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 214,
+     "rank": 213,
      "score": 0.516,
-     "percentile": 0.571,
+     "percentile": 0.573,
      "volatility": 0.295,
      "range_low": -0.221,
      "range_high": 0.331,
@@ -18055,9 +18003,9 @@
     },
     {
      "months": 12,
-     "rank": 214,
+     "rank": 213,
      "score": 0.516,
-     "percentile": 0.571,
+     "percentile": 0.573,
      "volatility": 0.295,
      "range_low": -0.289,
      "range_high": 0.514,
@@ -18066,14 +18014,66 @@
     },
     {
      "months": 24,
-     "rank": 214,
+     "rank": 213,
      "score": 0.516,
-     "percentile": 0.571,
+     "percentile": 0.573,
      "volatility": 0.295,
      "range_low": -0.37,
      "range_high": 0.836,
      "chance_of_loss": 0.431,
      "hist_chance_of_loss": 0.383
+    }
+   ],
+   "weight": null
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works Company, Inc.",
+   "industry": "Utilities",
+   "price": 158.21,
+   "ret_1y": 0.249,
+   "measures": {
+    "earnings_yield": 0.544,
+    "book_to_market": 0.66,
+    "gross_prof": null,
+    "roa": 0.283,
+    "rev_growth": 0.677,
+    "leverage": 0.43
+   },
+   "traits": [],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 214,
+     "score": 0.516,
+     "percentile": 0.571,
+     "volatility": 0.18,
+     "range_low": -0.123,
+     "range_high": 0.216,
+     "chance_of_loss": 0.401,
+     "hist_chance_of_loss": 0.247
+    },
+    {
+     "months": 12,
+     "rank": 214,
+     "score": 0.516,
+     "percentile": 0.571,
+     "volatility": 0.18,
+     "range_low": -0.154,
+     "range_high": 0.343,
+     "chance_of_loss": 0.362,
+     "hist_chance_of_loss": 0.203
+    },
+    {
+     "months": 24,
+     "rank": 214,
+     "score": 0.516,
+     "percentile": 0.571,
+     "volatility": 0.18,
+     "range_low": -0.181,
+     "range_high": 0.575,
+     "chance_of_loss": 0.309,
+     "hist_chance_of_loss": 0.144
     }
    ],
    "weight": null
@@ -19977,60 +19977,6 @@
    "weight": null
   },
   {
-   "ticker": "BBY",
-   "name": "Best Buy Co Inc",
-   "industry": "Retail",
-   "price": 94.23,
-   "ret_1y": 0.2519,
-   "measures": {
-    "earnings_yield": 0.777,
-    "book_to_market": 0.347,
-    "gross_prof": 0.921,
-    "roa": 0.581,
-    "rev_growth": 0.163,
-    "leverage": 0.232
-   },
-   "traits": [
-    "Highly profitable business"
-   ],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 250,
-     "score": 0.503,
-     "percentile": 0.498,
-     "volatility": 0.337,
-     "range_low": -0.254,
-     "range_high": 0.373,
-     "chance_of_loss": 0.48,
-     "hist_chance_of_loss": 0.444
-    },
-    {
-     "months": 12,
-     "rank": 250,
-     "score": 0.503,
-     "percentile": 0.498,
-     "volatility": 0.337,
-     "range_low": -0.335,
-     "range_high": 0.576,
-     "chance_of_loss": 0.472,
-     "hist_chance_of_loss": 0.427
-    },
-    {
-     "months": 24,
-     "rank": 250,
-     "score": 0.503,
-     "percentile": 0.498,
-     "volatility": 0.337,
-     "range_low": -0.431,
-     "range_high": 0.929,
-     "chance_of_loss": 0.461,
-     "hist_chance_of_loss": 0.311
-    }
-   ],
-   "weight": null
-  },
-  {
    "ticker": "HSIC",
    "name": "Henry Schein Inc",
    "industry": "Wholesale",
@@ -20048,9 +19994,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 251,
+     "rank": 250,
      "score": 0.503,
-     "percentile": 0.496,
+     "percentile": 0.498,
      "volatility": 0.246,
      "range_low": -0.179,
      "range_high": 0.281,
@@ -20059,9 +20005,9 @@
     },
     {
      "months": 12,
-     "rank": 251,
+     "rank": 250,
      "score": 0.503,
-     "percentile": 0.496,
+     "percentile": 0.498,
      "volatility": 0.246,
      "range_low": -0.233,
      "range_high": 0.44,
@@ -20070,14 +20016,68 @@
     },
     {
      "months": 24,
-     "rank": 251,
+     "rank": 250,
      "score": 0.503,
-     "percentile": 0.496,
+     "percentile": 0.498,
      "volatility": 0.246,
      "range_low": -0.292,
      "range_high": 0.724,
      "chance_of_loss": 0.387,
      "hist_chance_of_loss": 0.289
+    }
+   ],
+   "weight": null
+  },
+  {
+   "ticker": "BBY",
+   "name": "Best Buy Co Inc",
+   "industry": "Retail",
+   "price": 94.23,
+   "ret_1y": 0.2519,
+   "measures": {
+    "earnings_yield": 0.777,
+    "book_to_market": 0.344,
+    "gross_prof": 0.921,
+    "roa": 0.581,
+    "rev_growth": 0.163,
+    "leverage": 0.232
+   },
+   "traits": [
+    "Highly profitable business"
+   ],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 251,
+     "score": 0.503,
+     "percentile": 0.496,
+     "volatility": 0.337,
+     "range_low": -0.254,
+     "range_high": 0.373,
+     "chance_of_loss": 0.48,
+     "hist_chance_of_loss": 0.444
+    },
+    {
+     "months": 12,
+     "rank": 251,
+     "score": 0.503,
+     "percentile": 0.496,
+     "volatility": 0.337,
+     "range_low": -0.335,
+     "range_high": 0.576,
+     "chance_of_loss": 0.472,
+     "hist_chance_of_loss": 0.427
+    },
+    {
+     "months": 24,
+     "rank": 251,
+     "score": 0.503,
+     "percentile": 0.496,
+     "volatility": 0.337,
+     "range_low": -0.431,
+     "range_high": 0.929,
+     "chance_of_loss": 0.461,
+     "hist_chance_of_loss": 0.311
     }
    ],
    "weight": null
@@ -21165,58 +21165,6 @@
    "weight": null
   },
   {
-   "ticker": "NDSN",
-   "name": "Nordson Corp",
-   "industry": "Tech hardware & electronics",
-   "price": 324.52,
-   "ret_1y": 0.3825,
-   "measures": {
-    "earnings_yield": 0.255,
-    "book_to_market": 0.351,
-    "gross_prof": 0.541,
-    "roa": 0.672,
-    "rev_growth": 0.316,
-    "leverage": 0.807
-   },
-   "traits": [],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 272,
-     "score": 0.491,
-     "percentile": 0.454,
-     "volatility": 0.225,
-     "range_low": -0.162,
-     "range_high": 0.26,
-     "chance_of_loss": 0.432,
-     "hist_chance_of_loss": 0.278
-    },
-    {
-     "months": 12,
-     "rank": 272,
-     "score": 0.491,
-     "percentile": 0.454,
-     "volatility": 0.225,
-     "range_low": -0.208,
-     "range_high": 0.409,
-     "chance_of_loss": 0.404,
-     "hist_chance_of_loss": 0.234
-    },
-    {
-     "months": 24,
-     "rank": 272,
-     "score": 0.491,
-     "percentile": 0.454,
-     "volatility": 0.225,
-     "range_low": -0.257,
-     "range_high": 0.676,
-     "chance_of_loss": 0.365,
-     "hist_chance_of_loss": 0.094
-    }
-   ],
-   "weight": null
-  },
-  {
    "ticker": "IFF",
    "name": "International Flavors & Fragrances Inc",
    "industry": "Chemicals & pharma",
@@ -21237,9 +21185,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 273,
+     "rank": 272,
      "score": 0.491,
-     "percentile": 0.452,
+     "percentile": 0.454,
      "volatility": 0.249,
      "range_low": -0.182,
      "range_high": 0.284,
@@ -21248,9 +21196,9 @@
     },
     {
      "months": 12,
-     "rank": 273,
+     "rank": 272,
      "score": 0.491,
-     "percentile": 0.452,
+     "percentile": 0.454,
      "volatility": 0.249,
      "range_low": -0.236,
      "range_high": 0.444,
@@ -21259,14 +21207,66 @@
     },
     {
      "months": 24,
-     "rank": 273,
+     "rank": 272,
      "score": 0.491,
-     "percentile": 0.452,
+     "percentile": 0.454,
      "volatility": 0.249,
      "range_low": -0.297,
      "range_high": 0.731,
      "chance_of_loss": 0.39,
      "hist_chance_of_loss": 0.35
+    }
+   ],
+   "weight": null
+  },
+  {
+   "ticker": "NDSN",
+   "name": "Nordson Corp",
+   "industry": "Tech hardware & electronics",
+   "price": 324.52,
+   "ret_1y": 0.3825,
+   "measures": {
+    "earnings_yield": 0.255,
+    "book_to_market": 0.349,
+    "gross_prof": 0.541,
+    "roa": 0.672,
+    "rev_growth": 0.316,
+    "leverage": 0.807
+   },
+   "traits": [],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 273,
+     "score": 0.49,
+     "percentile": 0.452,
+     "volatility": 0.225,
+     "range_low": -0.162,
+     "range_high": 0.26,
+     "chance_of_loss": 0.432,
+     "hist_chance_of_loss": 0.278
+    },
+    {
+     "months": 12,
+     "rank": 273,
+     "score": 0.49,
+     "percentile": 0.452,
+     "volatility": 0.225,
+     "range_low": -0.208,
+     "range_high": 0.409,
+     "chance_of_loss": 0.404,
+     "hist_chance_of_loss": 0.234
+    },
+    {
+     "months": 24,
+     "rank": 273,
+     "score": 0.49,
+     "percentile": 0.452,
+     "volatility": 0.225,
+     "range_low": -0.257,
+     "range_high": 0.676,
+     "chance_of_loss": 0.365,
+     "hist_chance_of_loss": 0.094
     }
    ],
    "weight": null
@@ -22071,7 +22071,7 @@
    "ret_1y": 0.2065,
    "measures": {
     "earnings_yield": null,
-    "book_to_market": 0.354,
+    "book_to_market": 0.351,
     "gross_prof": null,
     "roa": null,
     "rev_growth": 0.912,
@@ -23382,7 +23382,7 @@
    "price": 339.63,
    "ret_1y": -0.0151,
    "measures": {
-    "earnings_yield": 0.548,
+    "earnings_yield": 0.546,
     "book_to_market": 0.056,
     "gross_prof": 0.87,
     "roa": 0.851,
@@ -23644,58 +23644,6 @@
    "weight": null
   },
   {
-   "ticker": "NEE",
-   "name": "Nextera Energy Inc",
-   "industry": "Utilities",
-   "price": 80.28,
-   "ret_1y": -0.0424,
-   "measures": {
-    "earnings_yield": 0.55,
-    "book_to_market": 0.553,
-    "gross_prof": null,
-    "roa": 0.285,
-    "rev_growth": null,
-    "leverage": 0.402
-   },
-   "traits": [],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 318,
-     "score": 0.465,
-     "percentile": 0.361,
-     "volatility": 0.247,
-     "range_low": -0.181,
-     "range_high": 0.282,
-     "chance_of_loss": 0.444,
-     "hist_chance_of_loss": 0.222
-    },
-    {
-     "months": 12,
-     "rank": 318,
-     "score": 0.465,
-     "percentile": 0.361,
-     "volatility": 0.247,
-     "range_low": -0.235,
-     "range_high": 0.442,
-     "chance_of_loss": 0.421,
-     "hist_chance_of_loss": 0.141
-    },
-    {
-     "months": 24,
-     "rank": 318,
-     "score": 0.465,
-     "percentile": 0.361,
-     "volatility": 0.247,
-     "range_low": -0.295,
-     "range_high": 0.728,
-     "chance_of_loss": 0.389,
-     "hist_chance_of_loss": 0.111
-    }
-   ],
-   "weight": null
-  },
-  {
    "ticker": "BR",
    "name": "Broadridge Financial Solutions, Inc.",
    "industry": "Software & business services",
@@ -23713,9 +23661,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 319,
+     "rank": 318,
      "score": 0.465,
-     "percentile": 0.359,
+     "percentile": 0.361,
      "volatility": 0.24,
      "range_low": -0.174,
      "range_high": 0.275,
@@ -23724,9 +23672,9 @@
     },
     {
      "months": 12,
-     "rank": 319,
+     "rank": 318,
      "score": 0.465,
-     "percentile": 0.359,
+     "percentile": 0.361,
      "volatility": 0.24,
      "range_low": -0.226,
      "range_high": 0.431,
@@ -23735,14 +23683,66 @@
     },
     {
      "months": 24,
-     "rank": 319,
+     "rank": 318,
      "score": 0.465,
-     "percentile": 0.359,
+     "percentile": 0.361,
      "volatility": 0.24,
      "range_low": -0.282,
      "range_high": 0.711,
      "chance_of_loss": 0.381,
      "hist_chance_of_loss": 0.1
+    }
+   ],
+   "weight": null
+  },
+  {
+   "ticker": "NEE",
+   "name": "Nextera Energy Inc",
+   "industry": "Utilities",
+   "price": 80.28,
+   "ret_1y": -0.0424,
+   "measures": {
+    "earnings_yield": 0.548,
+    "book_to_market": 0.553,
+    "gross_prof": null,
+    "roa": 0.285,
+    "rev_growth": null,
+    "leverage": 0.402
+   },
+   "traits": [],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 319,
+     "score": 0.465,
+     "percentile": 0.359,
+     "volatility": 0.247,
+     "range_low": -0.181,
+     "range_high": 0.282,
+     "chance_of_loss": 0.444,
+     "hist_chance_of_loss": 0.222
+    },
+    {
+     "months": 12,
+     "rank": 319,
+     "score": 0.465,
+     "percentile": 0.359,
+     "volatility": 0.247,
+     "range_low": -0.235,
+     "range_high": 0.442,
+     "chance_of_loss": 0.421,
+     "hist_chance_of_loss": 0.141
+    },
+    {
+     "months": 24,
+     "rank": 319,
+     "score": 0.465,
+     "percentile": 0.359,
+     "volatility": 0.247,
+     "range_low": -0.295,
+     "range_high": 0.728,
+     "chance_of_loss": 0.389,
+     "hist_chance_of_loss": 0.111
     }
    ],
    "weight": null
@@ -25150,7 +25150,7 @@
    "price": 316.89,
    "ret_1y": 0.1033,
    "measures": {
-    "earnings_yield": 0.541,
+    "earnings_yield": 0.539,
     "book_to_market": 0.431,
     "gross_prof": null,
     "roa": 0.557,
@@ -25310,7 +25310,7 @@
    "ret_1y": -0.1245,
    "measures": {
     "earnings_yield": 0.144,
-    "book_to_market": 0.342,
+    "book_to_market": 0.34,
     "gross_prof": 0.315,
     "roa": 0.489,
     "rev_growth": 0.628,
@@ -25461,58 +25461,6 @@
    "weight": null
   },
   {
-   "ticker": "CNP",
-   "name": "Centerpoint Energy Inc",
-   "industry": "Utilities",
-   "price": 39.81,
-   "ret_1y": 0.0189,
-   "measures": {
-    "earnings_yield": 0.539,
-    "book_to_market": 0.665,
-    "gross_prof": 0.339,
-    "roa": 0.211,
-    "rev_growth": 0.63,
-    "leverage": 0.291
-   },
-   "traits": [],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 352,
-     "score": 0.446,
-     "percentile": 0.292,
-     "volatility": 0.188,
-     "range_low": -0.13,
-     "range_high": 0.223,
-     "chance_of_loss": 0.407,
-     "hist_chance_of_loss": 0.288
-    },
-    {
-     "months": 12,
-     "rank": 352,
-     "score": 0.446,
-     "percentile": 0.292,
-     "volatility": 0.188,
-     "range_low": -0.163,
-     "range_high": 0.354,
-     "chance_of_loss": 0.37,
-     "hist_chance_of_loss": 0.25
-    },
-    {
-     "months": 24,
-     "rank": 352,
-     "score": 0.446,
-     "percentile": 0.292,
-     "volatility": 0.188,
-     "range_low": -0.194,
-     "range_high": 0.592,
-     "chance_of_loss": 0.319,
-     "hist_chance_of_loss": 0.222
-    }
-   ],
-   "weight": null
-  },
-  {
    "ticker": "DRI",
    "name": "Darden Restaurants Inc",
    "industry": "Retail",
@@ -25532,9 +25480,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 353,
+     "rank": 352,
      "score": 0.446,
-     "percentile": 0.29,
+     "percentile": 0.292,
      "volatility": 0.203,
      "range_low": -0.143,
      "range_high": 0.238,
@@ -25543,9 +25491,9 @@
     },
     {
      "months": 12,
-     "rank": 353,
+     "rank": 352,
      "score": 0.446,
-     "percentile": 0.29,
+     "percentile": 0.292,
      "volatility": 0.203,
      "range_low": -0.182,
      "range_high": 0.376,
@@ -25554,14 +25502,66 @@
     },
     {
      "months": 24,
-     "rank": 353,
+     "rank": 352,
      "score": 0.446,
-     "percentile": 0.29,
+     "percentile": 0.292,
      "volatility": 0.203,
      "range_low": -0.22,
      "range_high": 0.627,
      "chance_of_loss": 0.339,
      "hist_chance_of_loss": 0.061
+    }
+   ],
+   "weight": null
+  },
+  {
+   "ticker": "CNP",
+   "name": "Centerpoint Energy Inc",
+   "industry": "Utilities",
+   "price": 39.81,
+   "ret_1y": 0.0189,
+   "measures": {
+    "earnings_yield": 0.537,
+    "book_to_market": 0.665,
+    "gross_prof": 0.339,
+    "roa": 0.211,
+    "rev_growth": 0.63,
+    "leverage": 0.291
+   },
+   "traits": [],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 353,
+     "score": 0.445,
+     "percentile": 0.29,
+     "volatility": 0.188,
+     "range_low": -0.13,
+     "range_high": 0.223,
+     "chance_of_loss": 0.407,
+     "hist_chance_of_loss": 0.288
+    },
+    {
+     "months": 12,
+     "rank": 353,
+     "score": 0.445,
+     "percentile": 0.29,
+     "volatility": 0.188,
+     "range_low": -0.163,
+     "range_high": 0.354,
+     "chance_of_loss": 0.37,
+     "hist_chance_of_loss": 0.25
+    },
+    {
+     "months": 24,
+     "rank": 353,
+     "score": 0.445,
+     "percentile": 0.29,
+     "volatility": 0.188,
+     "range_low": -0.194,
+     "range_high": 0.592,
+     "chance_of_loss": 0.319,
+     "hist_chance_of_loss": 0.222
     }
    ],
    "weight": null
@@ -26648,6 +26648,58 @@
    "weight": null
   },
   {
+   "ticker": "HUBB",
+   "name": "Hubbell Inc",
+   "industry": "Tech hardware & electronics",
+   "price": 411.92,
+   "ret_1y": -0.0334,
+   "measures": {
+    "earnings_yield": 0.555,
+    "book_to_market": 0.354,
+    "gross_prof": 0.288,
+    "roa": 0.63,
+    "rev_growth": 0.32,
+    "leverage": 0.441
+   },
+   "traits": [],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 374,
+     "score": 0.431,
+     "percentile": 0.248,
+     "volatility": 0.252,
+     "range_low": -0.184,
+     "range_high": 0.287,
+     "chance_of_loss": 0.446,
+     "hist_chance_of_loss": 0.283
+    },
+    {
+     "months": 12,
+     "rank": 374,
+     "score": 0.431,
+     "percentile": 0.248,
+     "volatility": 0.252,
+     "range_low": -0.24,
+     "range_high": 0.449,
+     "chance_of_loss": 0.424,
+     "hist_chance_of_loss": 0.188
+    },
+    {
+     "months": 24,
+     "rank": 374,
+     "score": 0.431,
+     "percentile": 0.248,
+     "volatility": 0.252,
+     "range_low": -0.302,
+     "range_high": 0.738,
+     "chance_of_loss": 0.393,
+     "hist_chance_of_loss": 0.1
+    }
+   ],
+   "weight": null
+  },
+  {
    "ticker": "NCLH",
    "name": "Norwegian Cruise Line Holdings Ltd.",
    "industry": "Transport",
@@ -26667,9 +26719,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 374,
+     "rank": 375,
      "score": 0.43,
-     "percentile": 0.248,
+     "percentile": 0.246,
      "volatility": 0.46,
      "range_low": -0.35,
      "range_high": 0.498,
@@ -26678,9 +26730,9 @@
     },
     {
      "months": 12,
-     "rank": 374,
+     "rank": 375,
      "score": 0.43,
-     "percentile": 0.248,
+     "percentile": 0.246,
      "volatility": 0.46,
      "range_low": -0.46,
      "range_high": 0.758,
@@ -26689,9 +26741,9 @@
     },
     {
      "months": 24,
-     "rank": 374,
+     "rank": 375,
      "score": 0.43,
-     "percentile": 0.248,
+     "percentile": 0.246,
      "volatility": 0.46,
      "range_low": -0.588,
      "range_high": 1.187,
@@ -26719,9 +26771,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 375,
+     "rank": 376,
      "score": 0.429,
-     "percentile": 0.246,
+     "percentile": 0.244,
      "volatility": 0.275,
      "range_low": -0.204,
      "range_high": 0.31,
@@ -26730,9 +26782,9 @@
     },
     {
      "months": 12,
-     "rank": 375,
+     "rank": 376,
      "score": 0.429,
-     "percentile": 0.246,
+     "percentile": 0.244,
      "volatility": 0.275,
      "range_low": -0.266,
      "range_high": 0.483,
@@ -26741,9 +26793,9 @@
     },
     {
      "months": 24,
-     "rank": 375,
+     "rank": 376,
      "score": 0.429,
-     "percentile": 0.246,
+     "percentile": 0.244,
      "volatility": 0.275,
      "range_low": -0.339,
      "range_high": 0.79,
@@ -26773,9 +26825,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 376,
+     "rank": 377,
      "score": 0.428,
-     "percentile": 0.244,
+     "percentile": 0.242,
      "volatility": 0.31,
      "range_low": -0.233,
      "range_high": 0.346,
@@ -26784,9 +26836,9 @@
     },
     {
      "months": 12,
-     "rank": 376,
+     "rank": 377,
      "score": 0.428,
-     "percentile": 0.244,
+     "percentile": 0.242,
      "volatility": 0.31,
      "range_low": -0.307,
      "range_high": 0.537,
@@ -26795,9 +26847,9 @@
     },
     {
      "months": 24,
-     "rank": 376,
+     "rank": 377,
      "score": 0.428,
-     "percentile": 0.244,
+     "percentile": 0.242,
      "volatility": 0.31,
      "range_low": -0.393,
      "range_high": 0.871,
@@ -26825,9 +26877,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 377,
+     "rank": 378,
      "score": 0.428,
-     "percentile": 0.242,
+     "percentile": 0.24,
      "volatility": 0.402,
      "range_low": -0.306,
      "range_high": 0.439,
@@ -26836,9 +26888,9 @@
     },
     {
      "months": 12,
-     "rank": 377,
+     "rank": 378,
      "score": 0.428,
-     "percentile": 0.242,
+     "percentile": 0.24,
      "volatility": 0.402,
      "range_low": -0.403,
      "range_high": 0.673,
@@ -26847,9 +26899,9 @@
     },
     {
      "months": 24,
-     "rank": 377,
+     "rank": 378,
      "score": 0.428,
-     "percentile": 0.242,
+     "percentile": 0.24,
      "volatility": 0.402,
      "range_low": -0.519,
      "range_high": 1.07,
@@ -26880,9 +26932,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 378,
+     "rank": 379,
      "score": 0.426,
-     "percentile": 0.24,
+     "percentile": 0.238,
      "volatility": 0.54,
      "range_low": -0.407,
      "range_high": 0.579,
@@ -26891,9 +26943,9 @@
     },
     {
      "months": 12,
-     "rank": 378,
+     "rank": 379,
      "score": 0.426,
-     "percentile": 0.24,
+     "percentile": 0.238,
      "volatility": 0.54,
      "range_low": -0.531,
      "range_high": 0.871,
@@ -26902,9 +26954,9 @@
     },
     {
      "months": 24,
-     "rank": 378,
+     "rank": 379,
      "score": 0.426,
-     "percentile": 0.24,
+     "percentile": 0.238,
      "volatility": 0.54,
      "range_low": -0.671,
      "range_high": 1.333,
@@ -26932,9 +26984,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 379,
+     "rank": 380,
      "score": 0.426,
-     "percentile": 0.238,
+     "percentile": 0.236,
      "volatility": 0.271,
      "range_low": -0.201,
      "range_high": 0.306,
@@ -26943,9 +26995,9 @@
     },
     {
      "months": 12,
-     "rank": 379,
+     "rank": 380,
      "score": 0.426,
-     "percentile": 0.238,
+     "percentile": 0.236,
      "volatility": 0.271,
      "range_low": -0.262,
      "range_high": 0.478,
@@ -26954,9 +27006,9 @@
     },
     {
      "months": 24,
-     "rank": 379,
+     "rank": 380,
      "score": 0.426,
-     "percentile": 0.238,
+     "percentile": 0.236,
      "volatility": 0.271,
      "range_low": -0.333,
      "range_high": 0.782,
@@ -26987,9 +27039,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 380,
+     "rank": 381,
      "score": 0.426,
-     "percentile": 0.236,
+     "percentile": 0.234,
      "volatility": 0.466,
      "range_low": -0.353,
      "range_high": 0.503,
@@ -26998,9 +27050,9 @@
     },
     {
      "months": 12,
-     "rank": 380,
+     "rank": 381,
      "score": 0.426,
-     "percentile": 0.236,
+     "percentile": 0.234,
      "volatility": 0.466,
      "range_low": -0.465,
      "range_high": 0.765,
@@ -27009,66 +27061,14 @@
     },
     {
      "months": 24,
-     "rank": 380,
+     "rank": 381,
      "score": 0.426,
-     "percentile": 0.236,
+     "percentile": 0.234,
      "volatility": 0.466,
      "range_low": -0.594,
      "range_high": 1.197,
      "chance_of_loss": 0.534,
      "hist_chance_of_loss": 0.18
-    }
-   ],
-   "weight": null
-  },
-  {
-   "ticker": "HUBB",
-   "name": "Hubbell Inc",
-   "industry": "Tech hardware & electronics",
-   "price": 423.76,
-   "ret_1y": -0.0056,
-   "measures": {
-    "earnings_yield": 0.535,
-    "book_to_market": 0.34,
-    "gross_prof": 0.288,
-    "roa": 0.63,
-    "rev_growth": 0.32,
-    "leverage": 0.441
-   },
-   "traits": [],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 381,
-     "score": 0.425,
-     "percentile": 0.234,
-     "volatility": 0.249,
-     "range_low": -0.183,
-     "range_high": 0.285,
-     "chance_of_loss": 0.445,
-     "hist_chance_of_loss": 0.283
-    },
-    {
-     "months": 12,
-     "rank": 381,
-     "score": 0.425,
-     "percentile": 0.234,
-     "volatility": 0.249,
-     "range_low": -0.237,
-     "range_high": 0.446,
-     "chance_of_loss": 0.422,
-     "hist_chance_of_loss": 0.188
-    },
-    {
-     "months": 24,
-     "rank": 381,
-     "score": 0.425,
-     "percentile": 0.234,
-     "volatility": 0.249,
-     "range_low": -0.298,
-     "range_high": 0.733,
-     "chance_of_loss": 0.391,
-     "hist_chance_of_loss": 0.1
     }
    ],
    "weight": null
@@ -31068,7 +31068,7 @@
    "price": 87.19,
    "ret_1y": -0.2816,
    "measures": {
-    "earnings_yield": 0.537,
+    "earnings_yield": 0.535,
     "book_to_market": 0.759,
     "gross_prof": null,
     "roa": 0.087,
