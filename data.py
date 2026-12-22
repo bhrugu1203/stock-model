@@ -7,9 +7,14 @@ import pandas as pd
 
 import config
 
-# Point-in-time S&P 500 member lists since 1996, maintained at github.com/fja05680/sp500
-HISTORY_URL = ("https://raw.githubusercontent.com/fja05680/sp500/master/"
-               "S%26P%20500%20Historical%20Components%20%26%20Changes%20(Updated).csv")
+# Point-in-time S&P 500 member lists, maintained at github.com/fja05680/sp500
+HISTORY_URL = "https://raw.githubusercontent.com/fja05680/sp500/master/S%26P%20500%20Historical%20Components.csv"
+# In December 2026 that list switched its older years to the tickers used at the time (PCLN, not BKNG), which
+# Yahoo no longer knows. The years before 2019 therefore come from a frozen copy of the list with today's tickers;
+# from 2019 on the two lists are identical.
+OLD_HISTORY = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "members", "sp500_to_2018.csv.gz")
+OLD_HISTORY_ENDS = "2019-01-01"
+MARKET_CLOSE = 16 * 60 + 20      # minutes after midnight in New York; a little after 4 PM so closes are final
 
 
 def get_sp500_tickers():
@@ -29,8 +34,22 @@ def get_sp500_history(refresh=False):
         resp.raise_for_status()
         with open(path, "w") as f:
             f.write(resp.text)
-    hist = pd.read_csv(path, parse_dates=["date"]).set_index("date")["tickers"]
+    old, new = (pd.read_csv(p, parse_dates=["date"]).set_index("date")["tickers"] for p in (OLD_HISTORY, path))
+    hist = pd.concat([old[old.index < OLD_HISTORY_ENDS], new[new.index >= OLD_HISTORY_ENDS]])
     return hist.str.replace(".", "-", regex=False).str.split(",")
+
+
+def finished_days(raw, now=None):
+    """Keep only trading days that are over and fully priced. Drops today while the market is still open (its
+    "close" is just the current price), holidays, and a latest day Yahoo has only partly filled in; otherwise
+    those would be saved to the live record as if they were closing prices."""
+    now = now or pd.Timestamp.now(tz="America/New_York")
+    raw = raw[raw["SPY"].notna()]
+    if now.hour * 60 + now.minute < MARKET_CLOSE:
+        raw = raw[raw.index < pd.Timestamp(now.date())]
+    while len(raw) > 1 and raw.iloc[-1].notna().sum() < 0.95 * raw.iloc[-2].notna().sum():
+        raw = raw.iloc[:-1]
+    return raw
 
 
 def _month_end(df):
@@ -94,7 +113,7 @@ def load_prices(refresh=False):
             tickers = list(rng.choice(all_tickers, size=n, replace=False))
         print(f"Downloading {len(tickers)} stocks + SPY from Yahoo Finance "
               f"({'several minutes' if len(tickers) > 300 else 'about a minute'})...")
-        monthly_all = _month_end(_download(tickers + ["SPY"]))
+        monthly_all = _month_end(finished_days(_download(tickers + ["SPY"])))
         monthly_all.to_csv(path)
         print("Saved to", path)
 
