@@ -14,6 +14,7 @@ HISTORY_URL = "https://raw.githubusercontent.com/fja05680/sp500/master/S%26P%205
 # from 2019 on the two lists are identical.
 OLD_HISTORY = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "members", "sp500_to_2018.csv.gz")
 OLD_HISTORY_ENDS = "2019-01-01"
+SPLITS = os.path.join(config.CACHE_DIR, "splits.csv")
 MARKET_CLOSE = 16 * 60 + 20      # minutes after midnight in New York; a little after 4 PM so closes are final
 
 
@@ -63,17 +64,32 @@ def _month_end(df):
 
 
 def _download(tickers):
+    """Daily closes (adjusted for splits and dividends). Also saves every stock split to SPLITS for the live record."""
     import yfinance as yf
-    raw = yf.download(tickers, start=config.START_DATE, auto_adjust=True, progress=False)["Close"]
+    both = yf.download(tickers, start=config.START_DATE, auto_adjust=True, actions=True, progress=False)
+    raw, splits = both["Close"], [both["Stock Splits"]]
     # yfinance sometimes fails a few tickers when downloading in parallel; retry those one by one
     missing = [t for t in tickers if t not in raw.columns or raw[t].isna().all()]
     if missing:
-        retry = yf.download(missing, start=config.START_DATE, auto_adjust=True,
-                            progress=False, threads=False)["Close"]
+        both = yf.download(missing, start=config.START_DATE, auto_adjust=True, actions=True,
+                           progress=False, threads=False)
+        retry = both["Close"]
+        if "Stock Splits" in both:
+            splits.append(both["Stock Splits"])
         if isinstance(retry, pd.Series):
             retry = retry.to_frame(missing[0])
         raw = raw.drop(columns=[t for t in missing if t in raw.columns]).join(retry, how="outer")
+    rows = [(d.strftime("%Y-%m-%d"), t, r) for s in splits for t in s.columns for d, r in s[t][s[t] > 0].items()]
+    pd.DataFrame(rows, columns=["date", "ticker", "ratio"]).drop_duplicates(["date", "ticker"]).sort_values(
+        ["date", "ticker"]).to_csv(SPLITS, index=False)
     return raw
+
+
+def load_splits():
+    """Stock splits, one row each: the first day at the new price, the ticker, and new shares per old share."""
+    if not os.path.exists(SPLITS):
+        return pd.DataFrame(columns=["date", "ticker", "ratio"])
+    return pd.read_csv(SPLITS, dtype={"ticker": str})
 
 
 def membership(monthly, history):

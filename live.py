@@ -4,6 +4,9 @@ Unlike the backtest, nothing here can be tuned after the fact. Each morning's pi
 to data/live/picks.csv (committed to GitHub, so every row carries a date nobody can change).
 A pick stays open until its holding period ends; then its final result is written into the file
 and never changes again.
+
+Prices in both files are what the stock really traded at that day. When a stock splits later, Yahoo restates all
+its old prices but the files keep the original, so the split is applied when results are worked out (split_entry).
 """
 import os
 
@@ -29,13 +32,31 @@ def load():
     return ledger
 
 
-def record(date, horizons, monthly, spy):
+def as_traded(price, ticker, day, splits):
+    """Yahoo's price for `day`, with any split after that day undone: what the stock really traded at."""
+    later = splits[(splits["ticker"] == ticker) & (splits["date"] > day)]
+    return round(float(price) * float(later["ratio"].prod()), 2)
+
+
+def split_entry(ledger, splits):
+    """Each row's entry price in the same terms as its latest price: divided by every split since the pick was
+    made (up to its exit, for closed picks). A $200 stock that split 10-for-1 counts as bought at $20."""
+    factor = pd.Series(1.0, index=ledger.index)
+    for s in splits[splits["date"] > ledger["date"].min()].itertuples():
+        held = (ledger["ticker"] == s.ticker) & (ledger["date"] < s.date) & (
+            ledger["exit_date"].isna() | (ledger["exit_date"].astype(str) >= s.date))
+        factor[held] *= s.ratio
+    return ledger["price"].astype(float) / factor
+
+
+def record(date, horizons, monthly, spy, splits):
     """Add today's picks (once per trading day) and close any whose holding period has ended."""
     ledger = load()
     day = date.strftime("%Y-%m-%d")
     spy_now = float(spy.dropna().iloc[-1])
     prices = monthly.ffill().iloc[-1]
-    new = [{"date": day, "months": h["months"], "rank": p["rank"], "ticker": p["ticker"], "price": p["price"],
+    new = [{"date": day, "months": h["months"], "rank": p["rank"], "ticker": p["ticker"],
+            "price": as_traded(p["price"], p["ticker"], day, splits),
             "sp500": round(spy_now, 2), "probability": p["probability"], "model": config.MODEL_TYPE,
             "weight": p.get("weight")}
            for h in horizons for p in h["picks"]
@@ -48,7 +69,8 @@ def record(date, horizons, monthly, spy):
         <= date)
     for i in ledger.index[due]:
         ledger.loc[i, ["exit_date", "exit_price", "exit_sp500"]] = [
-            day, round(float(prices.get(ledger.at[i, "ticker"], float("nan"))), 2), round(spy_now, 2)]
+            day, as_traded(prices.get(ledger.at[i, "ticker"], float("nan")), ledger.at[i, "ticker"], day, splits),
+            round(spy_now, 2)]
 
     os.makedirs(os.path.dirname(LEDGER), exist_ok=True)
     ledger[COLUMNS].to_csv(LEDGER, index=False)
@@ -56,13 +78,14 @@ def record(date, horizons, monthly, spy):
     return ledger
 
 
-def scoreboard(ledger, monthly, spy, horizons):
+def scoreboard(ledger, monthly, spy, horizons, splits):
     """Summary per holding period and one row per pick date, for the website."""
     if ledger.empty:
         return {"started": None, "horizons": []}
     prices = monthly.ffill().iloc[-1]
     spy_now = float(spy.dropna().iloc[-1])
     df = ledger.copy()
+    df["price"] = split_entry(df, splits)
     closed = df["exit_date"].notna()
     df["now"] = df["ticker"].map(prices).where(~closed, df["exit_price"])
     df["sp_now"] = df["exit_sp500"].where(closed, spy_now)
@@ -94,7 +117,7 @@ def scoreboard(ledger, monthly, spy, horizons):
             "cohorts": [{"date": d, "ret": round(float(r.ret), 4), "sp_ret": round(float(r.sp_ret), 4),
                          "beat": int(r.beat), "n": int(r.n), "closed": bool(r.closed), "tickers": r.tickers}
                         for d, r in cohorts.sort_index(ascending=False).head(60).iterrows()],
-            "first_picks": [{"ticker": r.ticker, "price": r.price, "now": round(float(r.now), 2),
+            "first_picks": [{"ticker": r.ticker, "price": round(float(r.price), 2), "now": round(float(r.now), 2),
                              "ret": round(float(r.ret), 4), "sp_ret": round(float(r.sp_ret), 4)}
                             for r in g[g["date"] == g["date"].min()].sort_values("rank").itertuples()],
             "latest_date": g["date"].max(),
@@ -102,7 +125,7 @@ def scoreboard(ledger, monthly, spy, horizons):
     return out
 
 
-def record_versions(date, portfolios, monthly, spy):
+def record_versions(date, portfolios, monthly, spy, splits):
     """Save today's portfolio for each alternative version (config.SHADOW_VERSIONS), once per trading day,
     and close each day's portfolio after config.SHADOW_MONTHS. Same rules as the official record."""
     ledger = pd.read_csv(VERSIONS, dtype={"ticker": str}) if os.path.exists(VERSIONS) else pd.DataFrame(columns=V_COLUMNS)
@@ -110,7 +133,7 @@ def record_versions(date, portfolios, monthly, spy):
     spy_now = float(spy.dropna().iloc[-1])
     prices = monthly.ffill().iloc[-1]
     new = [{"date": day, "version": v, "ticker": t, "weight": round(float(w), 5),
-            "price": round(float(prices[t]), 2), "sp500": round(spy_now, 2)}
+            "price": as_traded(prices[t], t, day, splits), "sp500": round(spy_now, 2)}
            for v, ws in portfolios.items() if not ((ledger["date"] == day) & (ledger["version"] == v)).any()
            for t, w in ws.items() if w > 0]
     if new:
@@ -118,20 +141,22 @@ def record_versions(date, portfolios, monthly, spy):
     due = ledger["exit_date"].isna() & (pd.to_datetime(ledger["date"]) + pd.DateOffset(months=config.SHADOW_MONTHS) <= date)
     for i in ledger.index[due]:
         ledger.loc[i, ["exit_date", "exit_price", "exit_sp500"]] = [
-            day, round(float(prices.get(ledger.at[i, "ticker"], float("nan"))), 2), round(spy_now, 2)]
+            day, as_traded(prices.get(ledger.at[i, "ticker"], float("nan")), ledger.at[i, "ticker"], day, splits),
+            round(spy_now, 2)]
     os.makedirs(os.path.dirname(VERSIONS), exist_ok=True)
     ledger[V_COLUMNS].to_csv(VERSIONS, index=False)
     print(f"Alternative versions: {len({r['version'] for r in new})} saved today, {len(ledger)} rows in total")
     return ledger
 
 
-def versions_board(ledger, monthly, spy):
+def versions_board(ledger, monthly, spy, splits):
     """One row per version: how its daily portfolios have done since each was picked, against the S&P 500."""
     if ledger.empty:
         return None
     prices = monthly.ffill().iloc[-1]
     spy_now = float(spy.dropna().iloc[-1])
     df = ledger.copy()
+    df["price"] = split_entry(df, splits)
     closed = df["exit_date"].notna()
     df["now"] = df["ticker"].map(prices).where(~closed, df["exit_price"])
     df["sp_now"] = df["exit_sp500"].where(closed, spy_now)

@@ -88,7 +88,8 @@ Change sources, the watchlist and how many days the page shows in `config.py`.
 before the market opens) GitHub collects headlines, downloads the latest closing prices, retrains the model on
 everything up to then, remakes the picks and publishes the website. Each weekday it does the same again at 21:30 UTC (4:30 PM New York in
 winter, 5:30 PM in summer, always after the close), so the picks use that day's closing prices the same evening. The live
-record saves one entry per trading day, so the two runs can't double-count. Only finished trading days count: a run
+record saves one entry per trading day, so the two runs can't double-count. Stock splits are applied when results are worked
+out, so a 10-for-1 split doesn't look like a 90% loss. Only finished trading days count: a run
 that starts while the market is open uses the previous day's close. Every hour until about 8 PM New York time,
 it also collects new headlines and republishes. Your Mac doesn't need to be on.
 - Run it now: on GitHub, open **Actions → Daily update → Run workflow**.

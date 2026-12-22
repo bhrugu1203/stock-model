@@ -283,13 +283,15 @@ def main():
 
     result["live"] = result["versions"] = None
     if not args.demo and not args.no_record:
-        ledger = live.record(monthly.index[-1], result["horizons"], monthly, spy)
-        result["live"] = live.scoreboard(ledger, monthly, spy, result["horizons"])
+        splits = data.load_splits()
+        ledger = live.record(monthly.index[-1], result["horizons"], monthly, spy, splits)
+        result["live"] = live.scoreboard(ledger, monthly, spy, result["horizons"], splits)
         h = config.SHADOW_MONTHS if config.SHADOW_MONTHS in panels else config.PICK_HORIZONS[-1]
         main = next(x for x in result["horizons"] if x["months"] == h)["picks"]
         held_w = pd.Series({p["ticker"]: p["weight"] for p in main})
         alts = versions(panels[h], names, fund["size"], monthly.index[-1], held_w)
-        result["versions"] = live.versions_board(live.record_versions(monthly.index[-1], alts, monthly, spy), monthly, spy)
+        v_ledger = live.record_versions(monthly.index[-1], alts, monthly, spy, splits)
+        result["versions"] = live.versions_board(v_ledger, monthly, spy, splits)
 
     os.makedirs(config.OUTPUT_DIR, exist_ok=True)
     with open(OUT, "w") as f:
