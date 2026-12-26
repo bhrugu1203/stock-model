@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T17:38:03+00:00",
+ "generated": "2026-12-26T01:31:28+00:00",
  "data_through": "2026-12-24",
  "demo": false,
  "holdout_from": 2023,
@@ -121,7 +121,7 @@
      "end": "2019-01",
      "picks": -0.0453,
      "average_stock": -0.0361,
-     "sp500": -0.0305,
+     "sp500": -0.0306,
      "pick_wins": 35,
      "pick_count": 81
     },
@@ -32161,7 +32161,7 @@
      "percentile": 0.056,
      "volatility": 0.221,
      "range_low": -0.252,
-     "range_high": 0.668,
+     "range_high": 0.669,
      "chance_of_loss": 0.361,
      "hist_chance_of_loss": 0.339
     }
