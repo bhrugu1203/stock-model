@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T03:57:22+00:00",
+ "generated": "2026-12-29T18:44:02+00:00",
  "data_through": "2026-12-28",
  "demo": false,
  "holdout_from": 2023,
@@ -2372,7 +2372,7 @@
     {
      "start": "2020-04",
      "end": "2021-04",
-     "picks": 0.5217,
+     "picks": 0.5218,
      "average_stock": 0.5816,
      "sp500": 0.4596,
      "pick_wins": 59,
