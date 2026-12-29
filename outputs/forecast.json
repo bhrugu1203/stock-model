@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T21:34:09+00:00",
+ "generated": "2026-12-29T03:57:22+00:00",
  "data_through": "2026-12-28",
  "demo": false,
  "holdout_from": 2023,
@@ -121,7 +121,7 @@
      "end": "2019-01",
      "picks": -0.0453,
      "average_stock": -0.0361,
-     "sp500": -0.0305,
+     "sp500": -0.0306,
      "pick_wins": 35,
      "pick_count": 81
     },
@@ -768,9 +768,9 @@
      "ticker": "REGN",
      "name": "Regeneron Pharmaceuticals, Inc.",
      "weight": 0.0046,
-     "score_rank": 97,
-     "probability": 0.593,
-     "percentile": 0.808,
+     "score_rank": 96,
+     "probability": 0.594,
+     "percentile": 0.81,
      "price": 1040.0,
      "traits": [
       "Low debt"
@@ -1494,9 +1494,9 @@
      "ticker": "HAL",
      "name": "Halliburton Co",
      "weight": 0.001,
-     "score_rank": 96,
+     "score_rank": 97,
      "probability": 0.593,
-     "percentile": 0.81,
+     "percentile": 0.808,
      "price": 31.17,
      "traits": [],
      "volatility": 0.331,
@@ -2940,9 +2940,9 @@
      "ticker": "REGN",
      "name": "Regeneron Pharmaceuticals, Inc.",
      "weight": 0.0046,
-     "score_rank": 97,
-     "probability": 0.593,
-     "percentile": 0.808,
+     "score_rank": 96,
+     "probability": 0.594,
+     "percentile": 0.81,
      "price": 1040.0,
      "traits": [
       "Low debt"
@@ -3666,9 +3666,9 @@
      "ticker": "HAL",
      "name": "Halliburton Co",
      "weight": 0.001,
-     "score_rank": 96,
+     "score_rank": 97,
      "probability": 0.593,
-     "percentile": 0.81,
+     "percentile": 0.808,
      "price": 31.17,
      "traits": [],
      "volatility": 0.331,
@@ -5076,9 +5076,9 @@
      "ticker": "REGN",
      "name": "Regeneron Pharmaceuticals, Inc.",
      "weight": 0.0046,
-     "score_rank": 97,
-     "probability": 0.593,
-     "percentile": 0.808,
+     "score_rank": 96,
+     "probability": 0.594,
+     "percentile": 0.81,
      "price": 1040.0,
      "traits": [
       "Low debt"
@@ -5802,9 +5802,9 @@
      "ticker": "HAL",
      "name": "Halliburton Co",
      "weight": 0.001,
-     "score_rank": 96,
+     "score_rank": 97,
      "probability": 0.593,
-     "percentile": 0.81,
+     "percentile": 0.808,
      "price": 31.17,
      "traits": [],
      "volatility": 0.331,
@@ -11712,6 +11712,60 @@
    "weight": 0.0041
   },
   {
+   "ticker": "REGN",
+   "name": "Regeneron Pharmaceuticals, Inc.",
+   "industry": "Chemicals & pharma",
+   "price": 1040.0,
+   "ret_1y": 0.3395,
+   "measures": {
+    "earnings_yield": 0.608,
+    "book_to_market": 0.53,
+    "gross_prof": null,
+    "roa": 0.784,
+    "rev_growth": 0.182,
+    "leverage": 0.957
+   },
+   "traits": [
+    "Low debt"
+   ],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 96,
+     "score": 0.594,
+     "percentile": 0.81,
+     "volatility": 0.355,
+     "range_low": -0.269,
+     "range_high": 0.391,
+     "chance_of_loss": 0.486,
+     "hist_chance_of_loss": 0.308
+    },
+    {
+     "months": 12,
+     "rank": 96,
+     "score": 0.594,
+     "percentile": 0.81,
+     "volatility": 0.355,
+     "range_low": -0.355,
+     "range_high": 0.603,
+     "chance_of_loss": 0.481,
+     "hist_chance_of_loss": 0.25
+    },
+    {
+     "months": 24,
+     "rank": 96,
+     "score": 0.594,
+     "percentile": 0.81,
+     "volatility": 0.355,
+     "range_low": -0.456,
+     "range_high": 0.969,
+     "chance_of_loss": 0.473,
+     "hist_chance_of_loss": 0.328
+    }
+   ],
+   "weight": 0.0046
+  },
+  {
    "ticker": "HAL",
    "name": "Halliburton Co",
    "industry": "Oil & gas",
@@ -11729,9 +11783,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 96,
+     "rank": 97,
      "score": 0.593,
-     "percentile": 0.81,
+     "percentile": 0.808,
      "volatility": 0.331,
      "range_low": -0.25,
      "range_high": 0.367,
@@ -11740,9 +11794,9 @@
     },
     {
      "months": 12,
-     "rank": 96,
+     "rank": 97,
      "score": 0.593,
-     "percentile": 0.81,
+     "percentile": 0.808,
      "volatility": 0.331,
      "range_low": -0.329,
      "range_high": 0.568,
@@ -11751,9 +11805,9 @@
     },
     {
      "months": 24,
-     "rank": 96,
+     "rank": 97,
      "score": 0.593,
-     "percentile": 0.81,
+     "percentile": 0.808,
      "volatility": 0.331,
      "range_low": -0.423,
      "range_high": 0.917,
@@ -11762,60 +11816,6 @@
     }
    ],
    "weight": 0.001
-  },
-  {
-   "ticker": "REGN",
-   "name": "Regeneron Pharmaceuticals, Inc.",
-   "industry": "Chemicals & pharma",
-   "price": 1040.0,
-   "ret_1y": 0.3395,
-   "measures": {
-    "earnings_yield": 0.606,
-    "book_to_market": 0.53,
-    "gross_prof": null,
-    "roa": 0.784,
-    "rev_growth": 0.182,
-    "leverage": 0.957
-   },
-   "traits": [
-    "Low debt"
-   ],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 97,
-     "score": 0.593,
-     "percentile": 0.808,
-     "volatility": 0.355,
-     "range_low": -0.269,
-     "range_high": 0.391,
-     "chance_of_loss": 0.486,
-     "hist_chance_of_loss": 0.308
-    },
-    {
-     "months": 12,
-     "rank": 97,
-     "score": 0.593,
-     "percentile": 0.808,
-     "volatility": 0.355,
-     "range_low": -0.355,
-     "range_high": 0.603,
-     "chance_of_loss": 0.481,
-     "hist_chance_of_loss": 0.25
-    },
-    {
-     "months": 24,
-     "rank": 97,
-     "score": 0.593,
-     "percentile": 0.808,
-     "volatility": 0.355,
-     "range_low": -0.456,
-     "range_high": 0.969,
-     "chance_of_loss": 0.473,
-     "hist_chance_of_loss": 0.328
-    }
-   ],
-   "weight": 0.0046
   },
   {
    "ticker": "FISV",
@@ -12638,6 +12638,58 @@
    "weight": null
   },
   {
+   "ticker": "REG",
+   "name": "Regency Centers Corp",
+   "industry": "Finance",
+   "price": 73.84,
+   "ret_1y": 0.0922,
+   "measures": {
+    "earnings_yield": 0.54,
+    "book_to_market": 0.766,
+    "gross_prof": null,
+    "roa": 0.386,
+    "rev_growth": 0.476,
+    "leverage": 0.803
+   },
+   "traits": [],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 113,
+     "score": 0.579,
+     "percentile": 0.776,
+     "volatility": 0.137,
+     "range_low": -0.085,
+     "range_high": 0.173,
+     "chance_of_loss": 0.357,
+     "hist_chance_of_loss": 0.348
+    },
+    {
+     "months": 12,
+     "rank": 113,
+     "score": 0.579,
+     "percentile": 0.776,
+     "volatility": 0.137,
+     "range_low": -0.099,
+     "range_high": 0.279,
+     "chance_of_loss": 0.303,
+     "hist_chance_of_loss": 0.276
+    },
+    {
+     "months": 24,
+     "rank": 113,
+     "score": 0.579,
+     "percentile": 0.776,
+     "volatility": 0.137,
+     "range_low": -0.101,
+     "range_high": 0.476,
+     "chance_of_loss": 0.232,
+     "hist_chance_of_loss": 0.211
+    }
+   ],
+   "weight": null
+  },
+  {
    "ticker": "V",
    "name": "Visa Inc.",
    "industry": "Software & business services",
@@ -12657,9 +12709,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 113,
+     "rank": 114,
      "score": 0.579,
-     "percentile": 0.776,
+     "percentile": 0.774,
      "volatility": 0.172,
      "range_low": -0.116,
      "range_high": 0.207,
@@ -12668,9 +12720,9 @@
     },
     {
      "months": 12,
-     "rank": 113,
+     "rank": 114,
      "score": 0.579,
-     "percentile": 0.776,
+     "percentile": 0.774,
      "volatility": 0.172,
      "range_low": -0.144,
      "range_high": 0.33,
@@ -12679,66 +12731,14 @@
     },
     {
      "months": 24,
-     "rank": 113,
+     "rank": 114,
      "score": 0.579,
-     "percentile": 0.776,
+     "percentile": 0.774,
      "volatility": 0.172,
      "range_low": -0.166,
      "range_high": 0.556,
      "chance_of_loss": 0.296,
      "hist_chance_of_loss": 0.028
-    }
-   ],
-   "weight": null
-  },
-  {
-   "ticker": "REG",
-   "name": "Regency Centers Corp",
-   "industry": "Finance",
-   "price": 73.84,
-   "ret_1y": 0.0922,
-   "measures": {
-    "earnings_yield": 0.54,
-    "book_to_market": 0.764,
-    "gross_prof": null,
-    "roa": 0.386,
-    "rev_growth": 0.476,
-    "leverage": 0.803
-   },
-   "traits": [],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 114,
-     "score": 0.578,
-     "percentile": 0.774,
-     "volatility": 0.137,
-     "range_low": -0.085,
-     "range_high": 0.173,
-     "chance_of_loss": 0.357,
-     "hist_chance_of_loss": 0.348
-    },
-    {
-     "months": 12,
-     "rank": 114,
-     "score": 0.578,
-     "percentile": 0.774,
-     "volatility": 0.137,
-     "range_low": -0.099,
-     "range_high": 0.279,
-     "chance_of_loss": 0.303,
-     "hist_chance_of_loss": 0.276
-    },
-    {
-     "months": 24,
-     "rank": 114,
-     "score": 0.578,
-     "percentile": 0.774,
-     "volatility": 0.137,
-     "range_low": -0.101,
-     "range_high": 0.476,
-     "chance_of_loss": 0.232,
-     "hist_chance_of_loss": 0.211
     }
    ],
    "weight": null
@@ -13394,7 +13394,7 @@
    "price": 74.33,
    "ret_1y": -0.0665,
    "measures": {
-    "earnings_yield": 0.695,
+    "earnings_yield": 0.697,
     "book_to_market": null,
     "gross_prof": null,
     "roa": 0.328,
@@ -13408,7 +13408,7 @@
     {
      "months": 6,
      "rank": 127,
-     "score": 0.571,
+     "score": 0.572,
      "percentile": 0.748,
      "volatility": 0.305,
      "range_low": -0.228,
@@ -13419,7 +13419,7 @@
     {
      "months": 12,
      "rank": 127,
-     "score": 0.571,
+     "score": 0.572,
      "percentile": 0.748,
      "volatility": 0.305,
      "range_low": -0.3,
@@ -13430,7 +13430,7 @@
     {
      "months": 24,
      "rank": 127,
-     "score": 0.571,
+     "score": 0.572,
      "percentile": 0.748,
      "volatility": 0.305,
      "range_low": -0.384,
@@ -13658,6 +13658,58 @@
    "weight": null
   },
   {
+   "ticker": "D",
+   "name": "Dominion Energy, Inc",
+   "industry": "Utilities",
+   "price": 67.18,
+   "ret_1y": 0.1268,
+   "measures": {
+    "earnings_yield": 0.699,
+    "book_to_market": 0.752,
+    "gross_prof": null,
+    "roa": 0.248,
+    "rev_growth": 0.829,
+    "leverage": 0.372
+   },
+   "traits": [],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 132,
+     "score": 0.567,
+     "percentile": 0.738,
+     "volatility": 0.164,
+     "range_low": -0.109,
+     "range_high": 0.2,
+     "chance_of_loss": 0.388,
+     "hist_chance_of_loss": 0.247
+    },
+    {
+     "months": 12,
+     "rank": 132,
+     "score": 0.567,
+     "percentile": 0.738,
+     "volatility": 0.164,
+     "range_low": -0.134,
+     "range_high": 0.32,
+     "chance_of_loss": 0.343,
+     "hist_chance_of_loss": 0.255
+    },
+    {
+     "months": 24,
+     "rank": 132,
+     "score": 0.567,
+     "percentile": 0.738,
+     "volatility": 0.164,
+     "range_low": -0.152,
+     "range_high": 0.539,
+     "chance_of_loss": 0.284,
+     "hist_chance_of_loss": 0.2
+    }
+   ],
+   "weight": null
+  },
+  {
    "ticker": "DOV",
    "name": "Dover Corp",
    "industry": "Tech hardware & electronics",
@@ -13675,9 +13727,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 132,
+     "rank": 133,
      "score": 0.566,
-     "percentile": 0.738,
+     "percentile": 0.736,
      "volatility": 0.216,
      "range_low": -0.154,
      "range_high": 0.251,
@@ -13686,9 +13738,9 @@
     },
     {
      "months": 12,
-     "rank": 132,
+     "rank": 133,
      "score": 0.566,
-     "percentile": 0.738,
+     "percentile": 0.736,
      "volatility": 0.216,
      "range_low": -0.198,
      "range_high": 0.396,
@@ -13697,66 +13749,14 @@
     },
     {
      "months": 24,
-     "rank": 132,
+     "rank": 133,
      "score": 0.566,
-     "percentile": 0.738,
+     "percentile": 0.736,
      "volatility": 0.216,
      "range_low": -0.243,
      "range_high": 0.657,
      "chance_of_loss": 0.355,
      "hist_chance_of_loss": 0.144
-    }
-   ],
-   "weight": null
-  },
-  {
-   "ticker": "D",
-   "name": "Dominion Energy, Inc",
-   "industry": "Utilities",
-   "price": 67.18,
-   "ret_1y": 0.1268,
-   "measures": {
-    "earnings_yield": 0.697,
-    "book_to_market": 0.752,
-    "gross_prof": null,
-    "roa": 0.248,
-    "rev_growth": 0.829,
-    "leverage": 0.372
-   },
-   "traits": [],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 133,
-     "score": 0.566,
-     "percentile": 0.736,
-     "volatility": 0.164,
-     "range_low": -0.109,
-     "range_high": 0.2,
-     "chance_of_loss": 0.388,
-     "hist_chance_of_loss": 0.247
-    },
-    {
-     "months": 12,
-     "rank": 133,
-     "score": 0.566,
-     "percentile": 0.736,
-     "volatility": 0.164,
-     "range_low": -0.134,
-     "range_high": 0.32,
-     "chance_of_loss": 0.343,
-     "hist_chance_of_loss": 0.255
-    },
-    {
-     "months": 24,
-     "rank": 133,
-     "score": 0.566,
-     "percentile": 0.736,
-     "volatility": 0.164,
-     "range_low": -0.152,
-     "range_high": 0.539,
-     "chance_of_loss": 0.284,
-     "hist_chance_of_loss": 0.2
     }
    ],
    "weight": null
@@ -15972,6 +15972,62 @@
    "weight": null
   },
   {
+   "ticker": "SBAC",
+   "name": "Sba Communications Corp",
+   "industry": "Finance",
+   "price": 192.88,
+   "ret_1y": 0.0193,
+   "measures": {
+    "earnings_yield": 0.708,
+    "book_to_market": null,
+    "gross_prof": 0.304,
+    "roa": 0.703,
+    "rev_growth": 0.985,
+    "leverage": 0.012
+   },
+   "traits": [
+    "Fast revenue growth",
+    "Heavy debt load",
+    "Negative book value"
+   ],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 175,
+     "score": 0.535,
+     "percentile": 0.652,
+     "volatility": 0.327,
+     "range_low": -0.247,
+     "range_high": 0.363,
+     "chance_of_loss": 0.477,
+     "hist_chance_of_loss": 0.354
+    },
+    {
+     "months": 12,
+     "rank": 175,
+     "score": 0.535,
+     "percentile": 0.652,
+     "volatility": 0.327,
+     "range_low": -0.325,
+     "range_high": 0.561,
+     "chance_of_loss": 0.468,
+     "hist_chance_of_loss": 0.318
+    },
+    {
+     "months": 24,
+     "rank": 175,
+     "score": 0.535,
+     "percentile": 0.652,
+     "volatility": 0.327,
+     "range_low": -0.417,
+     "range_high": 0.907,
+     "chance_of_loss": 0.454,
+     "hist_chance_of_loss": 0.267
+    }
+   ],
+   "weight": null
+  },
+  {
    "ticker": "CMS",
    "name": "Cms Energy Corp",
    "industry": "Utilities",
@@ -15989,9 +16045,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 175,
+     "rank": 176,
      "score": 0.535,
-     "percentile": 0.652,
+     "percentile": 0.65,
      "volatility": 0.173,
      "range_low": -0.117,
      "range_high": 0.209,
@@ -16000,9 +16056,9 @@
     },
     {
      "months": 12,
-     "rank": 175,
+     "rank": 176,
      "score": 0.535,
-     "percentile": 0.652,
+     "percentile": 0.65,
      "volatility": 0.173,
      "range_low": -0.145,
      "range_high": 0.333,
@@ -16011,70 +16067,14 @@
     },
     {
      "months": 24,
-     "rank": 175,
+     "rank": 176,
      "score": 0.535,
-     "percentile": 0.652,
+     "percentile": 0.65,
      "volatility": 0.173,
      "range_low": -0.168,
      "range_high": 0.559,
      "chance_of_loss": 0.298,
      "hist_chance_of_loss": 0.089
-    }
-   ],
-   "weight": null
-  },
-  {
-   "ticker": "SBAC",
-   "name": "Sba Communications Corp",
-   "industry": "Finance",
-   "price": 192.88,
-   "ret_1y": 0.0193,
-   "measures": {
-    "earnings_yield": 0.706,
-    "book_to_market": null,
-    "gross_prof": 0.304,
-    "roa": 0.703,
-    "rev_growth": 0.985,
-    "leverage": 0.012
-   },
-   "traits": [
-    "Fast revenue growth",
-    "Heavy debt load",
-    "Negative book value"
-   ],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 176,
-     "score": 0.535,
-     "percentile": 0.65,
-     "volatility": 0.327,
-     "range_low": -0.247,
-     "range_high": 0.363,
-     "chance_of_loss": 0.477,
-     "hist_chance_of_loss": 0.354
-    },
-    {
-     "months": 12,
-     "rank": 176,
-     "score": 0.535,
-     "percentile": 0.65,
-     "volatility": 0.327,
-     "range_low": -0.325,
-     "range_high": 0.561,
-     "chance_of_loss": 0.468,
-     "hist_chance_of_loss": 0.318
-    },
-    {
-     "months": 24,
-     "rank": 176,
-     "score": 0.535,
-     "percentile": 0.65,
-     "volatility": 0.327,
-     "range_low": -0.417,
-     "range_high": 0.907,
-     "chance_of_loss": 0.454,
-     "hist_chance_of_loss": 0.267
     }
    ],
    "weight": null
@@ -18038,7 +18038,7 @@
    "price": 3055.01,
    "ret_1y": -0.2274,
    "measures": {
-    "earnings_yield": 0.688,
+    "earnings_yield": 0.691,
     "book_to_market": null,
     "gross_prof": 0.84,
     "roa": 0.809,
@@ -18053,7 +18053,7 @@
     {
      "months": 6,
      "rank": 213,
-     "score": 0.519,
+     "score": 0.52,
      "percentile": 0.576,
      "volatility": 0.269,
      "range_low": -0.199,
@@ -18064,7 +18064,7 @@
     {
      "months": 12,
      "rank": 213,
-     "score": 0.519,
+     "score": 0.52,
      "percentile": 0.576,
      "volatility": 0.269,
      "range_low": -0.26,
@@ -18075,7 +18075,7 @@
     {
      "months": 24,
      "rank": 213,
-     "score": 0.519,
+     "score": 0.52,
      "percentile": 0.576,
      "volatility": 0.269,
      "range_low": -0.33,
@@ -18513,63 +18513,6 @@
    "weight": null
   },
   {
-   "ticker": "MO",
-   "name": "Altria Group, Inc.",
-   "industry": "Manufacturing",
-   "price": 77.56,
-   "ret_1y": 0.4032,
-   "measures": {
-    "earnings_yield": 0.708,
-    "book_to_market": null,
-    "gross_prof": 0.819,
-    "roa": 0.96,
-    "rev_growth": 0.068,
-    "leverage": 0.041
-   },
-   "traits": [
-    "Strong return on assets",
-    "Shrinking or slow revenue",
-    "Heavy debt load",
-    "Negative book value"
-   ],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 222,
-     "score": 0.516,
-     "percentile": 0.558,
-     "volatility": 0.21,
-     "range_low": -0.149,
-     "range_high": 0.246,
-     "chance_of_loss": 0.423,
-     "hist_chance_of_loss": 0.263
-    },
-    {
-     "months": 12,
-     "rank": 222,
-     "score": 0.516,
-     "percentile": 0.558,
-     "volatility": 0.21,
-     "range_low": -0.191,
-     "range_high": 0.387,
-     "chance_of_loss": 0.392,
-     "hist_chance_of_loss": 0.24
-    },
-    {
-     "months": 24,
-     "rank": 222,
-     "score": 0.516,
-     "percentile": 0.558,
-     "volatility": 0.21,
-     "range_low": -0.233,
-     "range_high": 0.644,
-     "chance_of_loss": 0.349,
-     "hist_chance_of_loss": 0.206
-    }
-   ],
-   "weight": null
-  },
-  {
    "ticker": "O",
    "name": "Realty Income Corp",
    "industry": "Finance",
@@ -18590,9 +18533,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 223,
+     "rank": 222,
      "score": 0.516,
-     "percentile": 0.556,
+     "percentile": 0.558,
      "volatility": 0.177,
      "range_low": -0.12,
      "range_high": 0.212,
@@ -18601,9 +18544,9 @@
     },
     {
      "months": 12,
-     "rank": 223,
+     "rank": 222,
      "score": 0.516,
-     "percentile": 0.556,
+     "percentile": 0.558,
      "volatility": 0.177,
      "range_low": -0.149,
      "range_high": 0.337,
@@ -18612,9 +18555,9 @@
     },
     {
      "months": 24,
-     "rank": 223,
+     "rank": 222,
      "score": 0.516,
-     "percentile": 0.556,
+     "percentile": 0.558,
      "volatility": 0.177,
      "range_low": -0.174,
      "range_high": 0.566,
@@ -18642,9 +18585,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 224,
+     "rank": 223,
      "score": 0.514,
-     "percentile": 0.554,
+     "percentile": 0.556,
      "volatility": 0.28,
      "range_low": -0.208,
      "range_high": 0.316,
@@ -18653,9 +18596,9 @@
     },
     {
      "months": 12,
-     "rank": 224,
+     "rank": 223,
      "score": 0.514,
-     "percentile": 0.554,
+     "percentile": 0.556,
      "volatility": 0.28,
      "range_low": -0.273,
      "range_high": 0.492,
@@ -18664,9 +18607,9 @@
     },
     {
      "months": 24,
-     "rank": 224,
+     "rank": 223,
      "score": 0.514,
-     "percentile": 0.554,
+     "percentile": 0.556,
      "volatility": 0.28,
      "range_low": -0.347,
      "range_high": 0.803,
@@ -18683,7 +18626,7 @@
    "price": 77.1,
    "ret_1y": 0.2092,
    "measures": {
-    "earnings_yield": 0.691,
+    "earnings_yield": 0.693,
     "book_to_market": null,
     "gross_prof": 0.87,
     "roa": 0.905,
@@ -18700,9 +18643,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 225,
+     "rank": 224,
      "score": 0.514,
-     "percentile": 0.552,
+     "percentile": 0.554,
      "volatility": 0.325,
      "range_low": -0.245,
      "range_high": 0.361,
@@ -18711,9 +18654,9 @@
     },
     {
      "months": 12,
-     "rank": 225,
+     "rank": 224,
      "score": 0.514,
-     "percentile": 0.552,
+     "percentile": 0.554,
      "volatility": 0.325,
      "range_low": -0.322,
      "range_high": 0.558,
@@ -18722,14 +18665,71 @@
     },
     {
      "months": 24,
-     "rank": 225,
+     "rank": 224,
      "score": 0.514,
-     "percentile": 0.552,
+     "percentile": 0.554,
      "volatility": 0.325,
      "range_low": -0.414,
      "range_high": 0.902,
      "chance_of_loss": 0.453,
      "hist_chance_of_loss": 0.144
+    }
+   ],
+   "weight": null
+  },
+  {
+   "ticker": "MO",
+   "name": "Altria Group, Inc.",
+   "industry": "Manufacturing",
+   "price": 77.56,
+   "ret_1y": 0.4237,
+   "measures": {
+    "earnings_yield": 0.688,
+    "book_to_market": null,
+    "gross_prof": 0.819,
+    "roa": 0.96,
+    "rev_growth": 0.068,
+    "leverage": 0.041
+   },
+   "traits": [
+    "Strong return on assets",
+    "Shrinking or slow revenue",
+    "Heavy debt load",
+    "Negative book value"
+   ],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 225,
+     "score": 0.513,
+     "percentile": 0.552,
+     "volatility": 0.21,
+     "range_low": -0.149,
+     "range_high": 0.245,
+     "chance_of_loss": 0.423,
+     "hist_chance_of_loss": 0.263
+    },
+    {
+     "months": 12,
+     "rank": 225,
+     "score": 0.513,
+     "percentile": 0.552,
+     "volatility": 0.21,
+     "range_low": -0.191,
+     "range_high": 0.387,
+     "chance_of_loss": 0.392,
+     "hist_chance_of_loss": 0.24
+    },
+    {
+     "months": 24,
+     "rank": 225,
+     "score": 0.513,
+     "percentile": 0.552,
+     "volatility": 0.21,
+     "range_low": -0.233,
+     "range_high": 0.644,
+     "chance_of_loss": 0.348,
+     "hist_chance_of_loss": 0.206
     }
    ],
    "weight": null
@@ -19708,6 +19708,58 @@
    "weight": null
   },
   {
+   "ticker": "NOC",
+   "name": "Northrop Grumman Corp /De/",
+   "industry": "Manufacturing",
+   "price": 580.26,
+   "ret_1y": 0.0351,
+   "measures": {
+    "earnings_yield": 0.702,
+    "book_to_market": 0.442,
+    "gross_prof": null,
+    "roa": 0.676,
+    "rev_growth": 0.231,
+    "leverage": 0.482
+   },
+   "traits": [],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 244,
+     "score": 0.505,
+     "percentile": 0.514,
+     "volatility": 0.263,
+     "range_low": -0.194,
+     "range_high": 0.299,
+     "chance_of_loss": 0.452,
+     "hist_chance_of_loss": 0.273
+    },
+    {
+     "months": 12,
+     "rank": 244,
+     "score": 0.505,
+     "percentile": 0.514,
+     "volatility": 0.263,
+     "range_low": -0.253,
+     "range_high": 0.466,
+     "chance_of_loss": 0.432,
+     "hist_chance_of_loss": 0.182
+    },
+    {
+     "months": 24,
+     "rank": 244,
+     "score": 0.505,
+     "percentile": 0.514,
+     "volatility": 0.263,
+     "range_low": -0.321,
+     "range_high": 0.765,
+     "chance_of_loss": 0.404,
+     "hist_chance_of_loss": 0.05
+    }
+   ],
+   "weight": null
+  },
+  {
    "ticker": "CPT",
    "name": "Camden Property Trust",
    "industry": "Finance",
@@ -19728,9 +19780,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 244,
+     "rank": 245,
      "score": 0.505,
-     "percentile": 0.514,
+     "percentile": 0.512,
      "volatility": 0.194,
      "range_low": -0.135,
      "range_high": 0.229,
@@ -19739,9 +19791,9 @@
     },
     {
      "months": 12,
-     "rank": 244,
+     "rank": 245,
      "score": 0.505,
-     "percentile": 0.514,
+     "percentile": 0.512,
      "volatility": 0.194,
      "range_low": -0.171,
      "range_high": 0.363,
@@ -19750,9 +19802,9 @@
     },
     {
      "months": 24,
-     "rank": 244,
+     "rank": 245,
      "score": 0.505,
-     "percentile": 0.514,
+     "percentile": 0.512,
      "volatility": 0.194,
      "range_low": -0.205,
      "range_high": 0.606,
@@ -19780,9 +19832,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 245,
+     "rank": 246,
      "score": 0.505,
-     "percentile": 0.512,
+     "percentile": 0.51,
      "volatility": 0.212,
      "range_low": -0.151,
      "range_high": 0.247,
@@ -19791,9 +19843,9 @@
     },
     {
      "months": 12,
-     "rank": 245,
+     "rank": 246,
      "score": 0.505,
-     "percentile": 0.512,
+     "percentile": 0.51,
      "volatility": 0.212,
      "range_low": -0.193,
      "range_high": 0.39,
@@ -19802,9 +19854,9 @@
     },
     {
      "months": 24,
-     "rank": 245,
+     "rank": 246,
      "score": 0.505,
-     "percentile": 0.512,
+     "percentile": 0.51,
      "volatility": 0.212,
      "range_low": -0.236,
      "range_high": 0.647,
@@ -19834,9 +19886,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 246,
+     "rank": 247,
      "score": 0.505,
-     "percentile": 0.51,
+     "percentile": 0.508,
      "volatility": 0.178,
      "range_low": -0.121,
      "range_high": 0.213,
@@ -19845,9 +19897,9 @@
     },
     {
      "months": 12,
-     "rank": 246,
+     "rank": 247,
      "score": 0.505,
-     "percentile": 0.51,
+     "percentile": 0.508,
      "volatility": 0.178,
      "range_low": -0.151,
      "range_high": 0.339,
@@ -19856,9 +19908,9 @@
     },
     {
      "months": 24,
-     "rank": 246,
+     "rank": 247,
      "score": 0.505,
-     "percentile": 0.51,
+     "percentile": 0.508,
      "volatility": 0.178,
      "range_low": -0.177,
      "range_high": 0.57,
@@ -19888,9 +19940,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 247,
+     "rank": 248,
      "score": 0.505,
-     "percentile": 0.508,
+     "percentile": 0.506,
      "volatility": 0.335,
      "range_low": -0.253,
      "range_high": 0.371,
@@ -19899,9 +19951,9 @@
     },
     {
      "months": 12,
-     "rank": 247,
+     "rank": 248,
      "score": 0.505,
-     "percentile": 0.508,
+     "percentile": 0.506,
      "volatility": 0.335,
      "range_low": -0.333,
      "range_high": 0.573,
@@ -19910,66 +19962,14 @@
     },
     {
      "months": 24,
-     "rank": 247,
+     "rank": 248,
      "score": 0.505,
-     "percentile": 0.508,
+     "percentile": 0.506,
      "volatility": 0.335,
      "range_low": -0.429,
      "range_high": 0.925,
      "chance_of_loss": 0.46,
      "hist_chance_of_loss": 0.311
-    }
-   ],
-   "weight": null
-  },
-  {
-   "ticker": "NOC",
-   "name": "Northrop Grumman Corp /De/",
-   "industry": "Manufacturing",
-   "price": 580.26,
-   "ret_1y": 0.0351,
-   "measures": {
-    "earnings_yield": 0.699,
-    "book_to_market": 0.442,
-    "gross_prof": null,
-    "roa": 0.676,
-    "rev_growth": 0.231,
-    "leverage": 0.482
-   },
-   "traits": [],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 248,
-     "score": 0.505,
-     "percentile": 0.506,
-     "volatility": 0.263,
-     "range_low": -0.194,
-     "range_high": 0.299,
-     "chance_of_loss": 0.452,
-     "hist_chance_of_loss": 0.273
-    },
-    {
-     "months": 12,
-     "rank": 248,
-     "score": 0.505,
-     "percentile": 0.506,
-     "volatility": 0.263,
-     "range_low": -0.253,
-     "range_high": 0.466,
-     "chance_of_loss": 0.432,
-     "hist_chance_of_loss": 0.182
-    },
-    {
-     "months": 24,
-     "rank": 248,
-     "score": 0.505,
-     "percentile": 0.506,
-     "volatility": 0.263,
-     "range_low": -0.321,
-     "range_high": 0.765,
-     "chance_of_loss": 0.404,
-     "hist_chance_of_loss": 0.05
     }
    ],
    "weight": null
@@ -20139,7 +20139,7 @@
    "ticker": "TRMB",
    "name": "Trimble Inc.",
    "industry": "Manufacturing",
-   "price": 57.76,
+   "price": 57.77,
    "ret_1y": -0.2905,
    "measures": {
     "earnings_yield": 0.388,
@@ -20729,58 +20729,6 @@
    "weight": null
   },
   {
-   "ticker": "PKG",
-   "name": "Packaging Corp Of America",
-   "industry": "Manufacturing",
-   "price": 232.74,
-   "ret_1y": 0.1694,
-   "measures": {
-    "earnings_yield": 0.525,
-    "book_to_market": 0.463,
-    "gross_prof": 0.28,
-    "roa": 0.608,
-    "rev_growth": 0.506,
-    "leverage": 0.604
-   },
-   "traits": [],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 263,
-     "score": 0.498,
-     "percentile": 0.476,
-     "volatility": 0.219,
-     "range_low": -0.156,
-     "range_high": 0.254,
-     "chance_of_loss": 0.428,
-     "hist_chance_of_loss": 0.283
-    },
-    {
-     "months": 12,
-     "rank": 263,
-     "score": 0.498,
-     "percentile": 0.476,
-     "volatility": 0.219,
-     "range_low": -0.201,
-     "range_high": 0.4,
-     "chance_of_loss": 0.399,
-     "hist_chance_of_loss": 0.208
-    },
-    {
-     "months": 24,
-     "rank": 263,
-     "score": 0.498,
-     "percentile": 0.476,
-     "volatility": 0.219,
-     "range_low": -0.247,
-     "range_high": 0.663,
-     "chance_of_loss": 0.358,
-     "hist_chance_of_loss": 0.128
-    }
-   ],
-   "weight": null
-  },
-  {
    "ticker": "PSA",
    "name": "Public Storage",
    "industry": "Finance",
@@ -20798,9 +20746,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 264,
+     "rank": 263,
      "score": 0.497,
-     "percentile": 0.474,
+     "percentile": 0.476,
      "volatility": 0.247,
      "range_low": -0.181,
      "range_high": 0.282,
@@ -20809,9 +20757,9 @@
     },
     {
      "months": 12,
-     "rank": 264,
+     "rank": 263,
      "score": 0.497,
-     "percentile": 0.474,
+     "percentile": 0.476,
      "volatility": 0.247,
      "range_low": -0.234,
      "range_high": 0.442,
@@ -20820,14 +20768,66 @@
     },
     {
      "months": 24,
-     "rank": 264,
+     "rank": 263,
      "score": 0.497,
-     "percentile": 0.474,
+     "percentile": 0.476,
      "volatility": 0.247,
      "range_low": -0.294,
      "range_high": 0.728,
      "chance_of_loss": 0.388,
      "hist_chance_of_loss": 0.167
+    }
+   ],
+   "weight": null
+  },
+  {
+   "ticker": "PKG",
+   "name": "Packaging Corp Of America",
+   "industry": "Manufacturing",
+   "price": 232.74,
+   "ret_1y": 0.177,
+   "measures": {
+    "earnings_yield": 0.523,
+    "book_to_market": 0.46,
+    "gross_prof": 0.28,
+    "roa": 0.608,
+    "rev_growth": 0.506,
+    "leverage": 0.604
+   },
+   "traits": [],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 264,
+     "score": 0.497,
+     "percentile": 0.474,
+     "volatility": 0.218,
+     "range_low": -0.156,
+     "range_high": 0.253,
+     "chance_of_loss": 0.427,
+     "hist_chance_of_loss": 0.283
+    },
+    {
+     "months": 12,
+     "rank": 264,
+     "score": 0.497,
+     "percentile": 0.474,
+     "volatility": 0.218,
+     "range_low": -0.2,
+     "range_high": 0.398,
+     "chance_of_loss": 0.398,
+     "hist_chance_of_loss": 0.208
+    },
+    {
+     "months": 24,
+     "rank": 264,
+     "score": 0.497,
+     "percentile": 0.474,
+     "volatility": 0.218,
+     "range_low": -0.246,
+     "range_high": 0.661,
+     "chance_of_loss": 0.357,
+     "hist_chance_of_loss": 0.128
     }
    ],
    "weight": null
@@ -21106,7 +21106,7 @@
    "price": 45.94,
    "ret_1y": 0.0015,
    "measures": {
-    "earnings_yield": 0.523,
+    "earnings_yield": 0.525,
     "book_to_market": 0.734,
     "gross_prof": null,
     "roa": 0.176,
@@ -21207,58 +21207,6 @@
    "weight": null
   },
   {
-   "ticker": "XEL",
-   "name": "Xcel Energy Inc",
-   "industry": "Utilities",
-   "price": 79.64,
-   "ret_1y": 0.0001,
-   "measures": {
-    "earnings_yield": 0.608,
-    "book_to_market": 0.766,
-    "gross_prof": null,
-    "roa": 0.225,
-    "rev_growth": null,
-    "leverage": 0.356
-   },
-   "traits": [],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 272,
-     "score": 0.492,
-     "percentile": 0.458,
-     "volatility": 0.201,
-     "range_low": -0.142,
-     "range_high": 0.237,
-     "chance_of_loss": 0.417,
-     "hist_chance_of_loss": 0.288
-    },
-    {
-     "months": 12,
-     "rank": 272,
-     "score": 0.492,
-     "percentile": 0.458,
-     "volatility": 0.201,
-     "range_low": -0.18,
-     "range_high": 0.374,
-     "chance_of_loss": 0.383,
-     "hist_chance_of_loss": 0.13
-    },
-    {
-     "months": 24,
-     "rank": 272,
-     "score": 0.492,
-     "percentile": 0.458,
-     "volatility": 0.201,
-     "range_low": -0.218,
-     "range_high": 0.623,
-     "chance_of_loss": 0.338,
-     "hist_chance_of_loss": 0.094
-    }
-   ],
-   "weight": null
-  },
-  {
    "ticker": "APH",
    "name": "Amphenol Corp /De/",
    "industry": "Tech hardware & electronics",
@@ -21278,9 +21226,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 273,
+     "rank": 272,
      "score": 0.491,
-     "percentile": 0.456,
+     "percentile": 0.458,
      "volatility": 0.266,
      "range_low": -0.197,
      "range_high": 0.301,
@@ -21289,9 +21237,9 @@
     },
     {
      "months": 12,
-     "rank": 273,
+     "rank": 272,
      "score": 0.491,
-     "percentile": 0.456,
+     "percentile": 0.458,
      "volatility": 0.266,
      "range_low": -0.257,
      "range_high": 0.471,
@@ -21300,14 +21248,66 @@
     },
     {
      "months": 24,
-     "rank": 273,
+     "rank": 272,
      "score": 0.491,
-     "percentile": 0.456,
+     "percentile": 0.458,
      "volatility": 0.266,
      "range_low": -0.325,
      "range_high": 0.771,
      "chance_of_loss": 0.406,
      "hist_chance_of_loss": 0.006
+    }
+   ],
+   "weight": null
+  },
+  {
+   "ticker": "XEL",
+   "name": "Xcel Energy Inc",
+   "industry": "Utilities",
+   "price": 79.64,
+   "ret_1y": 0.0075,
+   "measures": {
+    "earnings_yield": 0.603,
+    "book_to_market": 0.764,
+    "gross_prof": null,
+    "roa": 0.225,
+    "rev_growth": null,
+    "leverage": 0.356
+   },
+   "traits": [],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 273,
+     "score": 0.491,
+     "percentile": 0.456,
+     "volatility": 0.201,
+     "range_low": -0.141,
+     "range_high": 0.236,
+     "chance_of_loss": 0.417,
+     "hist_chance_of_loss": 0.283
+    },
+    {
+     "months": 12,
+     "rank": 273,
+     "score": 0.491,
+     "percentile": 0.456,
+     "volatility": 0.201,
+     "range_low": -0.18,
+     "range_high": 0.374,
+     "chance_of_loss": 0.383,
+     "hist_chance_of_loss": 0.13
+    },
+    {
+     "months": 24,
+     "rank": 273,
+     "score": 0.491,
+     "percentile": 0.456,
+     "volatility": 0.201,
+     "range_low": -0.217,
+     "range_high": 0.623,
+     "chance_of_loss": 0.337,
+     "hist_chance_of_loss": 0.094
     }
    ],
    "weight": null
@@ -21804,7 +21804,7 @@
    "name": "Micron Technology Inc",
    "industry": "Tech hardware & electronics",
    "price": 746.26,
-   "ret_1y": 2.1593,
+   "ret_1y": 2.1599,
    "measures": {
     "earnings_yield": 0.118,
     "book_to_market": 0.437,
@@ -22021,6 +22021,58 @@
    "weight": null
   },
   {
+   "ticker": "DTE",
+   "name": "Dte Energy Co",
+   "industry": "Utilities",
+   "price": 137.42,
+   "ret_1y": 0.0471,
+   "measures": {
+    "earnings_yield": 0.695,
+    "book_to_market": 0.689,
+    "gross_prof": null,
+    "roa": 0.263,
+    "rev_growth": null,
+    "leverage": 0.262
+   },
+   "traits": [],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 287,
+     "score": 0.485,
+     "percentile": 0.428,
+     "volatility": 0.179,
+     "range_low": -0.122,
+     "range_high": 0.214,
+     "chance_of_loss": 0.4,
+     "hist_chance_of_loss": 0.222
+    },
+    {
+     "months": 12,
+     "rank": 287,
+     "score": 0.485,
+     "percentile": 0.428,
+     "volatility": 0.179,
+     "range_low": -0.152,
+     "range_high": 0.341,
+     "chance_of_loss": 0.36,
+     "hist_chance_of_loss": 0.146
+    },
+    {
+     "months": 24,
+     "rank": 287,
+     "score": 0.485,
+     "percentile": 0.428,
+     "volatility": 0.179,
+     "range_low": -0.178,
+     "range_high": 0.572,
+     "chance_of_loss": 0.307,
+     "hist_chance_of_loss": 0.072
+    }
+   ],
+   "weight": null
+  },
+  {
    "ticker": "KDP",
    "name": "Keurig Dr Pepper Inc.",
    "industry": "Manufacturing",
@@ -22040,9 +22092,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 287,
+     "rank": 288,
      "score": 0.485,
-     "percentile": 0.428,
+     "percentile": 0.426,
      "volatility": 0.235,
      "range_low": -0.17,
      "range_high": 0.27,
@@ -22051,9 +22103,9 @@
     },
     {
      "months": 12,
-     "rank": 287,
+     "rank": 288,
      "score": 0.485,
-     "percentile": 0.428,
+     "percentile": 0.426,
      "volatility": 0.235,
      "range_low": -0.22,
      "range_high": 0.424,
@@ -22062,9 +22114,9 @@
     },
     {
      "months": 24,
-     "rank": 287,
+     "rank": 288,
      "score": 0.485,
-     "percentile": 0.428,
+     "percentile": 0.426,
      "volatility": 0.235,
      "range_low": -0.274,
      "range_high": 0.699,
@@ -22094,9 +22146,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 288,
+     "rank": 289,
      "score": 0.485,
-     "percentile": 0.426,
+     "percentile": 0.424,
      "volatility": 0.451,
      "range_low": -0.343,
      "range_high": 0.489,
@@ -22105,9 +22157,9 @@
     },
     {
      "months": 12,
-     "rank": 288,
+     "rank": 289,
      "score": 0.485,
-     "percentile": 0.426,
+     "percentile": 0.424,
      "volatility": 0.451,
      "range_low": -0.451,
      "range_high": 0.744,
@@ -22116,9 +22168,9 @@
     },
     {
      "months": 24,
-     "rank": 288,
+     "rank": 289,
      "score": 0.485,
-     "percentile": 0.426,
+     "percentile": 0.424,
      "volatility": 0.451,
      "range_low": -0.577,
      "range_high": 1.168,
@@ -22146,9 +22198,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 289,
+     "rank": 290,
      "score": 0.485,
-     "percentile": 0.424,
+     "percentile": 0.422,
      "volatility": 0.234,
      "range_low": -0.17,
      "range_high": 0.27,
@@ -22157,9 +22209,9 @@
     },
     {
      "months": 12,
-     "rank": 289,
+     "rank": 290,
      "score": 0.485,
-     "percentile": 0.424,
+     "percentile": 0.422,
      "volatility": 0.234,
      "range_low": -0.22,
      "range_high": 0.423,
@@ -22168,66 +22220,14 @@
     },
     {
      "months": 24,
-     "rank": 289,
+     "rank": 290,
      "score": 0.485,
-     "percentile": 0.424,
+     "percentile": 0.422,
      "volatility": 0.234,
      "range_low": -0.274,
      "range_high": 0.699,
      "chance_of_loss": 0.376,
      "hist_chance_of_loss": 0.117
-    }
-   ],
-   "weight": null
-  },
-  {
-   "ticker": "DTE",
-   "name": "Dte Energy Co",
-   "industry": "Utilities",
-   "price": 137.42,
-   "ret_1y": 0.0471,
-   "measures": {
-    "earnings_yield": 0.693,
-    "book_to_market": 0.689,
-    "gross_prof": null,
-    "roa": 0.263,
-    "rev_growth": null,
-    "leverage": 0.262
-   },
-   "traits": [],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 290,
-     "score": 0.484,
-     "percentile": 0.422,
-     "volatility": 0.179,
-     "range_low": -0.122,
-     "range_high": 0.214,
-     "chance_of_loss": 0.4,
-     "hist_chance_of_loss": 0.222
-    },
-    {
-     "months": 12,
-     "rank": 290,
-     "score": 0.484,
-     "percentile": 0.422,
-     "volatility": 0.179,
-     "range_low": -0.152,
-     "range_high": 0.341,
-     "chance_of_loss": 0.36,
-     "hist_chance_of_loss": 0.146
-    },
-    {
-     "months": 24,
-     "rank": 290,
-     "score": 0.484,
-     "percentile": 0.422,
-     "volatility": 0.179,
-     "range_low": -0.178,
-     "range_high": 0.572,
-     "chance_of_loss": 0.307,
-     "hist_chance_of_loss": 0.072
     }
    ],
    "weight": null
@@ -24445,6 +24445,58 @@
    "weight": null
   },
   {
+   "ticker": "AVY",
+   "name": "Avery Dennison Corp",
+   "industry": "Manufacturing",
+   "price": 175.74,
+   "ret_1y": 0.0485,
+   "measures": {
+    "earnings_yield": 0.704,
+    "book_to_market": 0.35,
+    "gross_prof": 0.573,
+    "roa": 0.627,
+    "rev_growth": 0.186,
+    "leverage": 0.311
+   },
+   "traits": [],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 332,
+     "score": 0.459,
+     "percentile": 0.338,
+     "volatility": 0.166,
+     "range_low": -0.111,
+     "range_high": 0.202,
+     "chance_of_loss": 0.389,
+     "hist_chance_of_loss": 0.328
+    },
+    {
+     "months": 12,
+     "rank": 332,
+     "score": 0.459,
+     "percentile": 0.338,
+     "volatility": 0.166,
+     "range_low": -0.137,
+     "range_high": 0.322,
+     "chance_of_loss": 0.346,
+     "hist_chance_of_loss": 0.26
+    },
+    {
+     "months": 24,
+     "rank": 332,
+     "score": 0.459,
+     "percentile": 0.338,
+     "volatility": 0.166,
+     "range_low": -0.156,
+     "range_high": 0.543,
+     "chance_of_loss": 0.287,
+     "hist_chance_of_loss": 0.211
+    }
+   ],
+   "weight": null
+  },
+  {
    "ticker": "WMB",
    "name": "Williams Companies, Inc.",
    "industry": "Utilities",
@@ -24462,9 +24514,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 332,
+     "rank": 333,
      "score": 0.458,
-     "percentile": 0.338,
+     "percentile": 0.336,
      "volatility": 0.224,
      "range_low": -0.161,
      "range_high": 0.259,
@@ -24473,9 +24525,9 @@
     },
     {
      "months": 12,
-     "rank": 332,
+     "rank": 333,
      "score": 0.458,
-     "percentile": 0.338,
+     "percentile": 0.336,
      "volatility": 0.224,
      "range_low": -0.207,
      "range_high": 0.408,
@@ -24484,66 +24536,14 @@
     },
     {
      "months": 24,
-     "rank": 332,
+     "rank": 333,
      "score": 0.458,
-     "percentile": 0.338,
+     "percentile": 0.336,
      "volatility": 0.224,
      "range_low": -0.257,
      "range_high": 0.675,
      "chance_of_loss": 0.365,
      "hist_chance_of_loss": 0.272
-    }
-   ],
-   "weight": null
-  },
-  {
-   "ticker": "AVY",
-   "name": "Avery Dennison Corp",
-   "industry": "Manufacturing",
-   "price": 175.74,
-   "ret_1y": 0.0485,
-   "measures": {
-    "earnings_yield": 0.702,
-    "book_to_market": 0.35,
-    "gross_prof": 0.573,
-    "roa": 0.627,
-    "rev_growth": 0.186,
-    "leverage": 0.311
-   },
-   "traits": [],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 333,
-     "score": 0.458,
-     "percentile": 0.336,
-     "volatility": 0.166,
-     "range_low": -0.111,
-     "range_high": 0.202,
-     "chance_of_loss": 0.389,
-     "hist_chance_of_loss": 0.328
-    },
-    {
-     "months": 12,
-     "rank": 333,
-     "score": 0.458,
-     "percentile": 0.336,
-     "volatility": 0.166,
-     "range_low": -0.137,
-     "range_high": 0.322,
-     "chance_of_loss": 0.346,
-     "hist_chance_of_loss": 0.26
-    },
-    {
-     "months": 24,
-     "rank": 333,
-     "score": 0.458,
-     "percentile": 0.336,
-     "volatility": 0.166,
-     "range_low": -0.156,
-     "range_high": 0.543,
-     "chance_of_loss": 0.287,
-     "hist_chance_of_loss": 0.211
     }
    ],
    "weight": null
@@ -25936,6 +25936,61 @@
    "weight": null
   },
   {
+   "ticker": "MET",
+   "name": "Metlife Inc",
+   "industry": "Finance",
+   "price": 92.76,
+   "ret_1y": 0.2446,
+   "measures": {
+    "earnings_yield": 0.706,
+    "book_to_market": 0.699,
+    "gross_prof": null,
+    "roa": 0.083,
+    "rev_growth": 0.581,
+    "leverage": 0.081
+   },
+   "traits": [
+    "Weak return on assets",
+    "Heavy debt load"
+   ],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 360,
+     "score": 0.442,
+     "percentile": 0.282,
+     "volatility": 0.207,
+     "range_low": -0.146,
+     "range_high": 0.242,
+     "chance_of_loss": 0.421,
+     "hist_chance_of_loss": 0.384
+    },
+    {
+     "months": 12,
+     "rank": 360,
+     "score": 0.442,
+     "percentile": 0.282,
+     "volatility": 0.207,
+     "range_low": -0.187,
+     "range_high": 0.382,
+     "chance_of_loss": 0.388,
+     "hist_chance_of_loss": 0.328
+    },
+    {
+     "months": 24,
+     "rank": 360,
+     "score": 0.442,
+     "percentile": 0.282,
+     "volatility": 0.207,
+     "range_low": -0.227,
+     "range_high": 0.636,
+     "chance_of_loss": 0.344,
+     "hist_chance_of_loss": 0.222
+    }
+   ],
+   "weight": null
+  },
+  {
    "ticker": "APTV",
    "name": "Aptiv Plc",
    "industry": "Manufacturing",
@@ -25956,9 +26011,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 360,
+     "rank": 361,
      "score": 0.441,
-     "percentile": 0.282,
+     "percentile": 0.28,
      "volatility": 0.328,
      "range_low": -0.247,
      "range_high": 0.364,
@@ -25967,9 +26022,9 @@
     },
     {
      "months": 12,
-     "rank": 360,
+     "rank": 361,
      "score": 0.441,
-     "percentile": 0.282,
+     "percentile": 0.28,
      "volatility": 0.328,
      "range_low": -0.326,
      "range_high": 0.563,
@@ -25978,69 +26033,14 @@
     },
     {
      "months": 24,
-     "rank": 360,
+     "rank": 361,
      "score": 0.441,
-     "percentile": 0.282,
+     "percentile": 0.28,
      "volatility": 0.328,
      "range_low": -0.418,
      "range_high": 0.909,
      "chance_of_loss": 0.455,
      "hist_chance_of_loss": 0.424
-    }
-   ],
-   "weight": null
-  },
-  {
-   "ticker": "MET",
-   "name": "Metlife Inc",
-   "industry": "Finance",
-   "price": 92.76,
-   "ret_1y": 0.2446,
-   "measures": {
-    "earnings_yield": 0.704,
-    "book_to_market": 0.699,
-    "gross_prof": null,
-    "roa": 0.083,
-    "rev_growth": 0.581,
-    "leverage": 0.081
-   },
-   "traits": [
-    "Weak return on assets",
-    "Heavy debt load"
-   ],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 361,
-     "score": 0.441,
-     "percentile": 0.28,
-     "volatility": 0.207,
-     "range_low": -0.146,
-     "range_high": 0.242,
-     "chance_of_loss": 0.421,
-     "hist_chance_of_loss": 0.384
-    },
-    {
-     "months": 12,
-     "rank": 361,
-     "score": 0.441,
-     "percentile": 0.28,
-     "volatility": 0.207,
-     "range_low": -0.187,
-     "range_high": 0.382,
-     "chance_of_loss": 0.388,
-     "hist_chance_of_loss": 0.328
-    },
-    {
-     "months": 24,
-     "rank": 361,
-     "score": 0.441,
-     "percentile": 0.28,
-     "volatility": 0.207,
-     "range_low": -0.227,
-     "range_high": 0.636,
-     "chance_of_loss": 0.344,
-     "hist_chance_of_loss": 0.222
     }
    ],
    "weight": null
@@ -26543,7 +26543,7 @@
    "price": 253.96,
    "ret_1y": 0.9028,
    "measures": {
-    "earnings_yield": 0.603,
+    "earnings_yield": 0.606,
     "book_to_market": 0.535,
     "gross_prof": 0.355,
     "roa": 0.481,
@@ -27343,7 +27343,7 @@
    "name": "Mccormick & Co Inc",
    "industry": "Manufacturing",
    "price": 48.18,
-   "ret_1y": -0.2602,
+   "ret_1y": -0.2523,
    "measures": {
     "earnings_yield": null,
     "book_to_market": null,
@@ -27372,7 +27372,7 @@
      "percentile": 0.23,
      "volatility": 0.264,
      "range_low": -0.254,
-     "range_high": 0.467,
+     "range_high": 0.468,
      "chance_of_loss": 0.432,
      "hist_chance_of_loss": 0.281
     },
@@ -27383,8 +27383,8 @@
      "percentile": 0.23,
      "volatility": 0.264,
      "range_low": -0.322,
-     "range_high": 0.766,
-     "chance_of_loss": 0.404,
+     "range_high": 0.767,
+     "chance_of_loss": 0.405,
      "hist_chance_of_loss": 0.239
     }
    ],
@@ -28931,7 +28931,7 @@
    "name": "General Electric Co",
    "industry": "Tech hardware & electronics",
    "price": 359.23,
-   "ret_1y": 0.2101,
+   "ret_1y": 0.2117,
    "measures": {
     "earnings_yield": 0.227,
     "book_to_market": 0.063,
@@ -28962,7 +28962,7 @@
      "score": 0.402,
      "percentile": 0.172,
      "volatility": 0.307,
-     "range_low": -0.302,
+     "range_low": -0.303,
      "range_high": 0.531,
      "chance_of_loss": 0.457,
      "hist_chance_of_loss": 0.323
@@ -28973,8 +28973,8 @@
      "score": 0.402,
      "percentile": 0.172,
      "volatility": 0.307,
-     "range_low": -0.387,
-     "range_high": 0.862,
+     "range_low": -0.388,
+     "range_high": 0.863,
      "chance_of_loss": 0.44,
      "hist_chance_of_loss": 0.217
     }
@@ -30132,6 +30132,58 @@
    "weight": null
   },
   {
+   "ticker": "CME",
+   "name": "Cme Group Inc.",
+   "industry": "Finance",
+   "price": 321.86,
+   "ret_1y": 0.1928,
+   "measures": {
+    "earnings_yield": 0.486,
+    "book_to_market": 0.463,
+    "gross_prof": null,
+    "roa": 0.21,
+    "rev_growth": 0.44,
+    "leverage": 0.173
+   },
+   "traits": [],
+   "horizons": [
+    {
+     "months": 6,
+     "rank": 437,
+     "score": 0.379,
+     "percentile": 0.128,
+     "volatility": 0.245,
+     "range_low": -0.179,
+     "range_high": 0.28,
+     "chance_of_loss": 0.442,
+     "hist_chance_of_loss": 0.283
+    },
+    {
+     "months": 12,
+     "rank": 437,
+     "score": 0.379,
+     "percentile": 0.128,
+     "volatility": 0.245,
+     "range_low": -0.232,
+     "range_high": 0.439,
+     "chance_of_loss": 0.419,
+     "hist_chance_of_loss": 0.208
+    },
+    {
+     "months": 24,
+     "rank": 437,
+     "score": 0.379,
+     "percentile": 0.128,
+     "volatility": 0.245,
+     "range_low": -0.291,
+     "range_high": 0.722,
+     "chance_of_loss": 0.386,
+     "hist_chance_of_loss": 0.094
+    }
+   ],
+   "weight": null
+  },
+  {
    "ticker": "PFG",
    "name": "Principal Financial Group Inc",
    "industry": "Finance",
@@ -30153,9 +30205,9 @@
    "horizons": [
     {
      "months": 6,
-     "rank": 437,
+     "rank": 438,
      "score": 0.378,
-     "percentile": 0.128,
+     "percentile": 0.126,
      "volatility": 0.192,
      "range_low": -0.133,
      "range_high": 0.227,
@@ -30164,9 +30216,9 @@
     },
     {
      "months": 12,
-     "rank": 437,
+     "rank": 438,
      "score": 0.378,
-     "percentile": 0.128,
+     "percentile": 0.126,
      "volatility": 0.192,
      "range_low": -0.168,
      "range_high": 0.36,
@@ -30175,66 +30227,14 @@
     },
     {
      "months": 24,
-     "rank": 437,
+     "rank": 438,
      "score": 0.378,
-     "percentile": 0.128,
+     "percentile": 0.126,
      "volatility": 0.192,
      "range_low": -0.201,
      "range_high": 0.602,
      "chance_of_loss": 0.325,
      "hist_chance_of_loss": 0.211
-    }
-   ],
-   "weight": null
-  },
-  {
-   "ticker": "CME",
-   "name": "Cme Group Inc.",
-   "industry": "Finance",
-   "price": 321.86,
-   "ret_1y": 0.1928,
-   "measures": {
-    "earnings_yield": 0.486,
-    "book_to_market": 0.46,
-    "gross_prof": null,
-    "roa": 0.21,
-    "rev_growth": 0.44,
-    "leverage": 0.173
-   },
-   "traits": [],
-   "horizons": [
-    {
-     "months": 6,
-     "rank": 438,
-     "score": 0.378,
-     "percentile": 0.126,
-     "volatility": 0.245,
-     "range_low": -0.179,
-     "range_high": 0.28,
-     "chance_of_loss": 0.442,
-     "hist_chance_of_loss": 0.283
-    },
-    {
-     "months": 12,
-     "rank": 438,
-     "score": 0.378,
-     "percentile": 0.126,
-     "volatility": 0.245,
-     "range_low": -0.232,
-     "range_high": 0.439,
-     "chance_of_loss": 0.419,
-     "hist_chance_of_loss": 0.208
-    },
-    {
-     "months": 24,
-     "rank": 438,
-     "score": 0.378,
-     "percentile": 0.126,
-     "volatility": 0.245,
-     "range_low": -0.291,
-     "range_high": 0.722,
-     "chance_of_loss": 0.386,
-     "hist_chance_of_loss": 0.094
     }
    ],
    "weight": null
@@ -32006,7 +32006,7 @@
    "name": "Skydance Corp",
    "industry": "Telecom & media",
    "price": 8.92,
-   "ret_1y": -0.4329,
+   "ret_1y": -0.4296,
    "measures": {
     "earnings_yield": null,
     "book_to_market": null,
@@ -32025,9 +32025,9 @@
      "rank": 471,
      "score": 0.326,
      "percentile": 0.06,
-     "volatility": 0.551,
-     "range_low": -0.415,
-     "range_high": 0.59,
+     "volatility": 0.553,
+     "range_low": -0.416,
+     "range_high": 0.591,
      "chance_of_loss": 0.537,
      "hist_chance_of_loss": 0.5
     },
@@ -32036,9 +32036,9 @@
      "rank": 471,
      "score": 0.326,
      "percentile": 0.06,
-     "volatility": 0.551,
-     "range_low": -0.541,
-     "range_high": 0.886,
+     "volatility": 0.553,
+     "range_low": -0.542,
+     "range_high": 0.888,
      "chance_of_loss": 0.552,
      "hist_chance_of_loss": 0.542
     },
@@ -32047,10 +32047,10 @@
      "rank": 471,
      "score": 0.326,
      "percentile": 0.06,
-     "volatility": 0.551,
-     "range_low": -0.681,
-     "range_high": 1.352,
-     "chance_of_loss": 0.573,
+     "volatility": 0.553,
+     "range_low": -0.683,
+     "range_high": 1.355,
+     "chance_of_loss": 0.574,
      "hist_chance_of_loss": 0.528
     }
    ],
@@ -33833,15 +33833,15 @@
     "open": 3797,
     "closed_wins": 0,
     "closed_losses": 0,
-    "open_beating": 1693,
+    "open_beating": 1764,
     "avg_ret": 0.0255,
-    "avg_sp_ret": 0.013,
+    "avg_sp_ret": 0.0129,
     "cohorts": [
      {
       "date": "2026-12-28",
       "ret": 0.0,
-      "sp_ret": 0.0,
-      "beat": 30,
+      "sp_ret": -0.0001,
+      "beat": 100,
       "n": 100,
       "closed": false,
       "tickers": "NVDA MSFT AMZN AVGO META"
@@ -33849,7 +33849,7 @@
      {
       "date": "2026-12-24",
       "ret": -0.0018,
-      "sp_ret": -0.0021,
+      "sp_ret": -0.0022,
       "beat": 57,
       "n": 100,
       "closed": false,
@@ -33858,7 +33858,7 @@
      {
       "date": "2026-12-23",
       "ret": 0.0056,
-      "sp_ret": 0.0057,
+      "sp_ret": 0.0056,
       "beat": 60,
       "n": 100,
       "closed": false,
@@ -33876,7 +33876,7 @@
      {
       "date": "2026-12-21",
       "ret": 0.0083,
-      "sp_ret": 0.0098,
+      "sp_ret": 0.0097,
       "beat": 69,
       "n": 100,
       "closed": false,
@@ -33885,7 +33885,7 @@
      {
       "date": "2026-12-18",
       "ret": 0.0198,
-      "sp_ret": 0.0155,
+      "sp_ret": 0.0154,
       "beat": 62,
       "n": 99,
       "closed": false,
@@ -33894,7 +33894,7 @@
      {
       "date": "2026-12-17",
       "ret": 0.0375,
-      "sp_ret": 0.0271,
+      "sp_ret": 0.027,
       "beat": 60,
       "n": 99,
       "closed": false,
@@ -33903,7 +33903,7 @@
      {
       "date": "2026-12-16",
       "ret": 0.0917,
-      "sp_ret": 0.061,
+      "sp_ret": 0.0609,
       "beat": 41,
       "n": 99,
       "closed": false,
@@ -33912,7 +33912,7 @@
      {
       "date": "2026-12-15",
       "ret": 0.1096,
-      "sp_ret": 0.0727,
+      "sp_ret": 0.0726,
       "beat": 38,
       "n": 99,
       "closed": false,
@@ -33921,7 +33921,7 @@
      {
       "date": "2026-12-14",
       "ret": 0.0949,
-      "sp_ret": 0.0591,
+      "sp_ret": 0.059,
       "beat": 30,
       "n": 99,
       "closed": false,
@@ -33930,7 +33930,7 @@
      {
       "date": "2026-12-11",
       "ret": 0.0789,
-      "sp_ret": 0.0473,
+      "sp_ret": 0.0472,
       "beat": 40,
       "n": 99,
       "closed": false,
@@ -33939,7 +33939,7 @@
      {
       "date": "2026-12-10",
       "ret": 0.0913,
-      "sp_ret": 0.05,
+      "sp_ret": 0.0499,
       "beat": 34,
       "n": 99,
       "closed": false,
@@ -33948,7 +33948,7 @@
      {
       "date": "2026-12-09",
       "ret": 0.0575,
-      "sp_ret": 0.0192,
+      "sp_ret": 0.0191,
       "beat": 38,
       "n": 99,
       "closed": false,
@@ -33957,7 +33957,7 @@
      {
       "date": "2026-12-08",
       "ret": 0.0551,
-      "sp_ret": 0.0197,
+      "sp_ret": 0.0196,
       "beat": 37,
       "n": 99,
       "closed": false,
@@ -33966,7 +33966,7 @@
      {
       "date": "2026-12-07",
       "ret": 0.0635,
-      "sp_ret": 0.0243,
+      "sp_ret": 0.0242,
       "beat": 31,
       "n": 99,
       "closed": false,
@@ -33975,7 +33975,7 @@
      {
       "date": "2026-12-04",
       "ret": 0.0556,
-      "sp_ret": 0.0145,
+      "sp_ret": 0.0144,
       "beat": 39,
       "n": 99,
       "closed": false,
@@ -33984,7 +33984,7 @@
      {
       "date": "2026-12-03",
       "ret": 0.0207,
-      "sp_ret": -0.0007,
+      "sp_ret": -0.0008,
       "beat": 47,
       "n": 99,
       "closed": false,
@@ -33993,7 +33993,7 @@
      {
       "date": "2026-12-02",
       "ret": 0.0157,
-      "sp_ret": -0.0003,
+      "sp_ret": -0.0004,
       "beat": 46,
       "n": 99,
       "closed": false,
@@ -34011,7 +34011,7 @@
      {
       "date": "2026-11-30",
       "ret": 0.0215,
-      "sp_ret": 0.0078,
+      "sp_ret": 0.0077,
       "beat": 46,
       "n": 99,
       "closed": false,
@@ -34020,7 +34020,7 @@
      {
       "date": "2026-11-27",
       "ret": 0.0344,
-      "sp_ret": 0.0142,
+      "sp_ret": 0.0141,
       "beat": 42,
       "n": 99,
       "closed": false,
@@ -34029,7 +34029,7 @@
      {
       "date": "2026-11-26",
       "ret": 0.0522,
-      "sp_ret": 0.0306,
+      "sp_ret": 0.0305,
       "beat": 33,
       "n": 99,
       "closed": false,
@@ -34038,7 +34038,7 @@
      {
       "date": "2026-11-25",
       "ret": 0.0522,
-      "sp_ret": 0.0306,
+      "sp_ret": 0.0305,
       "beat": 33,
       "n": 99,
       "closed": false,
@@ -34047,7 +34047,7 @@
      {
       "date": "2026-11-24",
       "ret": 0.0604,
-      "sp_ret": 0.0276,
+      "sp_ret": 0.0275,
       "beat": 38,
       "n": 99,
       "closed": false,
@@ -34065,7 +34065,7 @@
      {
       "date": "2026-11-20",
       "ret": 0.1311,
-      "sp_ret": 0.0708,
+      "sp_ret": 0.0707,
       "beat": 39,
       "n": 99,
       "closed": false,
@@ -34074,7 +34074,7 @@
      {
       "date": "2026-11-19",
       "ret": 0.0579,
-      "sp_ret": 0.0318,
+      "sp_ret": 0.0317,
       "beat": 44,
       "n": 99,
       "closed": false,
@@ -34083,8 +34083,8 @@
      {
       "date": "2026-11-18",
       "ret": 0.0276,
-      "sp_ret": 0.0116,
-      "beat": 46,
+      "sp_ret": 0.0115,
+      "beat": 47,
       "n": 99,
       "closed": false,
       "tickers": "NVDA AMZN AVGO GOOGL GOOG"
@@ -34092,7 +34092,7 @@
      {
       "date": "2026-11-17",
       "ret": 0.0133,
-      "sp_ret": 0.0085,
+      "sp_ret": 0.0084,
       "beat": 43,
       "n": 99,
       "closed": false,
@@ -34101,7 +34101,7 @@
      {
       "date": "2026-11-16",
       "ret": 0.0054,
-      "sp_ret": -0.0018,
+      "sp_ret": -0.0019,
       "beat": 38,
       "n": 99,
       "closed": false,
@@ -34119,7 +34119,7 @@
      {
       "date": "2026-11-12",
       "ret": -0.0326,
-      "sp_ret": -0.0244,
+      "sp_ret": -0.0245,
       "beat": 50,
       "n": 99,
       "closed": false,
@@ -34137,7 +34137,7 @@
      {
       "date": "2026-11-10",
       "ret": -0.0266,
-      "sp_ret": -0.015,
+      "sp_ret": -0.0151,
       "beat": 44,
       "n": 99,
       "closed": false,
@@ -34155,7 +34155,7 @@
      {
       "date": "2026-11-06",
       "ret": -0.0272,
-      "sp_ret": 0.0046,
+      "sp_ret": 0.0045,
       "beat": 45,
       "n": 99,
       "closed": false,
@@ -34164,7 +34164,7 @@
      {
       "date": "2026-11-05",
       "ret": -0.0229,
-      "sp_ret": 0.0077,
+      "sp_ret": 0.0076,
       "beat": 42,
       "n": 99,
       "closed": false,
@@ -34173,7 +34173,7 @@
      {
       "date": "2026-11-04",
       "ret": -0.0662,
-      "sp_ret": -0.0367,
+      "sp_ret": -0.0368,
       "beat": 48,
       "n": 99,
       "closed": false,
@@ -34182,7 +34182,7 @@
      {
       "date": "2026-11-03",
       "ret": -0.0083,
-      "sp_ret": -0.0208,
+      "sp_ret": -0.0209,
       "beat": 6,
       "n": 15,
       "closed": false,
@@ -34191,7 +34191,7 @@
      {
       "date": "2026-11-02",
       "ret": -0.0172,
-      "sp_ret": -0.0179,
+      "sp_ret": -0.018,
       "beat": 5,
       "n": 15,
       "closed": false,
@@ -34204,105 +34204,105 @@
       "price": 120.76,
       "now": 130.84,
       "ret": 0.0835,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "HBAN",
       "price": 16.01,
       "now": 13.48,
       "ret": -0.158,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "DDOG",
       "price": 216.1,
       "now": 194.53,
       "ret": -0.0998,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "FITB",
       "price": 54.97,
       "now": 47.21,
       "ret": -0.1412,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "GDDY",
       "price": 116.61,
       "now": 104.37,
       "ret": -0.105,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "L",
       "price": 111.34,
       "now": 106.27,
       "ret": -0.0455,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "LVS",
       "price": 38.2,
       "now": 36.73,
       "ret": -0.0385,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "LYV",
       "price": 177.15,
       "now": 195.33,
       "ret": 0.1026,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "EXPE",
       "price": 298.99,
       "now": 233.35,
       "ret": -0.2195,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "CMG",
       "price": 32.91,
       "now": 36.84,
       "ret": 0.1194,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "MTB",
       "price": 224.43,
       "now": 191.84,
       "ret": -0.1452,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "KEY",
       "price": 21.49,
       "now": 18.15,
       "ret": -0.1554,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "CHTR",
       "price": 115.54,
       "now": 185.51,
       "ret": 0.6056,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "ARES",
       "price": 132.96,
       "now": 131.13,
       "ret": -0.0138,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "BAC",
       "price": 49.57,
       "now": 47.23,
       "ret": -0.0472,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      }
     ],
     "latest_date": "2026-12-28"
@@ -34315,15 +34315,15 @@
     "open": 3797,
     "closed_wins": 0,
     "closed_losses": 0,
-    "open_beating": 1695,
+    "open_beating": 1766,
     "avg_ret": 0.0256,
-    "avg_sp_ret": 0.013,
+    "avg_sp_ret": 0.0129,
     "cohorts": [
      {
       "date": "2026-12-28",
       "ret": 0.0,
-      "sp_ret": 0.0,
-      "beat": 30,
+      "sp_ret": -0.0001,
+      "beat": 100,
       "n": 100,
       "closed": false,
       "tickers": "NVDA MSFT AMZN AVGO META"
@@ -34331,7 +34331,7 @@
      {
       "date": "2026-12-24",
       "ret": -0.0018,
-      "sp_ret": -0.0021,
+      "sp_ret": -0.0022,
       "beat": 57,
       "n": 100,
       "closed": false,
@@ -34340,7 +34340,7 @@
      {
       "date": "2026-12-23",
       "ret": 0.0056,
-      "sp_ret": 0.0057,
+      "sp_ret": 0.0056,
       "beat": 60,
       "n": 100,
       "closed": false,
@@ -34358,7 +34358,7 @@
      {
       "date": "2026-12-21",
       "ret": 0.0083,
-      "sp_ret": 0.0098,
+      "sp_ret": 0.0097,
       "beat": 69,
       "n": 100,
       "closed": false,
@@ -34367,7 +34367,7 @@
      {
       "date": "2026-12-18",
       "ret": 0.0198,
-      "sp_ret": 0.0155,
+      "sp_ret": 0.0154,
       "beat": 62,
       "n": 99,
       "closed": false,
@@ -34376,7 +34376,7 @@
      {
       "date": "2026-12-17",
       "ret": 0.0375,
-      "sp_ret": 0.0271,
+      "sp_ret": 0.027,
       "beat": 60,
       "n": 99,
       "closed": false,
@@ -34385,7 +34385,7 @@
      {
       "date": "2026-12-16",
       "ret": 0.0917,
-      "sp_ret": 0.061,
+      "sp_ret": 0.0609,
       "beat": 41,
       "n": 99,
       "closed": false,
@@ -34394,7 +34394,7 @@
      {
       "date": "2026-12-15",
       "ret": 0.1096,
-      "sp_ret": 0.0727,
+      "sp_ret": 0.0726,
       "beat": 38,
       "n": 99,
       "closed": false,
@@ -34403,7 +34403,7 @@
      {
       "date": "2026-12-14",
       "ret": 0.0949,
-      "sp_ret": 0.0591,
+      "sp_ret": 0.059,
       "beat": 30,
       "n": 99,
       "closed": false,
@@ -34412,7 +34412,7 @@
      {
       "date": "2026-12-11",
       "ret": 0.0789,
-      "sp_ret": 0.0473,
+      "sp_ret": 0.0472,
       "beat": 40,
       "n": 99,
       "closed": false,
@@ -34421,7 +34421,7 @@
      {
       "date": "2026-12-10",
       "ret": 0.0913,
-      "sp_ret": 0.05,
+      "sp_ret": 0.0499,
       "beat": 34,
       "n": 99,
       "closed": false,
@@ -34430,7 +34430,7 @@
      {
       "date": "2026-12-09",
       "ret": 0.0575,
-      "sp_ret": 0.0192,
+      "sp_ret": 0.0191,
       "beat": 38,
       "n": 99,
       "closed": false,
@@ -34439,7 +34439,7 @@
      {
       "date": "2026-12-08",
       "ret": 0.0551,
-      "sp_ret": 0.0197,
+      "sp_ret": 0.0196,
       "beat": 37,
       "n": 99,
       "closed": false,
@@ -34448,7 +34448,7 @@
      {
       "date": "2026-12-07",
       "ret": 0.0635,
-      "sp_ret": 0.0243,
+      "sp_ret": 0.0242,
       "beat": 31,
       "n": 99,
       "closed": false,
@@ -34457,7 +34457,7 @@
      {
       "date": "2026-12-04",
       "ret": 0.0556,
-      "sp_ret": 0.0145,
+      "sp_ret": 0.0144,
       "beat": 39,
       "n": 99,
       "closed": false,
@@ -34466,7 +34466,7 @@
      {
       "date": "2026-12-03",
       "ret": 0.0207,
-      "sp_ret": -0.0007,
+      "sp_ret": -0.0008,
       "beat": 47,
       "n": 99,
       "closed": false,
@@ -34475,7 +34475,7 @@
      {
       "date": "2026-12-02",
       "ret": 0.0157,
-      "sp_ret": -0.0003,
+      "sp_ret": -0.0004,
       "beat": 46,
       "n": 99,
       "closed": false,
@@ -34493,7 +34493,7 @@
      {
       "date": "2026-11-30",
       "ret": 0.0215,
-      "sp_ret": 0.0078,
+      "sp_ret": 0.0077,
       "beat": 46,
       "n": 99,
       "closed": false,
@@ -34502,7 +34502,7 @@
      {
       "date": "2026-11-27",
       "ret": 0.0344,
-      "sp_ret": 0.0142,
+      "sp_ret": 0.0141,
       "beat": 42,
       "n": 99,
       "closed": false,
@@ -34511,7 +34511,7 @@
      {
       "date": "2026-11-26",
       "ret": 0.0522,
-      "sp_ret": 0.0306,
+      "sp_ret": 0.0305,
       "beat": 33,
       "n": 99,
       "closed": false,
@@ -34520,7 +34520,7 @@
      {
       "date": "2026-11-25",
       "ret": 0.0522,
-      "sp_ret": 0.0306,
+      "sp_ret": 0.0305,
       "beat": 33,
       "n": 99,
       "closed": false,
@@ -34529,7 +34529,7 @@
      {
       "date": "2026-11-24",
       "ret": 0.0604,
-      "sp_ret": 0.0276,
+      "sp_ret": 0.0275,
       "beat": 38,
       "n": 99,
       "closed": false,
@@ -34547,7 +34547,7 @@
      {
       "date": "2026-11-20",
       "ret": 0.1311,
-      "sp_ret": 0.0708,
+      "sp_ret": 0.0707,
       "beat": 39,
       "n": 99,
       "closed": false,
@@ -34556,7 +34556,7 @@
      {
       "date": "2026-11-19",
       "ret": 0.0579,
-      "sp_ret": 0.0318,
+      "sp_ret": 0.0317,
       "beat": 44,
       "n": 99,
       "closed": false,
@@ -34565,8 +34565,8 @@
      {
       "date": "2026-11-18",
       "ret": 0.0276,
-      "sp_ret": 0.0116,
-      "beat": 46,
+      "sp_ret": 0.0115,
+      "beat": 47,
       "n": 99,
       "closed": false,
       "tickers": "NVDA AMZN AVGO GOOGL GOOG"
@@ -34574,7 +34574,7 @@
      {
       "date": "2026-11-17",
       "ret": 0.0133,
-      "sp_ret": 0.0085,
+      "sp_ret": 0.0084,
       "beat": 43,
       "n": 99,
       "closed": false,
@@ -34583,7 +34583,7 @@
      {
       "date": "2026-11-16",
       "ret": 0.0054,
-      "sp_ret": -0.0018,
+      "sp_ret": -0.0019,
       "beat": 38,
       "n": 99,
       "closed": false,
@@ -34601,7 +34601,7 @@
      {
       "date": "2026-11-12",
       "ret": -0.0326,
-      "sp_ret": -0.0244,
+      "sp_ret": -0.0245,
       "beat": 50,
       "n": 99,
       "closed": false,
@@ -34619,7 +34619,7 @@
      {
       "date": "2026-11-10",
       "ret": -0.0266,
-      "sp_ret": -0.015,
+      "sp_ret": -0.0151,
       "beat": 44,
       "n": 99,
       "closed": false,
@@ -34637,7 +34637,7 @@
      {
       "date": "2026-11-06",
       "ret": -0.0272,
-      "sp_ret": 0.0046,
+      "sp_ret": 0.0045,
       "beat": 45,
       "n": 99,
       "closed": false,
@@ -34646,7 +34646,7 @@
      {
       "date": "2026-11-05",
       "ret": -0.0229,
-      "sp_ret": 0.0077,
+      "sp_ret": 0.0076,
       "beat": 42,
       "n": 99,
       "closed": false,
@@ -34655,7 +34655,7 @@
      {
       "date": "2026-11-04",
       "ret": -0.0662,
-      "sp_ret": -0.0367,
+      "sp_ret": -0.0368,
       "beat": 48,
       "n": 99,
       "closed": false,
@@ -34664,7 +34664,7 @@
      {
       "date": "2026-11-03",
       "ret": -0.0083,
-      "sp_ret": -0.0208,
+      "sp_ret": -0.0209,
       "beat": 6,
       "n": 15,
       "closed": false,
@@ -34673,7 +34673,7 @@
      {
       "date": "2026-11-02",
       "ret": -0.0156,
-      "sp_ret": -0.0179,
+      "sp_ret": -0.018,
       "beat": 7,
       "n": 15,
       "closed": false,
@@ -34686,105 +34686,105 @@
       "price": 241.81,
       "now": 259.28,
       "ret": 0.0722,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "DDOG",
       "price": 216.1,
       "now": 194.53,
       "ret": -0.0998,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "LYV",
       "price": 177.15,
       "now": 195.33,
       "ret": 0.1026,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "COR",
       "price": 337.84,
       "now": 365.36,
       "ret": 0.0815,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "TPR",
       "price": 120.76,
       "now": 130.84,
       "ret": 0.0835,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "L",
       "price": 111.34,
       "now": 106.27,
       "ret": -0.0455,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "CIEN",
       "price": 284.34,
       "now": 266.31,
       "ret": -0.0634,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "MA",
       "price": 658.1,
       "now": 682.01,
       "ret": 0.0363,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "AMGN",
       "price": 465.45,
       "now": 474.83,
       "ret": 0.0202,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "FITB",
       "price": 54.97,
       "now": 47.21,
       "ret": -0.1412,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "MCO",
       "price": 506.02,
       "now": 486.1,
       "ret": -0.0394,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "EXPE",
       "price": 298.99,
       "now": 233.35,
       "ret": -0.2195,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "HBAN",
       "price": 16.01,
       "now": 13.48,
       "ret": -0.158,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "MSI",
       "price": 487.31,
       "now": 569.8,
       "ret": 0.1693,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "CNC",
       "price": 66.53,
       "now": 64.35,
       "ret": -0.0328,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      }
     ],
     "latest_date": "2026-12-28"
@@ -34797,15 +34797,15 @@
     "open": 3797,
     "closed_wins": 0,
     "closed_losses": 0,
-    "open_beating": 1697,
+    "open_beating": 1768,
     "avg_ret": 0.027,
-    "avg_sp_ret": 0.013,
+    "avg_sp_ret": 0.0129,
     "cohorts": [
      {
       "date": "2026-12-28",
       "ret": 0.0,
-      "sp_ret": 0.0,
-      "beat": 30,
+      "sp_ret": -0.0001,
+      "beat": 100,
       "n": 100,
       "closed": false,
       "tickers": "NVDA MSFT AMZN AVGO META"
@@ -34813,7 +34813,7 @@
      {
       "date": "2026-12-24",
       "ret": -0.0018,
-      "sp_ret": -0.0021,
+      "sp_ret": -0.0022,
       "beat": 57,
       "n": 100,
       "closed": false,
@@ -34822,7 +34822,7 @@
      {
       "date": "2026-12-23",
       "ret": 0.0056,
-      "sp_ret": 0.0057,
+      "sp_ret": 0.0056,
       "beat": 60,
       "n": 100,
       "closed": false,
@@ -34840,7 +34840,7 @@
      {
       "date": "2026-12-21",
       "ret": 0.0083,
-      "sp_ret": 0.0098,
+      "sp_ret": 0.0097,
       "beat": 69,
       "n": 100,
       "closed": false,
@@ -34849,7 +34849,7 @@
      {
       "date": "2026-12-18",
       "ret": 0.0198,
-      "sp_ret": 0.0155,
+      "sp_ret": 0.0154,
       "beat": 62,
       "n": 99,
       "closed": false,
@@ -34858,7 +34858,7 @@
      {
       "date": "2026-12-17",
       "ret": 0.0375,
-      "sp_ret": 0.0271,
+      "sp_ret": 0.027,
       "beat": 60,
       "n": 99,
       "closed": false,
@@ -34867,7 +34867,7 @@
      {
       "date": "2026-12-16",
       "ret": 0.0917,
-      "sp_ret": 0.061,
+      "sp_ret": 0.0609,
       "beat": 41,
       "n": 99,
       "closed": false,
@@ -34876,7 +34876,7 @@
      {
       "date": "2026-12-15",
       "ret": 0.1096,
-      "sp_ret": 0.0727,
+      "sp_ret": 0.0726,
       "beat": 38,
       "n": 99,
       "closed": false,
@@ -34885,7 +34885,7 @@
      {
       "date": "2026-12-14",
       "ret": 0.0949,
-      "sp_ret": 0.0591,
+      "sp_ret": 0.059,
       "beat": 30,
       "n": 99,
       "closed": false,
@@ -34894,7 +34894,7 @@
      {
       "date": "2026-12-11",
       "ret": 0.0789,
-      "sp_ret": 0.0473,
+      "sp_ret": 0.0472,
       "beat": 40,
       "n": 99,
       "closed": false,
@@ -34903,7 +34903,7 @@
      {
       "date": "2026-12-10",
       "ret": 0.0913,
-      "sp_ret": 0.05,
+      "sp_ret": 0.0499,
       "beat": 34,
       "n": 99,
       "closed": false,
@@ -34912,7 +34912,7 @@
      {
       "date": "2026-12-09",
       "ret": 0.0575,
-      "sp_ret": 0.0192,
+      "sp_ret": 0.0191,
       "beat": 38,
       "n": 99,
       "closed": false,
@@ -34921,7 +34921,7 @@
      {
       "date": "2026-12-08",
       "ret": 0.0551,
-      "sp_ret": 0.0197,
+      "sp_ret": 0.0196,
       "beat": 37,
       "n": 99,
       "closed": false,
@@ -34930,7 +34930,7 @@
      {
       "date": "2026-12-07",
       "ret": 0.0635,
-      "sp_ret": 0.0243,
+      "sp_ret": 0.0242,
       "beat": 31,
       "n": 99,
       "closed": false,
@@ -34939,7 +34939,7 @@
      {
       "date": "2026-12-04",
       "ret": 0.0556,
-      "sp_ret": 0.0145,
+      "sp_ret": 0.0144,
       "beat": 39,
       "n": 99,
       "closed": false,
@@ -34948,7 +34948,7 @@
      {
       "date": "2026-12-03",
       "ret": 0.0207,
-      "sp_ret": -0.0007,
+      "sp_ret": -0.0008,
       "beat": 47,
       "n": 99,
       "closed": false,
@@ -34957,7 +34957,7 @@
      {
       "date": "2026-12-02",
       "ret": 0.0157,
-      "sp_ret": -0.0003,
+      "sp_ret": -0.0004,
       "beat": 46,
       "n": 99,
       "closed": false,
@@ -34975,7 +34975,7 @@
      {
       "date": "2026-11-30",
       "ret": 0.0215,
-      "sp_ret": 0.0078,
+      "sp_ret": 0.0077,
       "beat": 46,
       "n": 99,
       "closed": false,
@@ -34984,7 +34984,7 @@
      {
       "date": "2026-11-27",
       "ret": 0.0344,
-      "sp_ret": 0.0142,
+      "sp_ret": 0.0141,
       "beat": 42,
       "n": 99,
       "closed": false,
@@ -34993,7 +34993,7 @@
      {
       "date": "2026-11-26",
       "ret": 0.0522,
-      "sp_ret": 0.0306,
+      "sp_ret": 0.0305,
       "beat": 33,
       "n": 99,
       "closed": false,
@@ -35002,7 +35002,7 @@
      {
       "date": "2026-11-25",
       "ret": 0.0522,
-      "sp_ret": 0.0306,
+      "sp_ret": 0.0305,
       "beat": 33,
       "n": 99,
       "closed": false,
@@ -35011,7 +35011,7 @@
      {
       "date": "2026-11-24",
       "ret": 0.0604,
-      "sp_ret": 0.0276,
+      "sp_ret": 0.0275,
       "beat": 38,
       "n": 99,
       "closed": false,
@@ -35029,7 +35029,7 @@
      {
       "date": "2026-11-20",
       "ret": 0.1311,
-      "sp_ret": 0.0708,
+      "sp_ret": 0.0707,
       "beat": 39,
       "n": 99,
       "closed": false,
@@ -35038,7 +35038,7 @@
      {
       "date": "2026-11-19",
       "ret": 0.0579,
-      "sp_ret": 0.0318,
+      "sp_ret": 0.0317,
       "beat": 44,
       "n": 99,
       "closed": false,
@@ -35047,8 +35047,8 @@
      {
       "date": "2026-11-18",
       "ret": 0.0276,
-      "sp_ret": 0.0116,
-      "beat": 46,
+      "sp_ret": 0.0115,
+      "beat": 47,
       "n": 99,
       "closed": false,
       "tickers": "NVDA AMZN AVGO GOOGL GOOG"
@@ -35056,7 +35056,7 @@
      {
       "date": "2026-11-17",
       "ret": 0.0133,
-      "sp_ret": 0.0085,
+      "sp_ret": 0.0084,
       "beat": 43,
       "n": 99,
       "closed": false,
@@ -35065,7 +35065,7 @@
      {
       "date": "2026-11-16",
       "ret": 0.0054,
-      "sp_ret": -0.0018,
+      "sp_ret": -0.0019,
       "beat": 38,
       "n": 99,
       "closed": false,
@@ -35083,7 +35083,7 @@
      {
       "date": "2026-11-12",
       "ret": -0.0326,
-      "sp_ret": -0.0244,
+      "sp_ret": -0.0245,
       "beat": 50,
       "n": 99,
       "closed": false,
@@ -35101,7 +35101,7 @@
      {
       "date": "2026-11-10",
       "ret": -0.0266,
-      "sp_ret": -0.015,
+      "sp_ret": -0.0151,
       "beat": 44,
       "n": 99,
       "closed": false,
@@ -35119,7 +35119,7 @@
      {
       "date": "2026-11-06",
       "ret": -0.0272,
-      "sp_ret": 0.0046,
+      "sp_ret": 0.0045,
       "beat": 45,
       "n": 99,
       "closed": false,
@@ -35128,7 +35128,7 @@
      {
       "date": "2026-11-05",
       "ret": -0.0229,
-      "sp_ret": 0.0077,
+      "sp_ret": 0.0076,
       "beat": 42,
       "n": 99,
       "closed": false,
@@ -35137,7 +35137,7 @@
      {
       "date": "2026-11-04",
       "ret": -0.0662,
-      "sp_ret": -0.0367,
+      "sp_ret": -0.0368,
       "beat": 48,
       "n": 99,
       "closed": false,
@@ -35146,7 +35146,7 @@
      {
       "date": "2026-11-03",
       "ret": -0.0083,
-      "sp_ret": -0.0208,
+      "sp_ret": -0.0209,
       "beat": 6,
       "n": 15,
       "closed": false,
@@ -35155,7 +35155,7 @@
      {
       "date": "2026-11-02",
       "ret": 0.0424,
-      "sp_ret": -0.0179,
+      "sp_ret": -0.018,
       "beat": 9,
       "n": 15,
       "closed": false,
@@ -35168,105 +35168,105 @@
       "price": 177.15,
       "now": 195.33,
       "ret": 0.1026,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "MCO",
       "price": 506.02,
       "now": 486.1,
       "ret": -0.0394,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "TPR",
       "price": 120.76,
       "now": 130.84,
       "ret": 0.0835,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "MSI",
       "price": 487.31,
       "now": 569.8,
       "ret": 0.1693,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "AMGN",
       "price": 465.45,
       "now": 474.83,
       "ret": 0.0202,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "EXPE",
       "price": 298.99,
       "now": 233.35,
       "ret": -0.2195,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "KLAC",
       "price": 153.11,
       "now": 141.76,
       "ret": -0.0741,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "GDDY",
       "price": 116.61,
       "now": 104.37,
       "ret": -0.105,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "AMT",
       "price": 188.3,
       "now": 204.34,
       "ret": 0.0852,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "FTNT",
       "price": 126.21,
       "now": 202.79,
       "ret": 0.6068,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "LVS",
       "price": 38.2,
       "now": 36.73,
       "ret": -0.0385,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "MA",
       "price": 658.1,
       "now": 682.01,
       "ret": 0.0363,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "LRCX",
       "price": 227.56,
       "now": 185.93,
       "ret": -0.1829,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "IDXX",
       "price": 671.64,
       "now": 730.1,
       "ret": 0.087,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      },
      {
       "ticker": "DRI",
       "price": 222.83,
       "now": 245.98,
       "ret": 0.1039,
-      "sp_ret": -0.0179
+      "sp_ret": -0.018
      }
     ],
     "latest_date": "2026-12-28"
@@ -35282,8 +35282,8 @@
     "description": "The official model: top 20% by score, sized by company value",
     "days": 36,
     "avg_ret": 0.0316,
-    "avg_sp_ret": 0.0163,
-    "days_ahead": 27,
+    "avg_sp_ret": 0.0162,
+    "days_ahead": 28,
     "holdings": 99,
     "top": "NVDA",
     "top_weight": 0.1518
@@ -35293,8 +35293,8 @@
     "description": "Same stocks, but no single stock over 10%",
     "days": 36,
     "avg_ret": 0.0417,
-    "avg_sp_ret": 0.0163,
-    "days_ahead": 33,
+    "avg_sp_ret": 0.0162,
+    "days_ahead": 34,
     "holdings": 99,
     "top": "NVDA",
     "top_weight": 0.1
@@ -35304,8 +35304,8 @@
     "description": "Same stocks, the same amount in each",
     "days": 36,
     "avg_ret": 0.0129,
-    "avg_sp_ret": 0.0163,
-    "days_ahead": 13,
+    "avg_sp_ret": 0.0162,
+    "days_ahead": 14,
     "holdings": 100,
     "top": "NVDA",
     "top_weight": 0.01
@@ -35315,8 +35315,8 @@
     "description": "Six measures plus 12-month price momentum, sized by company value",
     "days": 36,
     "avg_ret": 0.0198,
-    "avg_sp_ret": 0.0163,
-    "days_ahead": 21,
+    "avg_sp_ret": 0.0162,
+    "days_ahead": 22,
     "holdings": 100,
     "top": "NVDA",
     "top_weight": 0.1762
